@@ -2,7 +2,7 @@
  "component": "E1 \u00b7 Table extraction",
  "owner": "Eman Ihsan (23i-0530)",
  "flow": "A",
- "updated": "2026-11-28T05:04:22+00:00",
+ "updated": "2026-11-28T07:03:11+00:00",
  "status": "partial",
  "corpus": [
   {
@@ -302,6 +302,86 @@
   "verified_test": 0,
   "verified_dev": 0,
   "metrics": [],
+  "draft_test": 50,
+  "provisional_metrics": [
+   {
+    "parser": "pymupdf",
+    "pages": 50,
+    "gold_cells": 2635,
+    "precision": 0.9503,
+    "recall": 0.3556,
+    "cell_f1": 0.5175,
+    "table_count_acc": 0.46,
+    "shape_acc": 0.2333
+   },
+   {
+    "parser": "docling",
+    "pages": 50,
+    "gold_cells": 2635,
+    "precision": 0.4541,
+    "recall": 0.5484,
+    "cell_f1": 0.4968,
+    "table_count_acc": 0.52,
+    "shape_acc": 0.2245
+   }
+  ],
+  "provisional_by_bank": [
+   {
+    "bank": "Bank Alfalah",
+    "parser": "pymupdf",
+    "pages": 22,
+    "gold_cells": 774,
+    "precision": 0.9091,
+    "recall": 0.4134,
+    "cell_f1": 0.5684
+   },
+   {
+    "bank": "Bank Alfalah",
+    "parser": "docling",
+    "pages": 22,
+    "gold_cells": 774,
+    "precision": 0.5182,
+    "recall": 0.3488,
+    "cell_f1": 0.417
+   },
+   {
+    "bank": "Meezan Bank",
+    "parser": "pymupdf",
+    "pages": 10,
+    "gold_cells": 755,
+    "precision": 0.9732,
+    "recall": 0.8172,
+    "cell_f1": 0.8884
+   },
+   {
+    "bank": "Meezan Bank",
+    "parser": "docling",
+    "pages": 10,
+    "gold_cells": 755,
+    "precision": 0.8446,
+    "recall": 0.7629,
+    "cell_f1": 0.8017
+   },
+   {
+    "bank": "National Bank of Pakistan",
+    "parser": "pymupdf",
+    "pages": 18,
+    "gold_cells": 1106,
+    "precision": 0.0,
+    "recall": 0.0,
+    "cell_f1": 0.0
+   },
+   {
+    "bank": "National Bank of Pakistan",
+    "parser": "docling",
+    "pages": 18,
+    "gold_cells": 1106,
+    "precision": 0.3027,
+    "recall": 0.5416,
+    "cell_f1": 0.3883
+   }
+  ],
+  "provisional_note": "Scored against labels drafted by an AI assistant from the page images and NOT yet checked by a person. Indicative only; not a reported result.",
   "protocol": "Templates pre-filled from a randomly chosen parser per page; annotator corrects against the page image and sets verified=true. Only verified test pages are scored."
  },
  "metric_definitions": {

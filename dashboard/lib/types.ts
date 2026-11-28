@@ -54,6 +54,10 @@ export interface E1Result {
   gold: {
     target_pages: number; sampled_test: number; sampled_dev: number; verified_test: number; verified_dev: number;
     metrics: { parser: string; pages: number; gold_cells: number; precision: number; recall: number; cell_f1: number; table_count_acc: number; shape_acc: number | null }[];
+    draft_test?: number;
+    provisional_metrics?: { parser: string; pages: number; gold_cells: number; precision: number; recall: number; cell_f1: number; table_count_acc: number; shape_acc: number | null }[];
+    provisional_by_bank?: { bank: string; parser: string; pages: number; gold_cells: number; precision: number; recall: number; cell_f1: number }[];
+    provisional_note?: string;
     protocol: string;
   };
   metric_definitions: Record<string, string>;

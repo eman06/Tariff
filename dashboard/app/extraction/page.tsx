@@ -46,6 +46,31 @@ export default function Extraction() {
         )}
       </Section>
 
+      {(g.provisional_metrics?.length ?? 0) > 0 && g.metrics.length === 0 && (
+        <Section title="Provisional accuracy (AI-drafted labels, not yet checked)" note={g.provisional_note}>
+          <p className="small"><Badge kind="warn">provisional</Badge> {g.draft_test} test pages carry labels drafted by an AI assistant from the page
+            images. A team member still has to check each one; until then these numbers are indicative and are not reported as results.</p>
+          <Table
+            head={["Parser", "Pages", "Labelled cells", "Precision", "Recall", "Cell F1", "Table count acc.", "Shape acc."]}
+            num={[1, 2, 3, 4, 5, 6, 7]}
+            rows={g.provisional_metrics!.map((m) => [m.parser, m.pages, m.gold_cells, fmt.pct(m.precision), fmt.pct(m.recall),
+              <b key="f">{fmt.pct(m.cell_f1)}</b>, fmt.pct(m.table_count_acc), fmt.pct(m.shape_acc)])}
+          />
+          {g.provisional_by_bank && (
+            <>
+              <h3 style={{ fontSize: 15, margin: "12px 0 6px" }}>By bank</h3>
+              <Table
+                head={["Bank", "Parser", "Pages", "Precision", "Recall", "Cell F1"]}
+                num={[2, 3, 4, 5]}
+                rows={g.provisional_by_bank.map((b) => [b.bank, b.parser, b.pages, fmt.pct(b.precision), fmt.pct(b.recall), fmt.pct(b.cell_f1)])}
+              />
+              <p className="small muted">NBP is a scanned bilingual schedule: PyMuPDF finds no tables there (recall 0), and Docling&rsquo;s OCR output
+                includes Urdu text that is not labelled, which lowers its precision. This is the case the vision fallback (T3) is for.</p>
+            </>
+          )}
+        </Section>
+      )}
+
       <Section title="Text-layer quality per document" note={`A page goes to the vision fallback when its text layer is empty, noisy, or the page is mostly one raster image (scan). Thresholds: ${Object.entries(e.text_layer_thresholds).map(([k, v]) => `${k}=${v}`).join(", ")}.`}>
         <StackedBars
           legend={[["c1", "text layer OK"], ["c2", "scanned (OCR text)"], ["c5", "noisy OCR"], ["c4", "empty"]]}
