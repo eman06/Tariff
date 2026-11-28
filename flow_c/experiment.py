@@ -1,0 +1,229 @@
+"""RQ2/RQ3 experiment: conditions B1 / B2 / P x seeds 0, 1, 2 x modes pipeline / oracle over qa_test.json.
+
+    python -m flow_c.experiment                          # everything (needs GEMINI_API_KEY)
+    python -m flow_c.experiment --modes oracle --conditions B1 P --limit 10 --backend local
+
+Every question goes through pipeline.ask (the same parser, retriever, generator, prompt and k for every
+condition; temperature 0.2 is fixed in answer.py). Only the change information differs between B1, B2 and P.
+`pipeline` reads extracted tables and Flow B's predicted change records; `oracle` reads gold tables and gold
+changes. One raw file per (mode, condition, seed) goes to data/flow_c/runs/; report_c.py turns them into the
+dashboard files. Scoring is automatic and uses parse_value on both sides, never string equality of numbers.
+
+Error attribution (applied by report_c.py to every wrong pipeline answer, first failing stage wins):
+    oracle answer for the same (question, condition, seed) is right, pipeline answer is wrong:
+        E1  a gold cell is missing from the extracted index, or its extracted value does not parse to the gold value
+        E2  B2/P only, the fee changed: no Flow B change record touches the gold rows (alignment missed them)
+        E3  P only: a change record touches the gold rows but its impact says the opposite (N on a changed row,
+            V/C/A/S on an unchanged one)
+    otherwise (oracle also wrong, or none of E1-E3 holds):
+        E4  no gold cell among the retrieved cells
+        E5  a gold cell was retrieved but the answer is still wrong
+    If the pipeline does not expose what it retrieved, E4/E5 cannot be told apart and the answer is counted as
+    unattributed (reported, never guessed).
+"""
+from __future__ import annotations
+
+import argparse
+import inspect
+import json
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+from typing import Optional
+
+from flow_a.value_parser import parse_value
+from flow_c.contracts import Answer, QAQuestion
+
+ROOT = Path(__file__).resolve().parents[1]
+QUESTIONS = Path(__file__).with_name("questions") / "qa_test.json"
+RUNS = ROOT / "data" / "flow_c" / "runs"
+MANIFEST = ROOT / "corpus" / "manifest.json"
+CHANGES = ROOT / "data" / "flow_b" / "changes"
+
+CONDITIONS = ("B1", "B2", "P")
+SEEDS = (0, 1, 2)
+MODES = ("pipeline", "oracle")
+TEMPERATURE = 0.2
+VALUE_TEMPLATES = ("fee_on_date", "fee_no_date")
+CHANGE_TEMPLATES = ("what_changed", "went_up", "condition_applies")
+_COMPARE = ("amount", "rate_pct", "minimum", "maximum", "rule", "unit_note")
+
+
+def load_questions(path: Path = QUESTIONS) -> list[QAQuestion]:
+    return [QAQuestion.model_validate(q) for q in json.loads(path.read_text(encoding="utf-8"))]
+
+
+def effective_dates(manifest: Path = MANIFEST) -> dict[str, date]:
+    docs = json.loads(manifest.read_text(encoding="utf-8"))["documents"]
+    return {d["id"]: date.fromisoformat(d["period"].split("/")[0]) for d in docs if d.get("period")}
+
+
+def values_match(pred: Optional[str], gold: Optional[str]) -> bool:
+    """Same charge after parse_value. Free and nil are the same charge; a missing currency or period on one side
+    is not held against it (questions are about PKR schedules); free text falls back to normalised words."""
+    if pred is None or gold is None:
+        return pred is None and gold is None
+    p, g = parse_value(pred), parse_value(gold)
+    if p.kind == "text" or g.kind == "text":
+        return p.kind == g.kind and " ".join(pred.lower().split()) == " ".join(gold.lower().split())
+    zero = {"free", "nil"}
+    if p.kind in zero or g.kind in zero:
+        return p.kind in zero and g.kind in zero
+    if p.kind != g.kind or any(getattr(p, f) != getattr(g, f) for f in _COMPARE):
+        return False
+    if p.currency and g.currency and p.currency != g.currency:
+        return False
+    return not (p.period and g.period and p.period != g.period)
+
+
+def score(q: QAQuestion, a: Answer, eff: dict[str, date]) -> dict:
+    answered = not a.abstained
+    if q.template in VALUE_TEMPLATES:
+        correct = answered and values_match(a.value_text, q.gold_value_text)
+    else:
+        correct = answered and q.gold_changed is not None and a.claims_change == q.gold_changed
+    gold_eff = eff.get(q.gold_version or "")
+    return {
+        "answer_correct": correct,
+        "correct_version": answered and a.version_used == q.gold_version,
+        "date_correct": answered and gold_eff is not None and a.effective_date == gold_eff,
+        "citation_correct": answered and any(c in q.gold_cells for c in a.cited_cells),
+        "unsupported": answered and (not a.cited_cells or not a.verified),
+        "abstain": a.abstained,
+        "false_change": (a.claims_change and answered) if q.gold_changed is False else None,
+    }
+
+
+def row_of(cell_id: str) -> str:
+    """'<table_id>:r<row>:c<col>' -> '<table_id>:r<row>' (the Flow B row id)."""
+    return cell_id.rsplit(":c", 1)[0]
+
+
+def pair_of(q: QAQuestion) -> str:
+    """qids are '<split>:<pair>:<n>' (set by questions/build.py)."""
+    return q.qid.split(":")[1]
+
+
+def attribute(q: QAQuestion, condition: str, oracle_correct: bool, diag: dict) -> Optional[str]:
+    """First failing stage for a wrong pipeline answer (rule in the module docstring). None = unattributed."""
+    if oracle_correct:
+        if not diag.get("gold_cells_in_index") or diag.get("gold_value_extracted_ok") is False:
+            return "E1"
+        if condition in ("B2", "P") and q.gold_changed and diag.get("gold_rows_have_change") is False:
+            return "E2"
+        if condition == "P" and diag.get("change_impact_ok") is False:
+            return "E3"
+    retrieved = diag.get("gold_cell_retrieved")
+    if retrieved is None:
+        return None
+    return "E5" if retrieved else "E4"
+
+
+# ------------------------------------------------------------------ pipeline-side diagnostics (pipeline mode only)
+def _cell_index() -> dict:
+    from flow_c import index
+    return {c.cell_id: c for c in index.build_cells(source="canonical")}
+
+
+def _change_records(pair: str, source: str) -> list:
+    from flow_c.contracts import ChangeRecord
+    out = []
+    for f in sorted(CHANGES.glob(f"{pair}.*.json")):
+        out += [r for r in (ChangeRecord.model_validate(x) for x in json.loads(f.read_text(encoding="utf-8")))
+                if r.source == source]
+    return out
+
+
+def diagnose(q: QAQuestion, condition: str, cells: dict, changes: list, retrieved: Optional[list[str]]) -> dict:
+    in_index = all(c in cells for c in q.gold_cells)
+    value_ok = None
+    if in_index and q.template in VALUE_TEMPLATES and q.gold_value_text is not None:
+        value_ok = any(values_match(cells[c].value_text, q.gold_value_text) for c in q.gold_cells)
+    rows = {row_of(c) for c in q.gold_cells}
+    touching = [r for r in changes if r.old_rid in rows or r.new_rid in rows] if condition != "B1" else []
+    impact_ok = None
+    if condition == "P" and touching and q.gold_changed is not None:
+        meaningful = any(r.impact in ("V", "C", "A", "S") for r in touching)
+        impact_ok = meaningful == q.gold_changed
+    return {
+        "gold_cells_in_index": in_index,
+        "gold_value_extracted_ok": value_ok,
+        "gold_rows_have_change": bool(touching) if condition != "B1" else None,
+        "change_impact_ok": impact_ok,
+        "gold_cell_retrieved": None if retrieved is None else any(c in q.gold_cells for c in retrieved),
+    }
+
+
+def _ask(pipeline, q: QAQuestion, condition: str, backend: str, seed: int, source: str) -> tuple[Answer, Optional[list[str]]]:
+    """pipeline.ask is the agreed interface. If the pipeline also offers ask_traced (Answer, hits), use it so
+    E4 and E5 can be separated."""
+    kw = dict(question=q.question, condition=condition, today=q.today, family=q.family, backend=backend,
+              seed=seed, source=source)
+    traced = getattr(pipeline, "ask_traced", None)
+    if traced is not None:
+        a, hits = traced(**kw)
+        return a, [h.cell.cell_id for h in hits]
+    if "temperature" in inspect.signature(pipeline.ask).parameters:
+        kw["temperature"] = TEMPERATURE
+    return pipeline.ask(**kw), None
+
+
+def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out: Path = RUNS) -> list[Path]:
+    from flow_c import pipeline
+    eff = effective_dates()
+    out.mkdir(parents=True, exist_ok=True)
+    cells = _cell_index() if "pipeline" in modes else {}
+    written = []
+    for mode in modes:
+        source = "canonical" if mode == "pipeline" else "gold"
+        for condition in conditions:
+            change_src = {"B2": "text_diff", "P": "structural"}.get(condition)
+            changes_by_pair = {}
+            for seed in seeds:
+                items = []
+                for q in questions:
+                    t0 = time.perf_counter()
+                    a, retrieved = _ask(pipeline, q, condition, backend, seed, source)
+                    item = {"qid": q.qid, "qtype": q.qtype, "template": q.template,
+                            "seconds": round(time.perf_counter() - t0, 3),
+                            "answer": a.model_dump(mode="json"), "score": score(q, a, eff),
+                            "retrieved": retrieved}
+                    if mode == "pipeline":
+                        pair = pair_of(q)
+                        if change_src and pair not in changes_by_pair:
+                            changes_by_pair[pair] = _change_records(pair, change_src)
+                        item["diag"] = diagnose(q, condition, cells, changes_by_pair.get(pair, []), retrieved)
+                    items.append(item)
+                f = out / f"{mode}__{condition}__s{seed}.json"
+                f.write_text(json.dumps({
+                    "mode": mode, "condition": condition, "seed": seed, "backend": backend,
+                    "model": next((i["answer"]["model"] for i in items if i["answer"].get("model")), None),
+                    "temperature": TEMPERATURE, "finished": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "questions": len(items), "items": items}, indent=1), encoding="utf-8")
+                print(f"{f.name}: {sum(i['score']['answer_correct'] for i in items)}/{len(items)} correct")
+                written.append(f)
+    return written
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--questions", type=Path, default=QUESTIONS)
+    ap.add_argument("--modes", nargs="+", default=list(MODES), choices=MODES)
+    ap.add_argument("--conditions", nargs="+", default=list(CONDITIONS), choices=CONDITIONS)
+    ap.add_argument("--seeds", nargs="+", type=int, default=list(SEEDS))
+    ap.add_argument("--backend", default="api", choices=["api", "local"])
+    ap.add_argument("--limit", type=int, help="first N questions only; written to runs/smoke/, never reported")
+    args = ap.parse_args()
+    from flow_c.llm import available
+    if not available(args.backend):
+        print(f"backend '{args.backend}' is not available (GEMINI_API_KEY unset or Ollama not running); nothing run")
+        return
+    qs = load_questions(args.questions)
+    if args.limit:
+        run(qs[: args.limit], args.modes, args.conditions, args.seeds, args.backend, out=RUNS / "smoke")
+    else:
+        run(qs, args.modes, args.conditions, args.seeds, args.backend)
+
+
+if __name__ == "__main__":
+    main()
