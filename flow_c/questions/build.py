@@ -389,52 +389,6 @@ def _base_cell_stating(base: list[Cell], labels: list[str], value: ParsedValue) 
     return hits[0] if len(hits) == 1 else None
 
 
-def _col_of(c: Cell) -> tuple[str, int]:
-    return c.doc.table_id, int(c.id.rsplit(":c", 1)[1])
-
-
-def _role_columns(cells: list[Cell]) -> dict[tuple[str, int], str]:
-    """Which column holds the existing / revised charge: from the header, or from a column-title row that the
-    extractor left in the body ("Existing Charges | Revised Charges")."""
-    out = {}
-    for c in cells:
-        for role in ("existing", "revised"):
-            if role in c.col or norm(c.text) == f"{role} charges":
-                out[_col_of(c)] = role
-    return out
-
-
-def changes_list_facts(docs: dict[str, Doc], cells: dict[str, list[Cell]], taken: set[str]) -> list[Fact]:
-    """A published old/new list for an upcoming version (Meezan, Jan-Jun 2027). The revised value applies from
-    the list's start date; the new base version is the document in force then."""
-    out = []
-    for cl in (d for d in docs.values() if d.kind == "changes_list" and cells.get(d.id)):
-        prev = max((d for d in docs.values() if d.family == cl.family and d.kind == "base" and d.end < cl.start),
-                   key=lambda d: d.end, default=None)
-        nxt = next((d for d in docs.values() if d.family == cl.family and d.kind == "base" and d.start == cl.start), None)
-        if prev is None:
-            continue
-        rows = defaultdict(list)
-        for c in cells[cl.id]:
-            rows[c.row_id].append(c)
-        role = _role_columns(cells[cl.id])
-        for rid, cs in sorted(rows.items()):
-            old = next((c for c in cs if role.get(_col_of(c)) == "existing"), None)
-            new = next((c for c in cs if role.get(_col_of(c)) == "revised"), None)
-            if not old or not new or not new.labels or not is_charge(new.text) or not good_label(new):
-                continue
-            label, amount = norm(" ".join(new.labels)), parse_value(new.text).amount
-            if any(leaf in label and amount == a for leaf, a in taken):
-                continue                          # already asked from the matched base versions
-            if same_charge(parse_value(old.text), parse_value(new.text)) and norm(old.text) != norm(new.text):
-                continue
-            out.append(Fact("text_visible" if norm(old.text) != norm(new.text) else "control", "changes_list",
-                            pair=pair_id(prev.id, nxt.id if nxt else cl.id), family=cl.family, old_doc=prev.id,
-                            new_doc=cl.id, new=new, old_text=old.text, new_cells=[new.id],
-                            new_date=_mid(cl), new_version=cl.id))
-    return out
-
-
 # ------------------------------------------------------------------ questions
 def describe(c: Cell, with_column: bool = True) -> str:
     ls = c.labels
@@ -566,8 +520,6 @@ def build() -> dict:
     for old, new in base_pairs(docs, cells):
         facts += pair_facts(old, new, docs, cells)
     facts += addendum_facts(docs, cells)
-    taken = {(norm(f.new.labels[-1]), parse_value(f.new.text).amount) for f in facts if f.changed}
-    facts += changes_list_facts(docs, cells, taken)
     # dev cells never reappear in test questions (the addenda patch the dev pair's old version)
     dev_cells = {c for f in facts if f.pair in DEV_PAIRS for c in f.old_cells + f.new_cells}
     rng = random.Random(SEED)

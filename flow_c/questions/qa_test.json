@@ -54,7 +54,7 @@
   "split": "test",
   "qtype": "structure_only",
   "template": "what_changed",
-  "question": "Is Premium Infinite Metal Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank a new charge in Jan–Jun 2027?",
+  "question": "Did Meezan Bank introduce a separate charge for Premium Infinite Metal Card (Meezan VISA Debit Card), Annual Fee between Jul–Dec 2026 and Jan–Jun 2027?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -100,23 +100,49 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2025h2__2026h1:005",
+  "qid": "test:alfalah_2026h1__2026h2:005",
   "split": "test",
   "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for From 1-Link member bank ATM at Bank Alfalah?",
+  "template": "fee_on_date",
+  "question": "What was the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - FCY at Bank Alfalah on 15 February 2026?",
   "family": "alfalah_soc",
-  "today": "2026-03-17",
+  "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-03-17",
-   "end": "2026-03-17",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "As per actual + FED/Sales Tax (capped at Rs. 5,000/-)",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r20:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:006",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Has Bank Alfalah changed what it charges for From 1-Link member bank ATM since Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
+   "assumed_today": false,
+   "note": ""
   },
   "gold_value_text": "Rs. 4.67/- per enquiry",
   "gold_version": "alfalah_2026h1",
   "gold_cells": [
+   "alfalah_2025h2:p37:t0:r18:c1",
    "alfalah_2026h1:p40:t0:r18:c1"
   ],
   "gold_changed": true,
@@ -125,74 +151,25 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:006",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Can I still get Extension in Maturity of Usance Bills under (A-Import) at Meezan Bank without paying in Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs 2,000/- per bill",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r7:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:007",
+  "qid": "test:alfalah_2026h1__2026h2:007",
   "split": "test",
   "qtype": "text_visible",
   "template": "went_up",
-  "question": "Did the charge for Amendment to Contract registration (A-Import) at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs.1,500/- (Flat)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r6:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:008",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What was the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - FCY at Bank Alfalah on 15 August 2026?",
+  "question": "Did the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - PKR at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
    "assumed_today": false,
    "note": ""
   },
   "gold_value_text": "Flat PKR 10,000/",
   "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "alfalah_2026h2:p68:t0:r17:c2"
+   "alfalah_2026h1:p74:t0:r20:c3",
+   "alfalah_2026h2:p68:t0:r17:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -200,24 +177,24 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:009",
+  "qid": "test:meezan_2026h2__2027h1:008",
   "split": "test",
   "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Meezan Charge Card - VISA (Primary Card) (K - ADC Services (Cards)) since Jul–Dec 2026?",
+  "template": "fee_no_date",
+  "question": "How much does Meezan Bank charge for Platinum Card (Meezan VISA Debit Card), Issuance Fee?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
   },
-  "gold_value_text": "Rs. 12,000",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "10,000",
+  "gold_version": "meezan_2026h2",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r20:c3"
+   "meezan_2026h2:p14:t0:r3:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -225,49 +202,24 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:010",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Branch Banking SMS Alerts Subscription PKR Accounts (K - ADC Services (SMS)) since Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 250/- (Per month) Individual & Sole-Prop. A/c Rs. 600/- (Per month) Company Account (Free service for Meezan Senior Citizen & Asaan Student Account)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r24:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:011",
+  "qid": "test:alfalah_2025h2__2026h1:009",
   "split": "test",
   "qtype": "text_visible",
   "template": "fee_on_date",
-  "question": "If I had used Balance Enquiry at Bank Alfalah on 15 August 2025, what would it have cost?",
+  "question": "How much did Bank Alfalah charge for ATM/ Debit Card (Issuance and Annual Fee), Asaan Roshan Digital Account - PKR on 15 February 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2025-08-15",
-   "end": "2025-08-15",
-   "expression": "15 August 2025",
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs)",
-  "gold_version": "alfalah_2025h2",
+  "gold_value_text": "Gold Card issuance is Free however, Annual Fee of Rs. 5,000/- will be levied",
+  "gold_version": "alfalah_2026h1",
   "gold_cells": [
-   "alfalah_2025h2:p37:t0:r16:c1"
+   "alfalah_2026h1:p75:t0:r2:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -275,11 +227,36 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:012",
+  "qid": "test:alfalah_2026h1__2026h2:010",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Debit Card Replacement Fee, Roshan Digital Account - PKR?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 3,000/-",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p68:t0:r7:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:011",
   "split": "test",
   "qtype": "text_visible",
   "template": "went_up",
-  "question": "Did the charge for World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
+  "question": "Is World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank more expensive in Jan–Jun 2027 than in Jul–Dec 2026?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -301,24 +278,50 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:013",
+  "qid": "test:alfalah_2026h1__2026h2:012",
   "split": "test",
   "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Can I still get Meezan Charge Card - VISA (Supplementary Card) (K - ADC Services (Cards)) at Meezan Bank without paying in Jan–Jun 2027?",
-  "family": "meezan_soc",
+  "template": "what_changed",
+  "question": "Has Bank Alfalah changed what it charges for Debit Card Delivery Fee, Roshan Digital Account - PKR since Jan–Jun 2026?",
+  "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs. 6,000",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "Flat PKR 10,000",
+  "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r21:c3"
+   "alfalah_2026h1:p74:t0:r10:c3",
+   "alfalah_2026h2:p68:t0:r8:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:013",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "If I had used Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank on 15 August 2026, what would it have cost?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-08-15",
+   "end": "2026-08-15",
+   "expression": "15 August 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 45,000",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p14:t0:r4:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -329,21 +332,22 @@
   "qid": "test:meezan_2026h2__2027h1:014",
   "split": "test",
   "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "How much will Meezan Bank charge for Airway bill endorsement / Issuance of Shipping (A-Import) on 15 February 2027?",
+  "template": "what_changed",
+  "question": "Has Meezan Bank changed what it charges for Infinite Card (Meezan VISA Debit Card), Annual Fee since Jul–Dec 2026?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
+   "start": "2026-07-01",
+   "end": "2027-06-30",
+   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs 2,000/- (Flat)",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "50,000",
+  "gold_version": "meezan_2027h1",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r4:c3"
+   "meezan_2026h2:p14:t0:r4:c4",
+   "meezan_2027h1:p14:t0:r7:c4"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -355,7 +359,7 @@
   "split": "test",
   "qtype": "text_visible",
   "template": "fee_no_date",
-  "question": "What is the charge for Infinite Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank?",
+  "question": "How much does Meezan Bank charge for Infinite Card (Meezan VISA Debit Card), Annual Fee?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -376,108 +380,7 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:016",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for International Courier Charges (D-Export) at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "At actual, minimum Rs. 8,750/- per 500 grams",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r13:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:017",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for Debit Card Replacement Fee, Roshan Digital Account - PKR at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 3,000/-",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p68:t0:r7:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:018",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What will the charge for Handling of IERF/ILTFF/IFRE application (D-Export) at Meezan Bank be on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Nil",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r11:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h1__add_feb:019",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Is Cash Deposit Machine Charges, Amount 10,001 to 100,000 at Bank Alfalah more expensive from 1 February 2025 than before 1 February 2025?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-01-01",
-   "end": "2025-06-30",
-   "expression": "before and after 1 February 2025",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
-  "gold_version": "alfalah_2025h1_add_feb",
-  "gold_cells": [
-   "alfalah_2025h1:p61:t0:r11:c1",
-   "alfalah_2025h1_add_feb:p1:t0:r4:c5"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h1__add_feb:020",
+  "qid": "test:alfalah_2025h1__add_feb:016",
   "split": "test",
   "qtype": "text_visible",
   "template": "went_up",
@@ -503,24 +406,127 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:021",
+  "qid": "test:alfalah_2026h1__2026h2:017",
   "split": "test",
   "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Is Meezan Charge Card - VISA (Replacement) (K - ADC Services (Cards)) at Meezan Bank still free of charge in Jan–Jun 2027?",
-  "family": "meezan_soc",
+  "template": "went_up",
+  "question": "Did the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - FCY at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs. 6,000",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "Flat PKR 10,000/-",
+  "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r22:c3"
+   "alfalah_2026h1:p74:t0:r11:c2",
+   "alfalah_2026h2:p68:t0:r9:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:018",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "If I had used Other Bank Accounts (Cash Deposit Machine Charges), Up to Amount 10,000 at Bank Alfalah on 20 January 2025, what would it have cost?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-20",
+   "end": "2025-01-20",
+   "expression": "20 January 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Up to Amount 10,000 - Fee: Rs. 100",
+  "gold_version": "alfalah_2025h1",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:019",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "What is the charge for Balance Enquiry at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-03-17",
+  "gold_interval": {
+   "start": "2026-03-17",
+   "end": "2026-03-17",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "printed (On-Us ATMs) PKR 4.67/- Per transaction when receipt is printed (Off-Us ATMs)",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p40:t0:r16:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:020",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Cash Deposit Machine Charges, Amount 10,001 to 100,000 at Bank Alfalah change between before 1 February 2025 and from 1 February 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-06-30",
+   "expression": "before and after 1 February 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
+  "gold_version": "alfalah_2025h1_add_feb",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1",
+   "alfalah_2025h1_add_feb:p1:t0:r4:c5"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:021",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Did the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - PKR at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Flat PKR 10,000",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r11:c3",
+   "alfalah_2026h2:p68:t0:r9:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -531,22 +537,21 @@
   "qid": "test:meezan_2026h2__2027h1:022",
   "split": "test",
   "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for Platinum Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
+  "template": "fee_on_date",
+  "question": "What will the charge for Platinum Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank be on 15 February 2027?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "expression": "15 February 2027",
    "assumed_today": false,
    "note": ""
   },
   "gold_value_text": "12,000",
   "gold_version": "meezan_2027h1",
   "gold_cells": [
-   "meezan_2026h2:p14:t0:r3:c3",
-   "meezan_2027h1:p14:t0:r6:c3"
+   "meezan_2027h1:p14:t0:r6:c4"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -554,24 +559,25 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:023",
+  "qid": "test:meezan_2026h1__2026h2:023",
   "split": "test",
   "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Letter of Credit (Minimum charges) (A-Import) at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
+  "template": "what_changed",
+  "question": "Did the charge for Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank change between Jan–Jun 2026 and Jul–Dec 2026?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Minimum charges 2,325/-",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "Rs. 45,000",
+  "gold_version": "meezan_2026h2",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r2:c3"
+   "meezan_2026h1:p14:t0:r4:c3",
+   "meezan_2026h2:p14:t0:r4:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -579,12 +585,12 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:024",
+  "qid": "test:meezan_2026h2__2027h1:024",
   "split": "test",
   "qtype": "text_visible",
   "template": "fee_no_date",
-  "question": "What is the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - FCY at Bank Alfalah?",
-  "family": "alfalah_soc",
+  "question": "What is the charge for World Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank?",
+  "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
    "start": "2026-11-28",
@@ -593,10 +599,10 @@
    "assumed_today": true,
    "note": "No date in the question; answered as of today."
   },
-  "gold_value_text": "Flat PKR 10,000/-",
-  "gold_version": "alfalah_2026h2",
+  "gold_value_text": "27,500",
+  "gold_version": "meezan_2026h2",
   "gold_cells": [
-   "alfalah_2026h2:p68:t0:r9:c2"
+   "meezan_2026h2:p14:t0:r10:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -607,109 +613,8 @@
   "qid": "test:alfalah_2025h1__add_feb:025",
   "split": "test",
   "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for Other Bank Accounts (Cash Deposit Machine Charges), Up to Amount 10,000 at Bank Alfalah change between before 1 February 2025 and from 1 February 2025?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-01-01",
-   "end": "2025-06-30",
-   "expression": "before and after 1 February 2025",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Up to Amount 10,000 - Fee: Rs. 120 + FED",
-  "gold_version": "alfalah_2025h1_add_feb",
-  "gold_cells": [
-   "alfalah_2025h1:p61:t0:r11:c1",
-   "alfalah_2025h1_add_feb:p1:t0:r3:c5"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:026",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "How much will Meezan Bank charge for Branch Banking SMS Alerts Subscription FCY Accounts (K - ADC Services (SMS)) on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "USD 0.70 or eqv. - (Per month) Individual & Sole-Prop. A/c USD 1.50 or eqv. - (Per month) Corporates & Partnership A/c",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r25:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:027",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for Letter of Credit (Amendment and service charges) (A-Import) at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs 1,800/- (Flat)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r3:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:028",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "How much will Meezan Bank charge for Letter of Credit (a) Advising (D-Export) on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs.2,200/- for customers",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r9:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h1__add_feb:029",
-  "split": "test",
-  "qtype": "text_visible",
   "template": "went_up",
-  "question": "Is Cash Deposit Machine Charges, Amount 250,001 to 500,000 at Bank Alfalah more expensive from 1 February 2025 than before 1 February 2025?",
+  "question": "Did the charge for Cash Deposit Machine Charges, Amount 250,001 to 500,000 at Bank Alfalah go up from before 1 February 2025 to from 1 February 2025?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -724,6 +629,107 @@
   "gold_cells": [
    "alfalah_2025h1:p61:t0:r11:c1",
    "alfalah_2025h1_add_feb:p1:t0:r6:c5"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:026",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "What is the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - FCY at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Flat PKR 10,000/",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p68:t0:r17:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:027",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "What was the charge for From 1-Link member bank ATM at Bank Alfalah on 15 February 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 4.67/- per enquiry",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p40:t0:r18:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:028",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - PKR at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Flat PKR 10,000/",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r20:c3",
+   "alfalah_2026h2:p68:t0:r17:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:029",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "If I had used Platinum Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank on 15 August 2026, what would it have cost?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-08-15",
+   "end": "2026-08-15",
+   "expression": "15 August 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "10,000",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p14:t0:r3:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -756,24 +762,25 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:031",
+  "qid": "test:alfalah_2026h1__2026h2:031",
   "split": "test",
   "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Is Handling of EXIM / SBP Applications (D-Export) at Meezan Bank still free of charge in Jan–Jun 2027?",
-  "family": "meezan_soc",
+  "template": "what_changed",
+  "question": "Did the charge for Debit Card Replacement Fee, Roshan Digital Account - PKR at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "For Export Refinance Rs.600/- For Long Term Schemes Rs.2000/-",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "Rs. 3,000/-",
+  "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r12:c3"
+   "alfalah_2026h1:p74:t0:r9:c3",
+   "alfalah_2026h2:p68:t0:r7:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -784,8 +791,59 @@
   "qid": "test:meezan_2026h2__2027h1:032",
   "split": "test",
   "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "What will the charge for World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank be on 15 February 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "expression": "15 February 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "30,000",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2027h1:p14:t0:r11:c4"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:033",
+  "split": "test",
+  "qtype": "text_visible",
   "template": "went_up",
-  "question": "Did the charge for Registration of contract for Import on consignment basis (A-Import) at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
+  "question": "Is Debit Card Delivery Fee, Roshan Digital Account - PKR at Bank Alfalah more expensive in Jul–Dec 2026 than in Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Flat PKR 10,000",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r10:c3",
+   "alfalah_2026h2:p68:t0:r8:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:034",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Did the charge for Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -795,10 +853,11 @@
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "0.2%, minimum Rs. 2,500/-",
-  "gold_version": "meezan_2027h1_changes",
+  "gold_value_text": "50,000",
+  "gold_version": "meezan_2027h1",
   "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r5:c3"
+   "meezan_2026h2:p14:t0:r4:c3",
+   "meezan_2027h1:p14:t0:r7:c3"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -806,11 +865,11 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:033",
+  "qid": "test:meezan_2026h2__2027h1:035",
   "split": "test",
   "qtype": "text_visible",
   "template": "fee_no_date",
-  "question": "How much does Meezan Bank charge for Infinite Card (Meezan VISA Debit Card), Annual Fee?",
+  "question": "What is the charge for Infinite Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank?",
   "family": "meezan_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -831,7 +890,236 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h2__2027h1:034",
+  "qid": "test:meezan_2026h1__2026h2:036",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Infinite Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 45,000",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h1:p14:t0:r4:c4",
+   "meezan_2026h2:p14:t0:r4:c4"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:037",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "If I had used Cash Deposit Machine Charges, Amount 100,001 to 250,000 at Bank Alfalah on 20 January 2025, what would it have cost?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-20",
+   "end": "2025-01-20",
+   "expression": "20 January 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Amount 100,001 to 250,000 - Fee: Rs. 300",
+  "gold_version": "alfalah_2025h1",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:038",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - FCY at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Flat PKR 10,000/-",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r11:c2",
+   "alfalah_2026h2:p68:t0:r9:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:039",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Is Other Bank Accounts (Cash Deposit Machine Charges), Up to Amount 10,000 at Bank Alfalah more expensive from 1 February 2025 than before 1 February 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-06-30",
+   "expression": "before and after 1 February 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Up to Amount 10,000 - Fee: Rs. 120 + FED",
+  "gold_version": "alfalah_2025h1_add_feb",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1",
+   "alfalah_2025h1_add_feb:p1:t0:r3:c5"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:040",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "What was the charge for Balance Enquiry at Bank Alfalah on 15 February 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "printed (On-Us ATMs) PKR 4.67/- Per transaction when receipt is printed (Off-Us ATMs)",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p40:t0:r16:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:041",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Did the charge for Cash Deposit Machine Charges, Amount 10,001 to 100,000 at Bank Alfalah go up from before 1 February 2025 to from 1 February 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-06-30",
+   "expression": "before and after 1 February 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
+  "gold_version": "alfalah_2025h1_add_feb",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1",
+   "alfalah_2025h1_add_feb:p1:t0:r4:c5"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:042",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "What is the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - PKR at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Flat PKR 10,000",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p68:t0:r9:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:043",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "How much does Meezan Bank charge for Platinum Card (Meezan VISA Debit Card), Annual Fee?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "10,000",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p14:t0:r3:c4"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:044",
+  "split": "test",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "If I had used Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank on 15 February 2026, what would it have cost?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "42,500",
+  "gold_version": "meezan_2026h1",
+  "gold_cells": [
+   "meezan_2026h1:p14:t0:r4:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:045",
   "split": "test",
   "qtype": "text_visible",
   "template": "what_changed",
@@ -857,329 +1145,53 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h1__2026h2:035",
+  "qid": "test:alfalah_2025h1__add_feb:046",
   "split": "test",
   "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What was the charge for Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank on 15 August 2026?",
-  "family": "meezan_soc",
+  "template": "what_changed",
+  "question": "Did the charge for Cash Deposit Machine Charges, Amount 250,001 to 500,000 at Bank Alfalah change between before 1 February 2025 and from 1 February 2025?",
+  "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
+   "start": "2025-01-01",
+   "end": "2025-06-30",
+   "expression": "before and after 1 February 2025",
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs. 45,000",
+  "gold_value_text": "Amount 250,001 to 500,000 - Fee: Rs. 600 + FED",
+  "gold_version": "alfalah_2025h1_add_feb",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1",
+   "alfalah_2025h1_add_feb:p1:t0:r6:c5"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:047",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Women First Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "500",
   "gold_version": "meezan_2026h2",
   "gold_cells": [
-   "meezan_2026h2:p14:t0:r4:c3"
+   "meezan_2026h1:p14:t0:r5:c3",
+   "meezan_2026h2:p14:t0:r5:c3"
   ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:036",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - PKR at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Flat PKR 10,000",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p68:t0:r9:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:037",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Platinum Card (Meezan VISA Debit Card), Annual Fee at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "12,000",
-  "gold_version": "meezan_2027h1",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r3:c4",
-   "meezan_2027h1:p14:t0:r6:c4"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:038",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for Infinite Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "50,000",
-  "gold_version": "meezan_2027h1",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r4:c3",
-   "meezan_2027h1:p14:t0:r7:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:039",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for Debit Card Delivery Fee, Roshan Digital Account - PKR at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Flat PKR 10,000",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p68:t0:r8:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:040",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Is Import Business Performance Certificate (A-Import) at Meezan Bank still free of charge in Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs 1,000/-",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r8:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:041",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What was the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - PKR at Bank Alfalah on 15 February 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "As per actual + FED/Sales Tax (capped at Rs. 5,000/-)",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2026h1:p74:t0:r20:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:042",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Is Premium Infinite Metal Debit Card - VISA (K - ADC Services (Cards)) at Meezan Bank still free of charge in Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 100,000",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r23:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:043",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What will the charge for Handling charges on collection of Export Development Surcharge (D-Export) at Meezan Bank be on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Nil",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r10:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:044",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Assignment of Proceeds to Other Banks and upfront document handling (D-Export) since Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Nil",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r14:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:045",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for From 1-Link member bank ATM at Bank Alfalah go up from Jul–Dec 2025 to Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-07-01",
-   "end": "2026-06-30",
-   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 4.67/- per enquiry",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2025h2:p37:t0:r18:c1",
-   "alfalah_2026h1:p40:t0:r18:c1"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:046",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Extension in Maturity of Usance Bills under (A-Import) since Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs 2,000/- per bill",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r7:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:047",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "How much will Meezan Bank charge for Amendment to Contract registration (A-Import) on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs.1,500/- (Flat)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r6:c3"
-  ],
-  "gold_changed": true,
+  "gold_changed": false,
   "rewritten_by_hand": false,
   "draft": true,
   "annotator": "auto-generated from extracted tables, unchecked"
@@ -1187,568 +1199,9 @@
  {
   "qid": "test:alfalah_2026h1__2026h2:048",
   "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - FCY at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Flat PKR 10,000/",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p68:t0:r17:c2"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:049",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "condition_applies",
-  "question": "Is Meezan Charge Card - VISA (Primary Card) (K - ADC Services (Cards)) at Meezan Bank still free of charge in Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-01-01",
-   "end": "2027-06-30",
-   "expression": "in Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 12,000",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r20:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:050",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "What will the charge for Branch Banking SMS Alerts Subscription PKR Accounts (K - ADC Services (SMS)) at Meezan Bank be on 15 February 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2027-02-15",
-   "end": "2027-02-15",
-   "expression": "15 February 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 250/- (Per month) Individual & Sole-Prop. A/c Rs. 600/- (Per month) Company Account (Free service for Meezan Senior Citizen & Asaan Student Account)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r24:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:051",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Balance Enquiry at Bank Alfalah go up from Jul–Dec 2025 to Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-07-01",
-   "end": "2026-06-30",
-   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "printed (On-Us ATMs) PKR 4.67/- Per transaction when receipt is printed (Off-Us ATMs)",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2025h2:p37:t0:r16:c1",
-   "alfalah_2026h1:p40:t0:r16:c1"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:052",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_no_date",
-  "question": "What is the charge for World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "27,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r10:c4"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:053",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "what_changed",
-  "question": "Did the charge for Meezan Charge Card - VISA (Supplementary Card) (K - ADC Services (Cards)) at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 6,000",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r21:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:054",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Airway bill endorsement / Issuance of Shipping (A-Import) at Meezan Bank go up from Jul–Dec 2026 to Jan–Jun 2027?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs 2,000/- (Flat)",
-  "gold_version": "meezan_2027h1_changes",
-  "gold_cells": [
-   "meezan_2027h1_changes:p1:t0:r4:c3"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:055",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for Checking Accounts (Including Kafalah) (Membership Criteria) at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Equivalent to PKR 3 Million or more",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r3:c7",
-   "meezan_2026h2:p17:t0:r3:c7"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:056",
-  "split": "test",
   "qtype": "control",
   "template": "what_changed",
-  "question": "Did the charge for Checking Accounts (Including Kafalah) (Membership Criteria) at Meezan Bank change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Equivalent to PKR 3 Million or more",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r3:c1",
-   "meezan_2026h2:p17:t0:r3:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:057",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Cheque Book, Asaan Roshan Digital Account - PKR at Bank Alfalah on 15 August 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "First cheque book of 25 leaves free, subsqeuent cheque books to be issued at Rs. 22.5/- per leaf",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p69:t0:r1:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:058",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Bank Alfalah charge for Issuance of Rupee Traveller’s Cheque?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 12/- per RTC",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p50:t0:r10:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:059",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Meezan Bank charge for Gold Card (Meezan VISA Debit Card), Annual Fee?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "4,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r2:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:060",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for Commitment Fee/Up-front Fee at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "0.50% - 1.00% (on sanction/renewal) or as per arrangement approved by the Credit and Business authorities (if mentioned in the approval/ sanction advice).",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p26:t0:r0:c1",
-   "alfalah_2026h2:p24:t0:r0:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:061",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Issuance of SBP/NBP Cheque (if permissible by SBP) at Bank Alfalah on 15 August 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 500/- per transaction",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p48:t0:r11:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:062",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for FCY Debit Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "USD 15",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p14:t0:r11:c4",
-   "meezan_2026h2:p14:t0:r11:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:063",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "If I had used Classic Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank on 15 February 2026, what would it have cost?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "3,500",
-  "gold_version": "meezan_2026h1",
-  "gold_cells": [
-   "meezan_2026h1:p14:t0:r8:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:064",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for 3- Cheque Return Charges at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 100/- per dishonored cheque.",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p30:t0:r3:c1",
-   "alfalah_2026h2:p28:t0:r3:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:065",
-  "split": "test",
-  "qtype": "control",
-  "template": "condition_applies",
-  "question": "Can I still get Inter Bank Fund Transfer (local), Roshan Digital Account - PKR at Bank Alfalah without paying in Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "expression": "in Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Free",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p74:t0:r16:c3",
-   "alfalah_2026h2:p68:t0:r13:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:066",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Meezan Bank charge for Meezan PayPak Debit Card (K - ADC Services), Issuance Fee?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "2,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r12:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:067",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Has Bank Alfalah changed what it charges for To mark lien on securities not issued by us since Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 550/- (service charges)",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p26:t0:r4:c1",
-   "alfalah_2026h2:p24:t0:r4:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:068",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Is Wire Transfer, Asaan Roshan Digital Account - FCY at Bank Alfalah more expensive in Jul–Dec 2026 than in Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Free, However, correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e.< $5,000/- and > $5,000/-",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p75:t0:r8:c2",
-   "alfalah_2026h2:p69:t0:r8:c2"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:069",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Meezan Bank charge for World Card (Meezan MasterCard Debit Card), Annual Fee?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "27,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r10:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:070",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for C orporate Borrower at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "question": "Has Bank Alfalah changed what it charges for C orporate Borrower since Jan–Jun 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -1770,11 +1223,11 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:071",
+  "qid": "test:alfalah_2026h1__2026h2:049",
   "split": "test",
   "qtype": "control",
   "template": "fee_on_date",
-  "question": "What was the charge for Issuance of Freight Certificate for imports on FOB at Bank Alfalah on 15 August 2026?",
+  "question": "What was the charge for 2- Late Payment Charges at Bank Alfalah on 15 August 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -1784,10 +1237,10 @@
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs. 1,800/-",
+  "gold_value_text": "0.1% per day of the overdue Instalment.",
   "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "alfalah_2026h2:p15:t0:r10:c1"
+   "alfalah_2026h2:p28:t0:r2:c1"
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
@@ -1795,364 +1248,7 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:072",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for P rocessing Fe e (Up-front with LAF) at Bank Alfalah on 15 August 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 8,500/- or 0.2% of the loan amount, whichever is higher.",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p27:t0:r1:c2"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:073",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Is Pay via other Bank Debit and Credit Card at Bank Alfalah more expensive in Jul–Dec 2026 than in Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Up to 3% of transaction amount per transaction + FED",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p67:t0:r4:c1",
-   "alfalah_2026h2:p61:t0:r21:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:074",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for Beaconhouse School Fee Payment at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 25/- per transaction",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p67:t0:r14:c1",
-   "alfalah_2026h2:p62:t0:r3:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:075",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "What is the charge for PRC Issuance Charges for over 1 year period at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 400/-",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p47:t0:r9:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:076",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Bank Alfalah charge for Amendment involving increase in, 1% amount of TCs sold minimum Rs. 200/-.?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 1,400/- per",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p21:t0:r12:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:077",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for Meezan PayPak Debit Card (K - ADC Services), Issuance Fee at Meezan Bank change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "2,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p14:t0:r12:c3",
-   "meezan_2026h2:p14:t0:r12:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:078",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "If I had used Additional Lease Rentals at Bank Alfalah on 15 February 2026, what would it have cost?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "0.1% per day of the overdue rental principal amount.",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2026h1:p31:t0:r5:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:079",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for Merchant Discount Rate at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Upto 2.50%*",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p48:t0:r12:c1",
-   "alfalah_2026h2:p46:t0:r12:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:080",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for Debit Card Delivery Fee, Roshan Digital Account - FCY at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Not applicable",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p74:t0:r10:c2",
-   "alfalah_2026h2:p68:t0:r8:c2"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:081",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for World Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "27,500",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p14:t0:r10:c3",
-   "meezan_2026h2:p14:t0:r10:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:082",
-  "split": "test",
-  "qtype": "control",
-  "template": "condition_applies",
-  "question": "Is Alfa, Asaan Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "expression": "in Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Free",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p75:t0:r5:c3",
-   "alfalah_2026h2:p69:t0:r5:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:083",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Checking Accounts, Term Deposit Certificates & Islamic Naya Pakistan Certificates (Membership Criteria) at Meezan Bank on 15 February 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Not Applicable",
-  "gold_version": "meezan_2026h1",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r5:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:084",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "What is the charge for FCY Debit Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "USD 15",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p14:t0:r11:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:085",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "If I had used NOC issuing charges for each Form 'E' at Bank Alfalah on 15 February 2026, what would it have cost?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 600/- per form",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2026h1:p21:t0:r7:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:086",
+  "qid": "test:alfalah_2026h1__2026h2:050",
   "split": "test",
   "qtype": "control",
   "template": "fee_no_date",
@@ -2177,213 +1273,7 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:087",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Did the charge for NOC for entitlement against EE statement at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 1,750/- per NOC",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p21:t0:r8:c1",
-   "alfalah_2026h2:p19:t0:r8:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:088",
-  "split": "test",
-  "qtype": "control",
-  "template": "condition_applies",
-  "question": "Can I still get Transaction Charges at Bank Alfalah without paying in Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2026-12-31",
-   "expression": "in Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "NIL",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p52:t0:r15:c4",
-   "alfalah_2026h2:p50:t0:r15:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:089",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for Checking Accounts, Term Deposit Certificates & Islamic Naya Pakistan Certificates (Membership Criteria) at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Not Applicable",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r5:c1",
-   "meezan_2026h2:p17:t0:r5:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:090",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "If I had used Roshan Apna Ghar (Disbursed Amount) (Membership Criteria) at Meezan Bank on 15 February 2026, what would it have cost?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Equivalent to PKR 8 Million or more",
-  "gold_version": "meezan_2026h1",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r6:c7"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:091",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for Handling of ERS Application at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Rs. 900/-",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p21:t0:r12:c1",
-   "alfalah_2026h2:p19:t0:r12:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:092",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Has Bank Alfalah changed what it charges for Cheque Book, Asaan Roshan Digital Account - FCY since Jul–Dec 2025?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-07-01",
-   "end": "2026-06-30",
-   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "First Cheque Book-free (25 leaves) Subsequent Cheque Book - Rs. 22.5/- per leaf",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2025h2:p71:t0:r1:c2",
-   "alfalah_2026h1:p75:t0:r1:c2"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:093",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "What is the charge for Issuance of Business Performance Certificate for previous years at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 1,000/- per certificate",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p15:t0:r13:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:094",
-  "split": "test",
-  "qtype": "control",
-  "template": "went_up",
-  "question": "Did the charge for Bank Alfalah ATM - Biometric Verification at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Up to PKR 25+FED per transaction Annual Subscription: Up to PKR 2500+ FED for Annual Subscription",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p67:t0:r15:c1",
-   "alfalah_2026h2:p62:t0:r4:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:095",
+  "qid": "test:alfalah_2025h2__2026h1:051",
   "split": "test",
   "qtype": "control",
   "template": "condition_applies",
@@ -2409,138 +1299,11 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:096",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "How much does Bank Alfalah charge for FI Issuance?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 100/- per transaction",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p15:t0:r6:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:097",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Paper Receipt Printing Fee (within Pakistan), Roshan Digital Account - PKR at Bank Alfalah on 15 August 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "On BAFL ATM: PKR 5 for BAF customer PKR 4.67 for 1Link customer",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p68:t0:r24:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h1__2026h2:098",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Checking Accounts (Including Kafalah) (Membership Criteria) since Jan–Jun 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Equivalent to PKR 10 Million or more",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h1:p16:t0:r3:c4",
-   "meezan_2026h2:p17:t0:r3:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:099",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "What is the charge for Letter of Credit cancellation at Bank Alfalah?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Rs. 2,400/- plus SWIFT charges.",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h2:p15:t0:r2:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h2__2026h1:100",
-  "split": "test",
-  "qtype": "control",
-  "template": "condition_applies",
-  "question": "Is E Statements, Asaan Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-06-30",
-   "expression": "in Jan–Jun 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Free",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2025h2:p71:t0:r7:c3",
-   "alfalah_2026h1:p75:t0:r7:c3"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:101",
+  "qid": "test:alfalah_2026h1__2026h2:052",
   "split": "test",
   "qtype": "control",
   "template": "went_up",
-  "question": "Did the charge for Features at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "question": "Did the charge for FOC (Free of cost) FI at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -2550,11 +1313,11 @@
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Rs. 43",
+  "gold_value_text": "Rs. 1,200/- per FOC",
   "gold_version": "alfalah_2026h2",
   "gold_cells": [
-   "alfalah_2026h1:p70:t0:r18:c1",
-   "alfalah_2026h2:p65:t0:r11:c1"
+   "alfalah_2026h1:p17:t0:r9:c1",
+   "alfalah_2026h2:p15:t0:r9:c1"
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
@@ -2562,19 +1325,19 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:102",
+  "qid": "test:alfalah_2026h1__2026h2:053",
   "split": "test",
   "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Project Examination/Term Loan Due Diligence Fee at Bank Alfalah on 15 August 2026?",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Project Examination/Term Loan Due Diligence Fee?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
-   "start": "2026-08-15",
-   "end": "2026-08-15",
-   "expression": "15 August 2026",
-   "assumed_today": false,
-   "note": ""
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
   },
   "gold_value_text": "1.5% of project facility requested or as arrangement approved by the Credit and Business authorities.",
   "gold_version": "alfalah_2026h2",
@@ -2587,11 +1350,446 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2025h2__2026h1:103",
+  "qid": "test:alfalah_2026h1__2026h2:054",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Confirmation/Cancellation, 1% amount of TCs sold minimum Rs. 200/-. at Bank Alfalah on 15 February 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "quarter or part thereof minimum Rs. 500/- In case of cancellation Rs. 1,500/-.",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p23:t0:r24:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:055",
   "split": "test",
   "qtype": "control",
   "template": "what_changed",
-  "question": "Has Bank Alfalah changed what it charges for ATM/ Debit Card (Issuance and Annual Fee), Asaan Roshan Digital Account - FCY since Jul–Dec 2025?",
+  "question": "Has Meezan Bank changed what it charges for Checking Accounts (Including Kafalah) (Membership Criteria) since Jul–Dec 2026?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2027-06-30",
+   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Equivalent to PKR 10 Million or more",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2026h2:p17:t0:r3:c4",
+   "meezan_2027h1:p17:t0:r3:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:056",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Has Bank Alfalah changed what it charges for Confirmation/Cancellation since Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "0.25% per",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p23:t0:r23:c4",
+   "alfalah_2026h2:p21:t0:r23:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:057",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Obtaining SBP approval for Trade Transactions except 'Reply to Show Cause/Legal Notice' at Bank Alfalah on 15 February 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-02-15",
+   "end": "2026-02-15",
+   "expression": "15 February 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 1,250/- per case.",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p21:t0:r15:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:058",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Transaction Charges at Bank Alfalah still free of charge in Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "expression": "in Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "NIL",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p52:t0:r15:c4",
+   "alfalah_2026h2:p50:t0:r15:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:059",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Cheque Book, Asaan Roshan Digital Account - PKR at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "First cheque book of 25 leaves free, subsqeuent cheque books to be issued at Rs. 22.5/- per leaf",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p69:t0:r1:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:060",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Debit Card Replacement Fee, Roshan Digital Account - FCY at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Not applicable",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r9:c2",
+   "alfalah_2026h2:p68:t0:r7:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:061",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Alfa, Asaan Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-06-30",
+   "expression": "in Jan–Jun 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2025h2:p71:t0:r5:c3",
+   "alfalah_2026h1:p75:t0:r5:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:062",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "How much did Bank Alfalah charge for FI Issuance on 15 August 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-08-15",
+   "end": "2026-08-15",
+   "expression": "15 August 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 100/- per transaction",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p15:t0:r6:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:063",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Roshan Apna Ghar (Disbursed Amount) (Membership Criteria) at Meezan Bank?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Not Applicable",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p17:t0:r6:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:064",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Account Balance Inquiry, Roshan Digital Account - FCY at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r3:c2",
+   "alfalah_2026h2:p68:t0:r3:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:065",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Storage Charges at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 50/- per pack per day",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p24:t0:r4:c1",
+   "alfalah_2026h2:p22:t0:r4:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:066",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What will the charge for Titanium Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank be on 15 February 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "expression": "15 February 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "5,000",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2027h1:p14:t0:r10:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:067",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Can I still get Alfa, Asaan Roshan Digital Account - FCY at Bank Alfalah without paying in Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "expression": "in Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p75:t0:r5:c2",
+   "alfalah_2026h2:p69:t0:r5:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:068",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is E Statements, Asaan Roshan Digital Account - FCY at Bank Alfalah still free of charge in Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "expression": "in Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p75:t0:r7:c2",
+   "alfalah_2026h2:p69:t0:r7:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:069",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Inter Bank Fund Transfer (local), Roshan Digital Account - PKR?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p68:t0:r13:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:070",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Is Amount Upto (A - Import (i) Letter of Credit), Subsequent quarters or part thereof at Meezan Bank more expensive in Jul–Dec 2026 than in Jan–Jun 2026?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "1,250",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h1:p4:t0:r2:c3",
+   "meezan_2026h2:p4:t0:r2:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:071",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Cheque Book, Asaan Roshan Digital Account - FCY at Bank Alfalah change between Jul–Dec 2025 and Jan–Jun 2026?",
   "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
@@ -2601,11 +1799,11 @@
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "Not applicable",
+  "gold_value_text": "First Cheque Book-free (25 leaves) Subsequent Cheque Book - Rs. 22.5/- per leaf",
   "gold_version": "alfalah_2026h1",
   "gold_cells": [
-   "alfalah_2025h2:p71:t0:r2:c2",
-   "alfalah_2026h1:p75:t0:r2:c2"
+   "alfalah_2025h2:p71:t0:r1:c2",
+   "alfalah_2026h1:p75:t0:r1:c2"
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
@@ -2613,12 +1811,12 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h1__2026h2:104",
+  "qid": "test:alfalah_2026h1__2026h2:072",
   "split": "test",
   "qtype": "control",
   "template": "fee_on_date",
-  "question": "What was the charge for Women First Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank on 15 February 2026?",
-  "family": "meezan_soc",
+  "question": "What was the charge for Fixed Fees at Bank Alfalah on 15 February 2026?",
+  "family": "alfalah_soc",
   "today": "2026-11-28",
   "gold_interval": {
    "start": "2026-02-15",
@@ -2627,10 +1825,625 @@
    "assumed_today": false,
    "note": ""
   },
-  "gold_value_text": "500",
-  "gold_version": "meezan_2026h1",
+  "gold_value_text": "NIL",
+  "gold_version": "alfalah_2026h1",
   "gold_cells": [
-   "meezan_2026h1:p14:t0:r5:c3"
+   "alfalah_2026h1:p48:t0:r10:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:073",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Processing Fee – Meezan Solar (Residential) (S - Meezan Consumer Ease), Rs. 2,200/- at Meezan Bank change between Jul–Dec 2026 and Jan–Jun 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2027-06-30",
+   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 6,000/-",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2026h2:p21:t0:r1:c2",
+   "meezan_2027h1:p21:t0:r1:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:074",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Titanium Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "5,000",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h1:p14:t0:r9:c3",
+   "meezan_2026h2:p14:t0:r9:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:075",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "How much does Meezan Bank charge for Gold Card (Meezan VISA Debit Card), Annual Fee?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "4,500",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p14:t0:r2:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:076",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Mortgage** Salary Credit at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "PKR 30 Million PKR 1 Million",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p12:t0:r1:c1",
+   "alfalah_2026h2:p11:t1:r1:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:077",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What will the charge for Classic Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank be on 15 February 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "expression": "15 February 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "3,500",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2027h1:p14:t0:r9:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:078",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Can I still get Kids & Teens Card (Meezan VISA Debit Card), Issuance Fee at Meezan Bank without paying in Jan–Jun 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "expression": "in Jan–Jun 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2026h2:p14:t0:r6:c3",
+   "meezan_2027h1:p14:t0:r2:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:079",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Checking Accounts (Including Kafalah) (Membership Criteria) at Meezan Bank?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Equivalent to PKR 3 Million or more",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p17:t0:r3:c7"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:080",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Wire Transfer, Asaan Roshan Digital Account - FCY at Bank Alfalah go up from Jul–Dec 2025 to Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free, However, correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e.< $5,000/- and > $5,000/-",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2025h2:p71:t0:r8:c2",
+   "alfalah_2026h1:p75:t0:r8:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:081",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Discrepant Documents Charges at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities.",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p20:t0:r3:c1",
+   "alfalah_2026h2:p18:t0:r3:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:082",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Amendment involving increase in, 1% amount of TCs sold minimum Rs. 200/-. at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 1,400/- per",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p23:t0:r12:c1",
+   "alfalah_2026h2:p21:t0:r12:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:083",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Can I still get Application Processing for CDC, Roshan Digital Account - FCY at Bank Alfalah without paying in Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "expression": "in Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r22:c2",
+   "alfalah_2026h2:p68:t0:r19:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:084",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What will the charge for FCY Debit Card (Meezan MasterCard Debit Card), Issuance Fee at Meezan Bank be on 15 February 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "expression": "15 February 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "USD 15",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2027h1:p14:t0:r12:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h1__2026h2:085",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Checking Accounts (Including Kafalah) (Membership Criteria) at Meezan Bank?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Equivalent to PKR 3 Million or more",
+  "gold_version": "meezan_2026h2",
+  "gold_cells": [
+   "meezan_2026h2:p17:t0:r3:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:086",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Has Bank Alfalah changed what it charges for 10-V ehicle Repossession Charges since Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Up to Rs. 100,000/-",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p30:t0:r10:c1",
+   "alfalah_2026h2:p28:t0:r10:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:087",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Pay via other Bank Debit and Credit Card at Bank Alfalah on 15 August 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-08-15",
+   "end": "2026-08-15",
+   "expression": "15 August 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Up to 3% of transaction amount per transaction + FED",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p61:t0:r21:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h1__add_feb:088",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Bank Alfalah Accounts (Cash Deposit Machine Charges) at Bank Alfalah still free of charge from 1 February 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-02-01",
+   "end": "2025-06-30",
+   "expression": "in Feb–Jun 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2025h1_add_feb",
+  "gold_cells": [
+   "alfalah_2025h1:p61:t0:r11:c1",
+   "alfalah_2025h1_add_feb:p1:t0:r2:c5"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:089",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Issuance of Rupee Traveller’s Cheque at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 12/- per RTC",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p50:t0:r10:c4"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:090",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Rs. 1,000/- per visit per site, As per actual at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 1,000/- per visit per site",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p26:t1:r4:c1",
+   "alfalah_2026h2:p24:t1:r4:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:091",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "If I had used Duplicate Debit Card, Roshan Digital Account - FCY at Bank Alfalah on 15 August 2025, what would it have cost?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-08-15",
+   "end": "2025-08-15",
+   "expression": "15 August 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Not applicable",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p70:t0:r12:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:092",
+  "split": "test",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for P rocessing Fe e (Up-front with LAF) at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 8,500/- or 0.2% of the loan amount, whichever is higher.",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p29:t0:r1:c2",
+   "alfalah_2026h2:p27:t0:r1:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:093",
+  "split": "test",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Export Performance Verification at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 1,200/- per EE form",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h2:p19:t0:r13:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:meezan_2026h2__2027h1:094",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Can I still get Free (Duplicate Statement of Account) at Meezan Bank without paying in Jan–Jun 2027?",
+  "family": "meezan_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2027-01-01",
+   "end": "2027-06-30",
+   "expression": "in Jan–Jun 2027",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "meezan_2027h1",
+  "gold_cells": [
+   "meezan_2026h2:p19:t1:r3:c1",
+   "meezan_2027h1:p19:t1:r3:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:095",
+  "split": "test",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Application Processing for CDC, Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31",
+   "expression": "in Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p74:t0:r22:c3",
+   "alfalah_2026h2:p68:t0:r19:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2026h1__2026h2:096",
+  "split": "test",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Project Examination Fee at Bank Alfalah change between Jan–Jun 2026 and Jul–Dec 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-12-31",
+   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Maximum 0.5% of the project facility approved.",
+  "gold_version": "alfalah_2026h2",
+  "gold_cells": [
+   "alfalah_2026h1:p31:t0:r11:c1",
+   "alfalah_2026h2:p29:t0:r11:c1"
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
