@@ -1,0 +1,50 @@
+{
+ "doc_id": "meezan_2025h2",
+ "page": 17,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Account Category",
+     "Criteria for Individual & Sole Proprietors",
+     "Criteria for Partnership entities*",
+     "Criteria for Roshan Digital Customers**",
+     "Criteria for Salaried Customers"
+    ],
+    [
+     "Checking Accounts (Including Kafalah)",
+     "Equivalent to PKR 3 Million or more",
+     "Equivalent to PKR 10 Million or more",
+     "Equivalent to PKR 3 Million or more",
+     "Customers with gross salary of PKR 750,000 or more, being credited in Meezan Payroll Partner (MPP) Accounts are eligible for Premium Banking irrespective of Deposit Balance."
+    ],
+    [
+     "Checking Accounts & Term Deposit Certificates",
+     "Equivalent to PKR 5 Million or more",
+     "Equivalent to PKR 10 Million or more",
+     "Equivalent to PKR 5 Million or more",
+     ""
+    ],
+    [
+     "Checking Accounts, Term Deposit Certificates & Islamic Naya Pakistan Certificates",
+     "Not Applicable",
+     "Not Applicable",
+     "Equivalent to PKR 10 Million or more",
+     ""
+    ],
+    [
+     "Roshan Apna Ghar (Disbursed Amount)",
+     "Not Applicable",
+     "Not Applicable",
+     "Equivalent to PKR 8 Million or more",
+     ""
+    ]
+   ]
+  }
+ ]
+}

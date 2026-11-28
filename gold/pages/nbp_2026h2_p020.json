@@ -1,0 +1,259 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 20,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "323951C0=161-",
+     "",
+     "3一j9121 (LCY/FCY)",
+     "17.15 (a)"
+    ],
+    [
+     "| 29",
+     "",
+     "rol iii 12165A4",
+     "17.15 (b)"
+    ],
+    [
+     "| ete BIG 2k FU 321- 010$250001=",
+     "",
+     "",
+     "1d"
+    ],
+    [
+     "- wg",
+     "",
+     "Tes AEN = 2",
+     "17.16"
+    ],
+    [
+     "2 hue iL Ge de BE dots Sp LS p= 0 go BE mf . - A SAIL Hs Prin id Zp Eid al Fee oli 55 U",
+     "",
+     "",
+     "Ee"
+    ],
+    [
+     "",
+     "",
+     "- = -",
+     "17.17"
+    ],
+    [
+     "- - . FEA ah Edn 0.80%@元 え3C≤=251=",
+     "",
+     "SHELF",
+     "17.18"
+    ],
+    [
+     "",
+     "",
+     "- To IFTs UGO",
+     "17.19 (i)"
+    ],
+    [
+     "= 2001=",
+     "",
+     "RTGS H (1907)",
+     "(ii)"
+    ],
+    [
+     "JTFED+-/425",
+     "",
+     "rk Ae i . Cl Sima SUS fi ted Te",
+     "17.20"
+    ],
+    [
+     "NU RCT Vt AP FLU td",
+     "",
+     "",
+     "POF"
+    ],
+    [
+     "(Free By SBP)",
+     "",
+     "",
+     "17.21"
+    ],
+    [
+     "Sig ee Be 226/=",
+     "",
+     "AAA Sebi hd ¥",
+     "17.22 (a)"
+    ],
+    [
+     "Fe",
+     "",
+     "edie SHEE",
+     "(b)"
+    ],
+    [
+     "53-6251=",
+     "",
+     "",
+     "17.23"
+    ],
+    [
+     "(63-5)1001-",
+     "",
+     "- a - SEF 55 CCOSE",
+     "17.24"
+    ],
+    [
+     "201=",
+     "",
+     "() )",
+     "17.25"
+    ],
+    [
+     "10÷",
+     "(105) SS NBP/5110",
+     "",
+     "17.26"
+    ],
+    [
+     "6FED+-/400",
+     "",
+     "LL dwg A ol 61-15",
+     "17.27"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "",
+     "17.15 (a) Issuance of Cheque Book (LCY/FCY)",
+     "Rs.16/- per leaf (plus excise duty if any)",
+     ""
+    ],
+    [
+     "",
+     "Mailing charges for Cheque Book",
+     "Actual.",
+     ""
+    ],
+    [
+     "17.15 (b)",
+     "Issuance of Special Cheques in A4 Paper Rs.32/- per leaf",
+     "",
+     ""
+    ],
+    [
+     "Note",
+     "No Charges will be recovered from customers maintaining deposit balances of US$ 25,000/- and above or equivalent of Rs.1.00 (M) and Bank Staff are also exempt from levy of this charge.",
+     "",
+     ""
+    ],
+    [
+     "17.16",
+     "Charges from employer on Salary Disbursement Services.",
+     "as per arrangements",
+     ""
+    ],
+    [
+     "Note",
+     "A number of Commercial Organizations (other than Govt.and Semi-Govt. and Autonomous Bodies) disburse salary to their employees through our branches. Where such organizations do not maintain sufficient funds or route sufficient business through our bank to justify workload ofsalary disbursement, bank is justified to claim charges from them for the additional workload. We can not charge individual accounts under Prudential Regulations.We can however, charge the employers\\ where they do not maintain sufficient funds nor route ancillary business through our bank. We must charge them for disbursement of salary to their employees.",
+     "",
+     ""
+    ],
+    [
+     "17.17",
+     "| Inland Travellers Cheque (other than NBP if any)",
+     "Discontinued",
+     ""
+    ],
+    [
+     "17.18",
+     "Authorities to encash cheques",
+     "No commission by issuing branch but charges on purchase of cheques will be recovered @ 0.80% Minimum Rs.25/-plus Courier Charges.",
+     ""
+    ],
+    [
+     "17.19",
+     "PRISM Transaction Charges",
+     "",
+     ""
+    ],
+    [
+     "(i)",
+     "All Interbank Fund Tranfers (IFTs) including customer Transfers (RTGS)",
+     "Rs200/- from Remitting Bank.",
+     ""
+    ],
+    [
+     "(ii)",
+     "Government Securites Transactions (excluding Transaction with SBP)",
+     "Rs 200/- From Buyer of Securities (Bank Sending MT-541)",
+     ""
+    ],
+    [
+     "| 17.20",
+     "Special Same Day Clearing through NIFT for cheques over 0.5 (M)",
+     "Rs. 425/- + FED Per Instrument",
+     ""
+    ],
+    [
+     "| Note",
+     "Collection charges will not be recovered on cheques drawn on cities within catchment area of same NIFT office and will be handled as local clearing E.G. Islamabad & Rawalpindi",
+     "",
+     ""
+    ],
+    [
+     "17.21",
+     "RTGS Charges",
+     "(Free By SBP)",
+     ""
+    ],
+    [
+     "17.22 (a)",
+     "Arms License Fee For License issued by (Govt of sindh)",
+     "Rs.26/- Per Challan + FED Charges",
+     ""
+    ],
+    [
+     "(b)",
+     "Arms License Fee For License issued by (Govt of KPK)",
+     "Rs.25/- Per Challan + FED Charges",
+     ""
+    ],
+    [
+     "17.23",
+     "Passport Fee",
+     "Rs.25/- Per Challan + FED Charges",
+     ""
+    ],
+    [
+     "17.24",
+     "Passport Fee Through Passport fee collection through Digital Channel branchless banking channel",
+     "Rs. 100/- ( Exclusive of FED)",
+     ""
+    ],
+    [
+     "17.25",
+     "Traffic Challan Only Karachi",
+     "Rs. 20/- Per Challan",
+     ""
+    ],
+    [
+     "17.26",
+     "Utility Bills Commision (Gas/Phone/Electricity) Note: These charges are part of the Utility bill amount, therefore customer will not be required to pay any additional charges on bank's counter.",
+     "",
+     "Rs.10/-Per Bill"
+    ],
+    [
+     "17.27",
+     "| out of total Rs. 10/- per bill, Rs.5/- is NBP share and Rs.5/- is 1link share. purpose of Visa/Income-Tax,etc Bank Certificate for the Rs. 400/- + FED Flat per Certificate",
+     "",
+     ""
+    ]
+   ]
+  }
+ ]
+}

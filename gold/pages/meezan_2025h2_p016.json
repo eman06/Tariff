@@ -1,0 +1,75 @@
+{
+ "doc_id": "meezan_2025h2",
+ "page": 16,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "(xx)",
+     "Complete SMS Alerts Subscription PKR Accounts - Annual Charges",
+     "Rs.1,800/- Individual & Sole-Proprietorship A/c Rs.4,500/- Company Account Free service for Meezan Senior Citizen & Asaan Student Account"
+    ],
+    [
+     "(xxi)",
+     "SMS Alerts on Digital Transactions",
+     "Free"
+    ],
+    [
+     "(xxii)",
+     "Complete SMS Alerts Subscription FCY Accounts - Annual Charges",
+     "USD 5 or eqv. - Individual & Sole-Proprietorship A/c USD 10 or eqv. - Corporates & Partnership A/c"
+    ],
+    [
+     "(xxiii)",
+     "Interbank Fund Transfer Facility (IBFT)",
+     "Free IBFT - up to Rs.25,000/- per month. For additional amount above Rs. 25,000 per month, 0.1% of the transaction amount or Rs. 200, whichever is lower"
+    ],
+    [
+     "(xxiv)",
+     "Biometric ATM withdrawal / session",
+     "Rs.15/- per session"
+    ],
+    [
+     "(xxv)",
+     "Bill Payment Service (Internet Banking, Mobile App & ATM)",
+     "Beaconhouse School - Rs.25/- per transaction"
+    ],
+    [
+     "(xxvi)",
+     "Pay anyone",
+     "Rs.100/- per transaction"
+    ],
+    [
+     "(xxvii)",
+     "Express Card Delivery Fee",
+     "Rs.200/-"
+    ],
+    [
+     "(xxviii)",
+     "POS Acquiring:",
+     ""
+    ],
+    [
+     "",
+     "Merchant Discount Charges Rent per POS per month",
+     "Up to 2.5% (Negotiable) Up to Rs. 5,000/- (Negotiable)"
+    ],
+    [
+     "(xxix)",
+     "E-Commerce Acquiring:",
+     ""
+    ],
+    [
+     "",
+     "Merchant Discount Charges One Time Merchant on-boarding fee Annual Charges",
+     "Up to 3% (Negotiable) Up to Rs. 50,000 (Negotiable) Up to Rs. 30,000 (Negotiable)"
+    ]
+   ]
+  }
+ ]
+}

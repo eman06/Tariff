@@ -1,0 +1,57 @@
+{
+ "doc_id": "meezan_2025h2",
+ "page": 13,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Acc. Type",
+     "Non- Premium",
+     "Premium",
+     "Meezan Plus"
+    ],
+    [
+     "Current A/C",
+     "Free",
+     "Free",
+     "Not Applicable"
+    ],
+    [
+     "Saving A/C / Remunerative Current A/C",
+     "Rs.20 per leaf",
+     "Free",
+     "Free"
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Acc. Type",
+     "Non- Premium",
+     "Premium",
+     "Meezan Plus"
+    ],
+    [
+     "Current A/C",
+     "Rs.7 per leaf",
+     "Rs.7 per leaf",
+     "Not Applicable"
+    ],
+    [
+     "Saving A/C / Remunerative Current A/C",
+     "Free",
+     "Rs.7 per leaf",
+     "Rs.7 per leaf"
+    ]
+   ]
+  }
+ ]
+}

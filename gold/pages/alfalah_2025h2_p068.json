@@ -1,0 +1,23 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 68,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Type",
+     "Minimum Threshold"
+    ],
+    [
+     "Current Account Savings Account Combination 1: Current Account & Bancassurance Combination 2: Assets Under Management (AUM)",
+     "PKR 3 Million, or PKR 7 Million, or PKR 2 Million Current Account & PKR 1 Million Bancassurance, or PKR 10 Million AUM* including at least PKR 2 Million in Current Account"
+    ]
+   ]
+  }
+ ]
+}

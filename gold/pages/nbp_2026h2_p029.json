@@ -1,0 +1,199 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 29,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "July to December 2026",
+     "",
+     ""
+    ],
+    [
+     "23.26",
+     "Reimbursement payment to other local Bank from Non- Resident Rupee A/c.",
+     "Rs.500/-(Flat) plus postal charges."
+    ],
+    [
+     "23.2.7",
+     "If the documents are sent to other banks for negotiation under restricted Letter of Credit.",
+     "Rs.1000/- plus courier charges"
+    ],
+    [
+     "23.3",
+     "Collection.",
+     ""
+    ],
+    [
+     "23.3.1",
+     "Clean Cheques/Drafts/FTCs.",
+     "Rs.100/- per Collection (Flat)"
+    ],
+    [
+     "23.3.2",
+     "Documentary (on which bank do not earn any exchange difference)",
+     "UPTO Rs. 1000 (Flat) Per Collection Above Charges are Exclusive With Discounting / Service Charges Etc."
+    ],
+    [
+     "23.4",
+     "Duty draw back claims.",
+     "0.35% of the amount of claim Minimum Rs.1500/- each claim"
+    ],
+    [
+     "23.4.1",
+     "Handling of export documents against which advance payment is received.",
+     "Nil"
+    ],
+    [
+     "23.4.2",
+     "| Service Charges against export documents sent on collection basis where payment cover is already received to our Foreign Currency Account. \"Charges negotiable as per arrangment with customer and business (Regional Head)\".",
+     "i Up to 0.12% Min Rs.1,000/- or as per arrangement with customer approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "23.4.3",
+     "Service Charges against export advance payment",
+     "Up to 0.12% Min Rs.1000/- or as per arrangement with customer approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "23.4.4",
+     "Service Charges on Freight Subsidy /any other export subsidyt",
+     "Up to 0.12% Min Rs.1500/- for each case or as per arrangement with customer approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "23.5",
+     "Local US Dollar Instruments Collection.",
+     ""
+    ],
+    [
+     "23.5.1",
+     "Cheques / instruments drawn on branches in Karachi.",
+     "Rs.200/-"
+    ],
+    [
+     "23.5.2",
+     "| Cheques / instruments drawn on branches other than Karachi",
+     "Rs.300/-"
+    ],
+    [
+     "23.5.3",
+     "| Cheques / instruments returned unpaid",
+     ""
+    ],
+    [
+     "a",
+     "Drawn on Karachi",
+     "Rs.400/-"
+    ],
+    [
+     "| b",
+     "Drawn on other than Karachi",
+     "Rs.500/-"
+    ],
+    [
+     "| 23.6",
+     "Export Proceeds Realizations under Foreign Bills purchased & Negotiated (FBPN) Account.",
+     ""
+    ],
+    [
+     "23.6.1",
+     "For Sight / Usance exports bills negotiation after 12 days till date of realization in NOSTRO ACCOUNT",
+     "overdue rate of 25% p.a (For FCY Financing) 10 as per sanction advice / Matching KIBOR + 3% Whichever is higher ¹O charges negotiable as per arrangment with customer & business. (RH/RCH)"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "2700173102150",
+     "EE",
+     "23.2.6"
+    ],
+    [
+     "差10001-",
+     "FRNA ced GHP E523.2.7",
+     ""
+    ],
+    [
+     "",
+     "EEE ¢",
+     "| 23.3"
+    ],
+    [
+     "1001=",
+     "sient RANTS Be",
+     "23.3.1"
+    ],
+    [
+     "(1000/-",
+     "ZG ul) 23.3.2",
+     ""
+    ],
+    [
+     "3, ve i Alen 5004-17 035% AF",
+     "A gd",
+     "323.4"
+    ],
+    [
+     "j0",
+     "id hrdati hi Digest",
+     "23.4.1"
+    ],
+    [
+     "eGR SAU AGL por | Is I 1 Te n x LAEISHE SMEG HrsagefF) 1.0000.12% n30",
+     "eile dn 2 ' hi ECTNENS Go ' a 2 QL wt KY an 223.4.2",
+     ""
+    ],
+    [
+     "Pr t GAASHESNAI tire MSE) mide 1,0000.12%",
+     "23.4.3",
+     ""
+    ],
+    [
+     "Fa GAGES GL por A= LEGGE E rgd (1,500)0.12%",
+     "23.4.4",
+     ""
+    ],
+    [
+     "Heth",
+     "",
+     "23.5"
+    ],
+    [
+     "#200/=",
+     "Ades Sb",
+     "23.5.1"
+    ],
+    [
+     "#300/=",
+     "_ \" SF 3 Ele] Sl id LL Ale el",
+     "23.5.2"
+    ],
+    [
+     "| unghie",
+     "",
+     "23.5.3"
+    ],
+    [
+     "400/= #500=",
+     "EEN 0 Ea",
+     "a b"
+    ],
+    [
+     "- N SEA EE Fides e123 AEE",
+     "",
+     "23.6"
+    ],
+    [
+     "(#FCY)p.a25% 3%+.KBOR (RCH/RH)OEAEE",
+     "ein S12 ERT EUAGTEU NOSTRO",
+     "23.6.1"
+    ]
+   ]
+  }
+ ]
+}

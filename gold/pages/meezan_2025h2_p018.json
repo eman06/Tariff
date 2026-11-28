@@ -1,0 +1,71 @@
+{
+ "doc_id": "meezan_2025h2",
+ "page": 18,
+ "split": "dev",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Meezan PayPak Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan Visa Silver Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan Master Classic Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan Visa Gold Debit Card",
+     "Free"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "Annual Fee of Debit Cards:",
+     ""
+    ],
+    [
+     "Meezan PayPak Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan VISA Silver Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan Master Classic Debit Card",
+     "Free"
+    ],
+    [
+     "Meezan VISA- Gold Debit Card",
+     "Free"
+    ],
+    [
+     "Intercity Clearing through NIFT",
+     "Free"
+    ],
+    [
+     "Stop Payment Request",
+     "Free"
+    ],
+    [
+     "Balance Confirmation / Account Maintenance Certificate",
+     "Free"
+    ],
+    [
+     "Pay Order / Return Cancellation",
+     "Free"
+    ]
+   ]
+  }
+ ]
+}

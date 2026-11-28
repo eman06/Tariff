@@ -1,0 +1,209 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 28,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Pp ery Z5030s",
+     "",
+     ""
+    ],
+    [
+     "00 61500=2生 2=102 $0 (b) 2S",
+     "Hepa be | whe (a)",
+     "22.4"
+    ],
+    [
+     "i itd 28001=",
+     "",
+     "22.4.1"
+    ],
+    [
+     "LotR L 50.2% #2000",
+     "22.4.2",
+     ""
+    ],
+    [
+     "FDD Charges/20000.2%",
+     "elaTog idl cee ini La Tusa Bm Sl",
+     "22.4.3"
+    ],
+    [
+     ". pS AL EAL SL whe RSG IE ENS ths erp FE) 20000.15%",
+     "ae J ender, Bipot Lepraiials AES aT pb",
+     "22.4.4"
+    ],
+    [
+     "Forearm HIE Ln PAV",
+     "brid Sith RIE wo 1",
+     "22.4.5"
+    ],
+    [
+     "一7501-",
+     "PP sgn ST TR",
+     "22.4.6"
+    ],
+    [
+     "cbf de Te FUSE peg",
+     "",
+     "| ed"
+    ],
+    [
+     "PD",
+     "",
+     "23"
+    ],
+    [
+     "CU5001-",
+     "5 Apter",
+     "23.1"
+    ],
+    [
+     "CU5001-",
+     "2上",
+     "23.1.1"
+    ],
+    [
+     "10001",
+     "NOCGET",
+     "23.1.2"
+    ],
+    [
+     "",
+     "",
+     "23.2"
+    ],
+    [
+     "21500+ 21800",
+     "En 6",
+     "23.2.1"
+    ],
+    [
+     "21000+2 212002",
+     "Lith inihats _ 8",
+     "23.2.2"
+    ],
+    [
+     "#2501=0.25%",
+     "Lobedyioi vokch Pay ed ML leet obi",
+     "23.2.3"
+    ],
+    [
+     ". Jel pen erie) (Stier Fo",
+     "oF",
+     "23.2.4"
+    ],
+    [
+     "CUL12001-",
+     "23.2.5",
+     ""
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "22.4",
+     "Import Bills returned unpaid.",
+     "a) Handling of discrepant Import Documents., US $100 (Flat) plus couriercharges 1500/- to be recovered from the proceeds of the Bills remitted. b) Handling charges USS 70/- (Flat) from forwarding Bank. Plus Courier charges if any"
+    ],
+    [
+     "22.4.1",
+     "Collection",
+     "Rs.800/- (Flat) per collection provided no charges are realized from the correspondent."
+    ],
+    [
+     "24",
+     "Consignments.",
+     "UPTO 0.20% Flat Min PKR 2000/- Irrespective of Annual Import Volumes.***"
+    ],
+    [
+     "22.4.3",
+     "Import against advance payment to suppliers.",
+     "UPTO 0.2%, Min PKR 2000/- + SWIFT / FDD Charges"
+    ],
+    [
+     "22.4.4",
+     "Service charges against Import transactions i.e. Import Bills/PAD/ Collection.",
+     "Up to COMM 0.15% min PKR 2000/-*** As per arrangement with the customer and approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "22.4.5",
+     "Reimbursement charges (payable to reimbursing Banks.)",
+     "At actual. Charges for borrowing customers as per ar rangement"
+    ],
+    [
+     "22.4.6",
+     "| Credit Information Report Including Credit Report On Foreign Suppliers / Buyers",
+     "(a) on request of customers or foreign bank USD 50 or Equivalent to foreign curreeny (b) Charges PKR 750 Flat Per Report"
+    ],
+    [
+     "Note",
+     "Issuance of Bank's NOC/Permission is subject to the recovery of above charges from customer.",
+     ""
+    ],
+    [
+     "| 23",
+     "EXPORTS",
+     ""
+    ],
+    [
+     "| 23.1",
+     "Processing Charges for Export Registration.",
+     "500/-"
+    ],
+    [
+     "23.1.1",
+     "Returning charges for export bills",
+     "Rs.500/- (Flat)"
+    ],
+    [
+     "23.1.2",
+     "Transfer of Form \"E\" to other Bank / NOC Issuance to other Bank",
+     "Rs. 1000/-"
+    ],
+    [
+     "23.2",
+     "- Letter of Credit.",
+     ""
+    ],
+    [
+     "23.2.1",
+     "Advising",
+     "For customer UPTO Rs. 1500/- + Courier Charges if applicable & For Non Customers UPTO Rs. 1800 + Courier Charges"
+    ],
+    [
+     "23.2.2",
+     "Amendment Advising",
+     "For customer UPTO Rs. 1000/- + Courier Charges if applicable & For Non Customers UPTO Rs. 1200 + Courier Charges"
+    ],
+    [
+     "23.2.3",
+     "Negotiation of Bills against Letters of Credit issued under Barter/Remittance from SBP",
+     "0.25% Minimum Rs.250/-"
+    ],
+    [
+     "23.2.4",
+     "Confirmation.",
+     "Subject to Arrangement (Please refer your request to Financial Institution & Cash Management Division)."
+    ],
+    [
+     "23.2.5",
+     "Transfer of Export L/Cs.",
+     "Rs.1200/-(Flat)"
+    ],
+    [
+     "",
+     "If the documents are sent to other banks for negotiation under restricted Letter of Credit.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

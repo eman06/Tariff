@@ -1,0 +1,141 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 44,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "1. Bank Alfalah Home Finance",
+     "",
+     "",
+     ""
+    ],
+    [
+     "i)",
+     "Processing Fee",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Processing Fee (local salaried)",
+     "Rs. 9,500/- (flat)",
+     "PL65045"
+    ],
+    [
+     "",
+     "Processing Fee (self-employed/businessperson)",
+     "Rs. 12,000/- (flat)",
+     "PL65045"
+    ],
+    [
+     "",
+     "Processing Fee (expatriate customer)",
+     "Rs. 11,000/- (flat)",
+     "PL65045"
+    ],
+    [
+     "",
+     "Processing Fee (Bank Alfalah Green Energy / Home Solar Financing) For All Customers and Amounts",
+     "Rs. 8,000/- (flat)",
+     "PL65045"
+    ],
+    [
+     "",
+     "Bank Alfalah Ghar Asaan, including Low Cost Segment Processing Fee (for all segments)",
+     "Rs. 5,000/- (flat)",
+     ""
+    ],
+    [
+     "",
+     "Processing Fee - Roshan Apna Ghar (Home Finance for RDA Customer)",
+     "Rs. 4,000/- (flat)",
+     ""
+    ],
+    [
+     "ii)",
+     "Evaluation Charges",
+     "At actual",
+     "Third party payment"
+    ],
+    [
+     "iii)",
+     "Documentation Charges",
+     "At actual, including stamp duty, charges for legal documentation, on -site inspection during construction, lawyer's fee and charge registration fee, as advised by the relevant agencies/persons",
+     "PL65045"
+    ],
+    [
+     "iv)",
+     "Late Payment Charges (For All Home Finance Products)",
+     "Rs. 1,700/- per installment",
+     "PL65071"
+    ],
+    [
+     "v)",
+     "Penalty on BTF",
+     "6% of outstanding amount (if loan",
+     "PL65072"
+    ],
+    [
+     "vi)",
+     "Early Settlement Penalty Bank Alfalah Home Finance (Except for Bank Alfalah Ghar Asaan)",
+     "transferred to another lender) First year : 5% of the outstanding amount 2nd & 3rd year: 4% of the outstanding amount 4th & 5th : 3% of the outstanding amount After 5 Year: 1% of the outstanding amount",
+     "PL65072"
+    ],
+    [
+     "vii)",
+     "Early Settlement Penalty Roshan Apna Ghar (Home Finance for RDA Customer)",
+     "For early settlement within first year, 1% will be charged as early settlement penalty.",
+     ""
+    ],
+    [
+     "viii) a.",
+     "Balloon/Partial Payments All Home Finance Products except for Bank Alfalah Ghar Asaan & Roshan Apna Ghar",
+     "Up to two allowed in a year with a maximum aggregate of 20% of the outstanding balance. However, no balloon payment shall be allowed during 1st year of disbursement without levy of penalty i.e. 5% of any balloon payment (s) during 1st year. After 1st year, if balloon payment (s) aggregate amount exceed (s) from 20% up to 30% of the outstanding balance, then following charges will apply: a) 2nd & 3rd year: 2% of balloon payment b) 4th & onward: 1% of balloon payment However, aggregate balloon payment (s) exceeding",
+     "PL65072"
+    ],
+    [
+     "b.",
+     "Roshan Apna Ghar (Home Finance for RDA customer)",
+     "30% of the outstanding balance : penalty % as per early settlement charges will apply on amount partially paid. Flexibility to make partial pre-payments with zero charges after first year. In first year 1% will be charged on amount partially paid.",
+     ""
+    ],
+    [
+     "ix)",
+     "Adjustment of Plot Purchase Loan (without construction)",
+     "6% of the Outstanding facility",
+     "PL65072"
+    ],
+    [
+     "x)",
+     "In case the delay occurs on part of the customer in availing the facility, the following fresh reports (If required) shall be obtained at his cost: Valuation report, Income estimation report",
+     "At actual",
+     "Third party payment"
+    ],
+    [
+     "xi)",
+     "All related charges like cheque return fee etc. as applicable in general banking are payable.",
+     "",
+     "PL65060"
+    ],
+    [
+     "xii)",
+     "Income Estimation wherever applicable/required",
+     "At actual",
+     "Third party payment"
+    ],
+    [
+     "xiii)",
+     "Mortgage Promise Letter",
+     "50% applicable processing fees (as per customer segment) in advance",
+     "PL65045"
+    ]
+   ]
+  }
+ ]
+}

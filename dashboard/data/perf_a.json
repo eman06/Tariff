@@ -1,0 +1,28 @@
+{
+ "owner": "Eman",
+ "updated": "2026-11-28T05:04:22+00:00",
+ "rows": [
+  {
+   "component": "E1 table extraction \u00b7 pymupdf",
+   "owner": "Eman",
+   "unit": "seconds per page",
+   "n": 6,
+   "median": 0.273,
+   "p95": 0.361,
+   "cost_usd_per_page": 0.0,
+   "where": "local CPU, per-document average",
+   "note": "Local parser, no API cost. n = documents, not pages."
+  },
+  {
+   "component": "E1 table extraction \u00b7 docling",
+   "owner": "Eman",
+   "unit": "seconds per page",
+   "n": 6,
+   "median": 8.518,
+   "p95": 139.852,
+   "cost_usd_per_page": 0.0,
+   "where": "local CPU, per-document average",
+   "note": "Local parser, no API cost. n = documents, not pages."
+  }
+ ]
+}

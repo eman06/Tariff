@@ -1,0 +1,75 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 66,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "M - Over Draft",
+     ""
+    ],
+    [
+     "Processing Charges",
+     "Free of Cost"
+    ],
+    [
+     "Stamp Duty & Legal Charges",
+     "Free of Cost"
+    ],
+    [
+     "Verification Charges",
+     "Free of Cost"
+    ],
+    [
+     "Late Payment Fees",
+     "Free of Cost"
+    ],
+    [
+     "N - Digital Locker",
+     "Rental fee (to be received in advance or at commencement of the period for a year) Small Locker – Rent PKR 50,000/- per Annum Medium Locker - PKR 75,000 /- per Annum Large Locker - PKR 100,000/- per Annum Security Deposit Small Locker: PKR 50,000/- Medium Locker: PKR 50,000/- Large Locker: PKR 50,000/- Breaking PKR 10,000 or At Actual, whichever is lower Late Fee PKR 5,000/- per month or part there of for all locker sizes Key Deposit Equivalent to annual rent of one year according to the size of the locker, refundable upon surrender of locker (GL account: PKR15924XXXX [Where xxxx is the branch code])"
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "O - Cash In - M Wallet",
+     ""
+    ],
+    [
+     "a) Depositing Cash Fees",
+     "0.5% of the transactional amount or PKR 100 (whichever is lower) • Daily Cash-In limit is PKR 50,000. • Monthly Cash-In limit is PKR 200,000"
+    ],
+    [
+     "P - Earned Wage Financing",
+     ""
+    ],
+    [
+     "Processing Charges",
+     "3% of the Loan Amount or PKR 300, whichever is higher"
+    ],
+    [
+     "Q - Instant Pledge Financing (Subject to launch)",
+     ""
+    ],
+    [
+     "a) Processing Fee b) Annual Fee c) Legal Charges d) Late Payment Charges e) Early Settlement Charges",
+     "Rs. 3,000 Not applicable At actual As per markup pricing Nil"
+    ],
+    [
+     "R - Personal Financial Management (Financial Analytics)",
+     ""
+    ],
+    [
+     "Personal Financial Management Monthly subscription Charges",
+     "PKR 100/= Per month + FED"
+    ]
+   ]
+  }
+ ]
+}

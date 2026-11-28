@@ -1,0 +1,189 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 27,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "| (ii)",
+     "If retired during 20 days subsequent to the period as above.",
+     "Up to 45 Paisa Per 1000/-Till Retirement As per arrangement with the customer and approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "| (iii)",
+     "If retired during next 20 days after the period mentioned as above.",
+     "UPTO 50 Paisa Per 1000/- Till Retirement"
+    ],
+    [
+     "(iv)",
+     "If retired during next 190 days after the period mentioned as above.",
+     "_ 25 Paisa per Rs.100/- on purchase price"
+    ],
+    [
+     "a",
+     "Service Charges on Retirement of Import Bill",
+     "Up to 0.15% Commission and Minimum PKR 1000/- As per arrangement with the customer and approved by Business (Regional Corporate Head /RGM/ NBH / DH Trade)"
+    ],
+    [
+     "b",
+     "| Discrepancy Charges on Foreign Bill",
+     "Upto Usd 80 Flat Per Bill or Equivalent To The Foriegn Currency"
+    ],
+    [
+     "22.2.6",
+     "| Waiver of commission on non-refunded facility secured against cash margin.",
+     "No Commission on Import LCs secured against 100 % cash Margin. (Margin to be retained on Margin deposit account only.)"
+    ],
+    [
+     "22.2.7",
+     "| Service charges on issuence of freight certificate",
+     "Rs. 1000/- (Flat) Per Certificate"
+    ],
+    [
+     "22.2.8",
+     "Service charges on arrangement of credit report. (Export)",
+     "Rs. 500/- (Flat) Per Report"
+    ],
+    [
+     "Note a",
+     "The Branches in their notice to Importers will indicate the sale price (Marked-up) by adding Rs.11.50 for each Rs.100/- or part thereof and will recover mark-up from the date of reimbursement to the date of retirement of the bill by the client by applying the Slab of rates as per clause 19.2.4 above.",
+     ""
+    ],
+    [
+     "b",
+     "Benefit of cash margin recovered at the time of opening of L/C will be given to the customers at the time of retirement of documents.",
+     ""
+    ],
+    [
+     "| c",
+     "No mark-up will be charged from the date of reimbursement till the date of lodgement of documents received under Import L/Cs where the amount as per reimbursement arrangement is made to the negotiating bank only on receipt of the documents",
+     ""
+    ],
+    [
+     "22.3",
+     "In case of FIM the following mark-up will apply*:-",
+     ""
+    ],
+    [
+     "22.3.1",
+     "Regular Credit Line",
+     "Mark-up 43.836 Paisas per Rs.1,000/- on daily Product (or as per Sanction Advice) against Regular Credit Line under approved arrangement."
+    ],
+    [
+     "22.3.2",
+     "Forced FIM",
+     "In case of Forced Creation of FIM Penal charges to be recovered not exceeding Paisas 40 per Rs.1,000/- on daily product basis."
+    ],
+    [
+     "22.3.3",
+     "In case FIM is created and Bank arranges Clearance of consignment under Sight L/C.",
+     "_ i 50 Paisas per Rs.1,000/- on daily products shall be charged from the date of creation of FIM."
+    ],
+    [
+     "22.3.4",
+     "In case Forced FIM is created due to non- payment on maturity against DA/Suppliers Credit L/C.",
+     "Commission @ 0.35% is to be Charged (once only) in addition to mark-up @ Paisas 50 per Rs.1,000/- from the date of maturity till the date of payment."
+    ],
+    [
+     "Note",
+     "Bank reserves the right to change the mark-up rate on case to case basis.",
+     ""
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "freq M5) orn toe fA UIE HEI GT 10001-45",
+     "化心20斤",
+     "(ii)"
+    ],
+    [
+     "1000150",
+     "化儿20二证》",
+     "(iii)"
+    ],
+    [
+     ".=1001325",
+     "线儿山190是二区》",
+     "(iv)"
+    ],
+    [
+     "eS ba gE EVA ee 5) 10000.15%",
+     "2alein dl as St aad td",
+     "a"
+    ],
+    [
+     "CULUSS 80",
+     "TET fe ted",
+     "| b"
+    ],
+    [
+     "| 0 U ()",
+     "lads A Ra ate R",
+     "22.2.6"
+    ],
+    [
+     "| 10001",
+     "AL See pga",
+     "22.2.7"
+    ],
+    [
+     "",
+     "5001()",
+     "22.2.8"
+    ],
+    [
+     "US 10011.50 19.2.4",
+     "",
+     "od a"
+    ],
+    [
+     "~ LBetshin FPA sh ef ne 2K Fla Rd Ble EAS cll",
+     "",
+     "b"
+    ],
+    [
+     "- - - [NCP A VE FE AT fa Bt Shei wd vad \" re. AHL SEAL eh ph en RUT",
+     "",
+     "c"
+    ],
+    [
+     "AT EAL LA",
+     "",
+     "22.3"
+    ],
+    [
+     "3 Feri t SA HLA py Fre 10001=43.836",
+     "Jes",
+     "22.3.1"
+    ],
+    [
+     "Eo, [PRT PT TE LR TR LS To 410001=340",
+     "_ Adie -",
+     "22.3.2"
+    ],
+    [
+     "Skier dad 5010001=4=21",
+     "x PN =I TV SAB Pgs JE iz Cid Ga AS",
+     "22.3.3"
+    ],
+    [
+     "B 2d Losin LI@ 35% Logs 'a. ' oe . PAGEL = 1000/=50",
+     "pg ATI pple Ute tUE Ale de ile E",
+     "22.3.4"
+    ],
+    [
+     "-- A Sige MD ae STA",
+     "",
+     "-"
+    ]
+   ]
+  }
+ ]
+}

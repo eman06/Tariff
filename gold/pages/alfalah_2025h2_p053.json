@@ -1,0 +1,87 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 53,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "",
+     "",
+     "b) Bank Alfalah Kamyab Karobar: Free c) BBA Current/Asaan Current: Within city: Free Intercity: Rs. 220/- for each deposit/ withdrawal Charges to be recovered upfront at the counter from the Depositer in case of clearing and Remitter in case of funds transfer. *Islamabad and Rawalpindi will be treated as within city while deducting charges. Funds Transfer Transaction at Service Branch:* a) PKR Current Account: Within city: Free Intercity: Up to Rs. 500,000 (monthly average balance of preceding month): Rs. 220/- and Above Rs. 500,000 (monthly average balance of preceding month): NIL for each deposit/withdrawal",
+     "55550"
+    ],
+    [
+     "",
+     "",
+     "d) Savings Account:* Within city: Free Intercity: Rs. 220/- for each deposit/ withdrawal (charges to be recovered upfront at the counter from the Depositer/Beneficiary) Charges to be recovered upfront from the Beneficiary in case of clearing and Remitter in case of funds transfer. *Islamabad and Rawalpindi will be treated as within city while deducting charges.",
+     "52001 Relevant Expense Code"
+    ],
+    [
+     "11.a)",
+     "Cash Transaction At Service Branch:* (i) Same City (ii) Inter City",
+     "",
+     "52026"
+    ],
+    [
+     "11.b)",
+     "Funds Transfer transaction at Service Branch:*",
+     "",
+     "52026"
+    ],
+    [
+     "12. Other Charges",
+     "",
+     "",
+     "55590"
+    ],
+    [
+     "12.a)",
+     "Account Closing",
+     "NIL",
+     "Auto"
+    ],
+    [
+     "12.b)",
+     "Out-of-pocket Expenses (not covered by Schedule of Charges)",
+     "As per actual",
+     ""
+    ],
+    [
+     "12.c)",
+     "i) Standing Instructions",
+     "Rs. 250/- per transcation for PKR Accounts USD 2 or equivalent per transcation for FCY Accounts",
+     ""
+    ],
+    [
+     "",
+     "ii) Default in performing standing instructions due to lack of funds",
+     "Rs. 500/-",
+     ""
+    ],
+    [
+     "12.d)",
+     "Hold Mail (Only for already subscribed customers; service not to be offered any further)",
+     "Rs. 1,250/- to be recovered at the start of the year",
+     ""
+    ],
+    [
+     "12.e)",
+     "Wateen Bill Payment through ATMs",
+     "Rs. 25/- per payment",
+     ""
+    ],
+    [
+     "12.f)",
+     "Charges (Cash in Transit & Bank Margin) to claim Prize Money and Face Value of Prize Bonds (i) Bank Margin (ii) CIT Charges",
+     "Rs. 150/- (plus tax/FED/Sales Tax) per claim will be charged to customers, irrespective of the face value and prize money of Prize Bond. Actual CIT charges (including tax) will be charged to customers.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

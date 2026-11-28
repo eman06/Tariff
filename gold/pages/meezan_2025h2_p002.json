@@ -1,0 +1,125 @@
+{
+ "doc_id": "meezan_2025h2",
+ "page": 2,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "",
+     "Summary of Revision / New Charges (Jul-Dec-2025)",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Section",
+     "",
+     "Description",
+     "",
+     "Revision/New",
+     "",
+     "Page",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Charges",
+     "",
+     "",
+     ""
+    ],
+    [
+     "A – Trade Import - Acceptance of Bills under L/C",
+     "",
+     "(xiv) LC Cancellation -SWIFT Charges (xxvi) LC amendment by SWIFT (xxvii) Correspondence / Payment through SWIFT (xxv) LC by full SWIFT",
+     "Revision in Charges",
+     "",
+     "",
+     "4",
+     ""
+    ],
+    [
+     "D – Trade Export",
+     "",
+     "(xvii) Correspondence / SWIFT Charges",
+     "Revision in Charges",
+     "",
+     "",
+     "7",
+     ""
+    ],
+    [
+     "F – Foreign Remittances",
+     "",
+     "(i) b - Foreign Telegraphic Transfer (FTT) Charges",
+     "Revision in Charges",
+     "",
+     "",
+     "9",
+     ""
+    ],
+    [
+     "K - ADC",
+     "",
+     "(i) Meezan VISA Debit Card (ii) Meezan MasterCard Debit Card (vii) Supplementary Card Charges (ix) Cash Withdrawal Charges – 1Link/MNET ATM (xvii) ATM Receipt Printing Charges (xviii) Purchase International – FCY Debit Card (e-commerce, POS& NFC) Debit Card Issuance Criteria iv) VISA Infinite Debit Card v) MasterCard World Debit Card",
+     "Revision in Charges New Criteria",
+     "",
+     "",
+     "12",
+     ""
+    ],
+    [
+     "L – Premium Banking",
+     "",
+     "Note: Levy of card fees if customer is no longer premium",
+     "Revision in Charges",
+     "",
+     "",
+     "14",
+     ""
+    ],
+    [
+     "T - Corporate Remittances",
+     "",
+     "Introduction of a new section in Schedule of Charges",
+     "New Charges",
+     "",
+     "",
+     "18",
+     ""
+    ],
+    [
+     "Mera Pakistan Mera Ghar",
+     "",
+     "Discontinuation of a product",
+     "Deletion of Charges",
+     "",
+     "",
+     "-",
+     ""
+    ],
+    [
+     "U – Communication Tariff",
+     "",
+     "(vi) SWIFT Charges",
+     "Revision in Charges",
+     "",
+     "",
+     "19",
+     ""
+    ]
+   ]
+  }
+ ]
+}

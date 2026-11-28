@@ -1,0 +1,105 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 7,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Page 35",
+     "General Banking",
+     ""
+    ],
+    [
+     "",
+     "B. Remittances (Domestic)",
+     ""
+    ],
+    [
+     "",
+     "1.b) Cancellation of Pay Order/Demand Draft/Bankers Cheque***",
+     "Rs. 600/- (flat)"
+    ],
+    [
+     "Page 36",
+     "C. Sale/Purchase of Securities, and Safe Deposit Lockers",
+     ""
+    ],
+    [
+     "",
+     "1. Safe Deposit Locker",
+     ""
+    ],
+    [
+     "",
+     "1.a) Fee for Safe Deposit Lockers",
+     ""
+    ],
+    [
+     "",
+     "i) Small",
+     "*Rent Rs. 7,000/- per annum"
+    ],
+    [
+     "",
+     "ii) Medium",
+     "*Rent Rs. 9,000/- per annum"
+    ],
+    [
+     "",
+     "iii) Large",
+     "*Rent Rs. 12,000/- per annum"
+    ],
+    [
+     "",
+     "2 - Digital Locker",
+     "Breaking PKR 10,000/- or at actual, whichever is lower"
+    ],
+    [
+     "",
+     "D. Miscellaneous Charges",
+     ""
+    ],
+    [
+     "Page 39",
+     "5.h) ix)FCY Savings Accounts. (account opening balance USD 100/EUR 100/GBP 100/ JPY 5,000/CNY 1,000/AED 500 )",
+     "NIL"
+    ],
+    [
+     "Page 43",
+     "14. Term Deposit Encashment Penalty for LCY and FCY Deposits",
+     "For FCY TDR's"
+    ],
+    [
+     "",
+     "",
+     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for"
+    ],
+    [
+     "Page 44",
+     "17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee Internet Banking",
+     "Free Free Free the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower"
+    ],
+    [
+     "",
+     "21. Asaan Digital Account ATM/ Debit Card (Issuance and Annual Fee)",
+     "Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/-"
+    ],
+    [
+     "Page 45",
+     "22. Asaan Digital Remittance Account ATM/ Debit Card (Issuance and Annual Fee)",
+     "Classic Debit Card - Free Gold Debit Card - PKR 4,400/- Paypak Debit Card - Free"
+    ],
+    [
+     "",
+     "23. Freelancer Digital Account ATM/ Debit Card (Issuance and Annual Fee)",
+     "Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/-"
+    ]
+   ]
+  }
+ ]
+}

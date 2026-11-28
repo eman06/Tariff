@@ -1,0 +1,75 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 28,
+ "split": "dev",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Processing charges will be recoverd once for the complete lease period",
+     ""
+    ],
+    [
+     "i) Front-end Fee",
+     "0.5% of lease amount or as per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "ii) Documentation handling charges per sanction advice",
+     "Rs. 3,000/-"
+    ],
+    [
+     "iii) Termination Charges a) Termination takes place in the b) Termination takes place in the second year c) Termination takes place in the third year d) Termination takes place in the fourth year e) Termination takes place in the",
+     "5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 4% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 3% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 2% of the principal outstanding or as per arrangement approved by the Credit & Business authorities. NIL charges in case of damage/theft of leased asset."
+    ],
+    [
+     "iv) Commitment Charges for Issuance of BAFL Letter of Comfort",
+     "0.5% per calendar quarter on the amount of Letter of Comfort."
+    ],
+    [
+     "v) Additional Lease Rentals",
+     "0.1% per day of the overdue rental amount."
+    ],
+    [
+     "vi) Cheque Return Charges",
+     "Rs. 250/- per cheque"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "a) Fresh/Enhancement/Renewal cum Enhancement",
+     "In case of enhancement, fee to be calculated on enhanced amount only i) Up to Rs. 1M @Rs.1500/- ii) Above Rs. 1M to Rs. 5M @0.25% of the limit with a minimum Rs. 4,500/- iii) Above Rs. 5M to Rs. 10M @0.2% of the limit with a minimum Rs. 14,000/- iv) Above Rs. 10M to Rs. 25M @0.17% of the limit with a minimum Rs. 25,000/- v) Above Rs. 25M @0.15% of the limit with a minimum Rs. 45,000/-"
+    ],
+    [
+     "b) Renewal Fee (flat)",
+     "i) Up to Rs. 1M @Rs. 1,700/- ii) Above Rs. 1M to Rs. 5M @Rs. 4,200/- iii) Above Rs. 5M to Rs. 10M @Rs.12,000/- iv) Above Rs. 10M to Rs. 25M @Rs. 20,000/- v) Above Rs. 25M @Rs. 25,000/-"
+    ],
+    [
+     "ii) Project Examination Fee",
+     "Maximum 0.5% of the project facility approved."
+    ],
+    [
+     "iii) Commitment Fee",
+     "As per arrangement approved by the Credit and Business authorites."
+    ],
+    [
+     "iv) Legal Charges",
+     "Actual and approved charges of lawyers on the Bank’s approved panel."
+    ],
+    [
+     "v) Property Valuation",
+     "Actual charges of valuators on the Bank's approved panel."
+    ],
+    [
+     "vi) Documentation Charges",
+     "Actual cost of revenue and special adhesive stamps."
+    ]
+   ]
+  }
+ ]
+}

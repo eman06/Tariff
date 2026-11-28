@@ -1,0 +1,171 @@
+{
+ "doc_id": "meezan_2027h1_changes",
+ "page": 1,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Changes in Upcoming Schedule of Charges (January-June-2027)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Segment Name",
+     "Description",
+     "Existing Charges",
+     "Revised Charges"
+    ],
+    [
+     "A-Import",
+     "Letter of Credit (Minimum charges)",
+     "Minimum charges 1,875/-",
+     "Minimum charges 2,325/-"
+    ],
+    [
+     "",
+     "Letter of Credit (Amendment and service charges)",
+     "Rs 1,500/- (Flat)",
+     "Rs 1,800/- (Flat)"
+    ],
+    [
+     "",
+     "Airway bill endorsement / Issuance of Shipping",
+     "Rs. 1,800/- (Flat)",
+     "Rs 2,000/- (Flat)"
+    ],
+    [
+     "",
+     "Registration of contract for Import on consignment basis",
+     "0.18%, minimum Rs. 2,500/-",
+     "0.2%, minimum Rs. 2,500/-"
+    ],
+    [
+     "",
+     "Amendment to Contract registration",
+     "Rs.1,200/- (Flat)",
+     "Rs.1,500/- (Flat)"
+    ],
+    [
+     "",
+     "Extension in Maturity of Usance Bills under",
+     "Nil",
+     "Rs 2,000/- per bill"
+    ],
+    [
+     "",
+     "Import Business Performance Certificate",
+     "Nil",
+     "Rs 1,000/-"
+    ],
+    [
+     "D-Export",
+     "Letter of Credit (a) Advising",
+     "Rs.1,800/- for customers",
+     "Rs.2,200/- for customers"
+    ],
+    [
+     "",
+     "Handling charges on collection of Export Development Surcharge",
+     "Rs.100/- (to be collected at the time of realization of export proceeds)",
+     "Nil"
+    ],
+    [
+     "",
+     "Handling of IERF/ILTFF/IFRE application",
+     "For IERF application - Rs. 600/- For ILTFF application - Rs. 2,000/- For IFRE application - Rs. 2,000/-",
+     "Nil"
+    ],
+    [
+     "",
+     "Handling of EXIM / SBP Applications",
+     "Nil",
+     "For Export Refinance Rs.600/- For Long Term Schemes Rs.2000/-"
+    ],
+    [
+     "",
+     "International Courier Charges Assignment of Proceeds to Other Banks and upfront document handling",
+     "At actual, minimum Rs. 7,000/- per 500 grams",
+     "At actual, minimum Rs. 8,750/- per 500 grams"
+    ],
+    [
+     "",
+     "",
+     "Rs.1,200/-",
+     "Nil"
+    ],
+    [
+     "",
+     "Transfer of export proceeds to other bank where no documents handled at our end (No Fi Transferred)",
+     "Nil",
+     "Rs.1500/- plus Swift charges"
+    ],
+    [
+     "K - ADC Services (ATM)",
+     "Biometric ATM Withdrawal Charges Per Session",
+     "(i) Biometric ATM withdrawal / session (Cardholder MBL Customers) Rs.18/- per session",
+     "(i) Biometric ATM Withdrawal Charges Per Session (Cardholder MBL Customers) Rs.20/- per session (ii) Biometric ATM Withdrawal Charges Per Session (Non- Cardholder MBL Customers) Rs. 75/- per person"
+    ],
+    [
+     "K - ADC Services (Cards)",
+     "Meezan VISA Debit Card (Infinite Card)",
+     "Rs. 45,000",
+     "Rs. 50,000"
+    ],
+    [
+     "",
+     "Meezan VISA Debit Card (Platinum Card)",
+     "Rs. 10,000",
+     "Rs. 12,000"
+    ],
+    [
+     "",
+     "Meezan MasterCard Debit Card (World Card)",
+     "Rs. 27,500",
+     "Rs. 30,000"
+    ],
+    [
+     "",
+     "Meezan Charge Card - VISA (Primary Card)",
+     "Nil",
+     "Rs. 12,000"
+    ],
+    [
+     "",
+     "Meezan Charge Card - VISA (Supplementary Card)",
+     "Nil",
+     "Rs. 6,000"
+    ],
+    [
+     "",
+     "Meezan Charge Card - VISA (Replacement)",
+     "Nil",
+     "Rs. 6,000"
+    ],
+    [
+     "",
+     "Premium Infinite Metal Debit Card - VISA",
+     "Nil",
+     "Rs. 100,000"
+    ],
+    [
+     "K - ADC Services (SMS)",
+     "Branch Banking SMS Alerts Subscription PKR Accounts",
+     "Rs.2,800/- (Per annum) - Individual & Sole-Proprietorship A/c Rs.7,000/- (Per annum) Company Account (Free service for Meezan Senior Citizen & Asaan Student Account)",
+     "Rs. 250/- (Per month) Individual & Sole-Prop. A/c Rs. 600/- (Per month) Company Account (Free service for Meezan Senior Citizen & Asaan Student Account)"
+    ],
+    [
+     "",
+     "Branch Banking SMS Alerts Subscription FCY Accounts",
+     "USD 7.80 or eqv. (Per annum) - Individual & Sole-Prop. A/c USD 15.60 or eqv. (Per annum)- Corporates & Partnership A/c",
+     "USD 0.70 or eqv. - (Per month) Individual & Sole-Prop. A/c USD 1.50 or eqv. - (Per month) Corporates & Partnership A/c"
+    ]
+   ]
+  }
+ ]
+}

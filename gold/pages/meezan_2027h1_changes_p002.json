@@ -1,0 +1,45 @@
+{
+ "doc_id": "meezan_2027h1_changes",
+ "page": 2,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Changes in Upcoming Schedule of Charges (January-June-2027)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Segment Name",
+     "Description",
+     "Existing Charges",
+     "Revised Charges"
+    ],
+    [
+     "J - Meezan Kafalah / Kafalah Multiplier",
+     "Kafalah Multiplier Wakalah Fee*",
+     "*5% of initial investment *Wakalah Fee may be waived, if plan continues for more than 3 years.",
+     "*5% of the investment amount divided by the number of years of the selected plan. Illustration: For an investment of PKR 1,000,000 under a 10-year plan, the fee will be PKR 5,000 (PKR 1,000,000 ÷ 10 × 5%). * a) Wakalah fee will not be applicable during free lookup period (15 days). b) Wakalah Fee may be waived, if plan continues for more than 3 years."
+    ],
+    [
+     "M - Meezan Premium Banking",
+     "Monthly Fee of Meezan MasterCard Platinum Card, Meezan MasterCard World Card & Meezan Visa Infinite Card",
+     "Monthly Fee of Rs. 800 on Meezan MasterCard Platinum Card will be levied if the relationship status of the customer is no longer \"Premium\".  Monthly Fee of Rs. 2,200 on Meezan MasterCard World Card will be levied if Premium Customer not maintaining eligibility criteria of said debit card.  Monthly Fee of Rs. 3,750 on Meezan Visa Infinite Card will be levied if Premium Customer not maintaining eligibility criteria of said debit card.",
+     "Monthly Fee of Rs. 1,000 on Meezan MasterCard Platinum Card will be levied if the relationship status of the customer is no longer \"Premium\".  Monthly Fee of Rs. 2,500 on Meezan MasterCard World Card will be levied if Premium Customer not maintaining eligibility criteria of said debit card.  Monthly Fee of Rs. 4,150 on Meezan Visa Infinite Card will be levied if Premium Customer not maintaining eligibility criteria of said debit card."
+    ]
+   ]
+  }
+ ]
+}

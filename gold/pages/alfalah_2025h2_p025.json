@@ -1,0 +1,65 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 25,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "",
+     "",
+     "GL Account"
+    ],
+    [
+     "2.i) Business Commitment and Compensatory Commission",
+     "If a party fails to pass on committed business in writing while getting the credit line sanctioned in its favour, the bank reserves the right to recover compensatory commission (every time of renewal/extension) maximum at the rate of 1.00% to the extent of shortfall in business so committed to be routed through us or as per arrangement approved by the Credit and Business authorities.",
+     "52019"
+    ],
+    [
+     "2.j) ECIB Report",
+     "Rs 60/- per report (recoverable at the time of processing of fresh facilities or at the time of renewal or limit enhancement or through EOL & OTT) or at the time of Restructuring/ Rescheduling of the facility.",
+     "55587"
+    ],
+    [
+     "Bank Alfalah Karobar Finance",
+     "",
+     ""
+    ],
+    [
+     "i) Processing Fee (Up-front with LAF)",
+     "New facility/enhancement/renewal with enhancement Up to Rs. 4.999M - Up to 0.2% or a minimum of PKR 4,000/- From Rs. 5M to Rs. 9.999M - Up to 0.2% or a minimum of PKR 6,500/- From Rs. 10M to Rs. 200M - Up to 0.2% or a minimum of PKR 10,000/- Or as per arrangement approved by the Bank's Competent Authority.",
+     "52023"
+    ],
+    [
+     "",
+     "New facility/enhancement/renewal with enhancement Up to Rs. 4.999M - Up to 0.2% or a minimum of PKR 4,000/- From Rs. 5M to Rs. 9.999M - Up to 0.2% or a minimum of PKR 6,500/- From Rs. 10M to Rs. 200M - Up to 0.2% or a minimum of PKR 10,000/- Or as per arrangement approved by the Bank's Competent Authority.",
+     "52023"
+    ],
+    [
+     "ii) Documentation Charges",
+     "Actual cost of revenue and special adhesive stamps.",
+     "Relevant Expense Code"
+    ],
+    [
+     "iii) Legal Charges",
+     "Actual charges of lawyers on the Bank's approved panel.",
+     "Relevant Expense Code"
+    ],
+    [
+     "iv) P roperty Valuation Charges",
+     "Actual charges of valuators on the Bank's approved panel.",
+     "Relevant Expense Code"
+    ],
+    [
+     "v) Late Payment Charges",
+     "Rs. 200/- per day after 15 days of becoming due.",
+     ""
+    ]
+   ]
+  }
+ ]
+}

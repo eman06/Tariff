@@ -1,0 +1,78 @@
+{
+ "doc_id": "alfalah_2025h1_add_feb",
+ "page": 1,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "S#",
+     "Section",
+     "Charge Type",
+     "To Accounts",
+     "Existing Current Fee",
+     "Proposed Fee",
+     "Page No."
+    ],
+    [
+     "3",
+     "Digital Banking K. Digital Channels/ Alternate Delivery Channels",
+     "15) Cash Deposit Machine Charges",
+     "Bank Alfalah Accounts",
+     "Free",
+     "Free",
+     ""
+    ],
+    [
+     "1",
+     "",
+     "",
+     "Other Bank Accounts",
+     "Up to Amount 10,000 - Fee: Rs. 100",
+     "Up to Amount 10,000 - Fee: Rs. 120 + FED",
+     "51"
+    ],
+    [
+     "2",
+     "",
+     "",
+     "",
+     "Amount 10,001 to 100,000 - Fee: Rs. 150",
+     "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "Amount 100,001 to 250,000 - Fee: Rs. 300",
+     "Amount 100,001 to 250,000 - Fee: Rs. 350 + FED",
+     ""
+    ],
+    [
+     "4",
+     "",
+     "",
+     "",
+     "Amount 250,001 to 500,000 - Fee: Rs. 500",
+     "Amount 250,001 to 500,000 - Fee: Rs. 600 + FED",
+     ""
+    ],
+    [
+     "5",
+     "",
+     "",
+     "",
+     "Amount 500,001 Above - Fee: Rs. 1000 or 0.1% whichever is higher",
+     "Amount 500,001 Above - Fee: Rs. 1000 or 0.1% whichever is higher + FED",
+     ""
+    ]
+   ]
+  }
+ ]
+}

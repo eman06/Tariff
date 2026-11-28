@@ -1,0 +1,79 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 17,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "1.a) i. Advising our customer ii. Advising other customer iii. Advising Inland Letter of Credit",
+     "Rs. 2,000/- (flat) Rs. 3,000/- (flat) Rs. 1,750/- (flat)"
+    ],
+    [
+     "1.b) Amendment",
+     "Amendment Advising for customers Rs. 1,300/- non-customers Rs. 1,500/-"
+    ],
+    [
+     "",
+     "0.30% per quarter minimum Rs. 1,200/- or as per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "1.d) Transfer of Export Letter of Credit",
+     "Rs.1,500/-"
+    ],
+    [
+     "1.e) Export LC Cancellation",
+     "Rs. 1,000/- plus SWIFT charges"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "2.a) Documents sent to other banks for negotiation under restricted Letter of Credit",
+     "Rs. 1,500/- (flat)"
+    ],
+    [
+     "2.b) Reimbursement payment to other local banks from Non-Resident Pak-Rupee Accounts/Asian Clearing Union Accounts",
+     "Rs. 1,500/- (flat)"
+    ],
+    [
+     "2.c) Foreign bills sent for collection returned unpaid",
+     "Rs. 1,500/- (flat)"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "3.a) Clean Financial Instruments",
+     "Rs. 245/- per collection"
+    ],
+    [
+     "3.b) Documentary (on which bank does not earn any exchange income)",
+     "Rs. 1,200/- per collection"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "4.a) i) Service Charges against export documents sent on collection basis where payment cover is already received in Bank's Foreign Currency Account/Advance Payment",
+     "Rs.0.15 Per Rs. 100/-. Minimum Rs. 1,250/-"
+    ],
+    [
+     "4.b) i) DLTL per Eform ii) DLTL for full financial year ‘Incremental Cases’",
+     "Min Rs. 1,800/- Per GD/FI 0.125% or Rs. 7,000/-, whichever is lower of the amount reimbursed by SBP or as per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "4.c) Discrepant Documents Charges",
+     "Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities."
+    ]
+   ]
+  }
+ ]
+}

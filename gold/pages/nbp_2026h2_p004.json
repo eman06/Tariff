@@ -1,0 +1,379 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 4,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "",
+     "yw",
+     ""
+    ],
+    [
+     "8",
+     "oy Ye",
+     "10"
+    ],
+    [
+     "| | 8",
+     "A ir",
+     "10.1"
+    ],
+    [
+     "I 8",
+     "二235",
+     "10.2"
+    ],
+    [
+     "8",
+     ">",
+     "10.3"
+    ],
+    [
+     "| | 8",
+     "pL SM 23ST",
+     "10.4"
+    ],
+    [
+     "9",
+     "Fakir 3B",
+     "11"
+    ],
+    [
+     "9",
+     "~~ (O),NBP",
+     "11.3"
+    ],
+    [
+     "9",
+     "",
+     "12"
+    ],
+    [
+     "9",
+     "+ 29]",
+     "12.1"
+    ],
+    [
+     "9",
+     "LECE",
+     "12.2"
+    ],
+    [
+     "| 9",
+     "83<4",
+     "12.3"
+    ],
+    [
+     "10",
+     "元U3",
+     "12.4"
+    ],
+    [
+     "I 10",
+     "U3？",
+     "12.5"
+    ],
+    [
+     "10",
+     "I.",
+     "12.6"
+    ],
+    [
+     "10",
+     "SF se",
+     "13"
+    ],
+    [
+     "10",
+     "I -",
+     "13.1"
+    ],
+    [
+     "10",
+     "Ir 2.4355",
+     "13.2"
+    ],
+    [
+     "10",
+     "",
+     "13.3"
+    ],
+    [
+     "10",
+     "[000 E-CIB",
+     "| 13.4"
+    ],
+    [
+     "| 10",
+     "",
+     "| 13.5"
+    ],
+    [
+     "10",
+     "do",
+     "14"
+    ],
+    [
+     "| 10",
+     "Aen",
+     "14.1"
+    ],
+    [
+     "10",
+     "SPRL",
+     "14.2"
+    ],
+    [
+     "10",
+     "Et 所",
+     "14.3"
+    ],
+    [
+     "| 10",
+     "[0",
+     "| 14.4"
+    ],
+    [
+     "10",
+     "ス",
+     "14.5"
+    ],
+    [
+     "11",
+     "23623",
+     "| 14.6"
+    ],
+    [
+     "12",
+     "",
+     "| 15"
+    ],
+    [
+     "| 12",
+     "2",
+     "| 16"
+    ],
+    [
+     "12",
+     "",
+     "16.1"
+    ],
+    [
+     "13",
+     "",
+     "17"
+    ],
+    [
+     "13",
+     "",
+     "17.1"
+    ],
+    [
+     "| 13",
+     "",
+     "17.2"
+    ],
+    [
+     "13",
+     "61",
+     "17.3"
+    ],
+    [
+     "13",
+     "EKG deg",
+     "17.4"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "S. No.",
+     "DESCRIPTION",
+     "Page #"
+    ],
+    [
+     "10",
+     "SAFE CUSTODY ARTICLES IN SAFE-DEPOSIT LOCKERS.",
+     "8"
+    ],
+    [
+     "10.1",
+     "Safe Deposit Lockers Fee for Safe Deposit lockers",
+     "| 8"
+    ],
+    [
+     "10.2",
+     "Key Deposit",
+     "| 8"
+    ],
+    [
+     "10.3",
+     "Locker Breaking Charges.",
+     "| 8"
+    ],
+    [
+     "10.4",
+     "Service charges for investment in PIBs",
+     "| 8"
+    ],
+    [
+     "11",
+     "Financing against Gold",
+     "| 9"
+    ],
+    [
+     "11.3",
+     "NBP Roshan Ghar (Solar Finance)",
+     "1 | 9"
+    ],
+    [
+     "12",
+     "NBP \"SAIBAN\"HOUSING SCHEME",
+     "| 9"
+    ],
+    [
+     "12.1",
+     "Processing Fee",
+     "| 9"
+    ],
+    [
+     "12.2",
+     "Other Costs",
+     "| 9"
+    ],
+    [
+     "12.3",
+     "Property Taxes",
+     "| 9"
+    ],
+    [
+     "12.4",
+     "Services Charges",
+     "10"
+    ],
+    [
+     "12.5",
+     "Early Payments:",
+     "10"
+    ],
+    [
+     "12.6",
+     "| NBP Secured Running Finance",
+     "| 10"
+    ],
+    [
+     "13",
+     "NBP\"ADVANCE SALARY\"",
+     "| 10"
+    ],
+    [
+     "13.1",
+     "Processing fees",
+     "10"
+    ],
+    [
+     "13.2",
+     "Verification Charges",
+     "10"
+    ],
+    [
+     "13.3",
+     "Early Payment Charges",
+     "10"
+    ],
+    [
+     "13.4",
+     "E-CIB Report Charges",
+     "10"
+    ],
+    [
+     "13.5",
+     "Documentation Charges",
+     "| 10"
+    ],
+    [
+     "14",
+     "[10 ATM FACILITY",
+     "| 10"
+    ],
+    [
+     "14.1",
+     "Annual Renewal Fee",
+     "| 10"
+    ],
+    [
+     "14.2",
+     "Transaction cost for NBP Customer",
+     "| 10"
+    ],
+    [
+     "14.3",
+     "Balance Inquiry",
+     "| 10"
+    ],
+    [
+     "14.4",
+     "ATM Card Lost / Replacement Charges",
+     "[ 10"
+    ],
+    [
+     "14.5",
+     "Debit Card (Exclusive of FED)",
+     "| 10"
+    ],
+    [
+     "14.6",
+     "OTHER DEBIT CARD CHARGES UPI,MASTER AND OTHERS (EXCLUSIVE OF FED)",
+     "| 11"
+    ],
+    [
+     "15",
+     "TARIFF FOR CORPORATE CUSTOMERS & MNCS",
+     "[ | 12"
+    ],
+    [
+     "16",
+     "BANK CHARGES FOR GOVERNMENT BUSINESS.",
+     "| 12"
+    ],
+    [
+     "16.1",
+     "IMPORT",
+     "12"
+    ],
+    [
+     "17",
+     "MISCELLANEOUS CHARGES",
+     "13"
+    ],
+    [
+     "17.1",
+     "Service Charges on Current Accounts",
+     "| 13"
+    ],
+    [
+     "17.2",
+     "Service Charges on Foreign Currency Accounts",
+     "| 13"
+    ],
+    [
+     "17.3",
+     "Duplicate/Additional Statements of Account",
+     "[ 13"
+    ],
+    [
+     "17.4",
+     "Issuance of SBP/NBP Cheques.",
+     "| 13"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 15,
+ "split": "dev",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "3.a) Handling Charges",
+     "Rs. 1,250/- (flat) in addition to correspondent charges as realised."
+    ],
+    [
+     "3.b) Returned Unpaid",
+     "Rs. 1800/- per case in addition to correspondent bank charges + Courier Charges at actual."
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "4.a) Contract registration for import",
+     "0.10% minimum Rs. 2,000/- or as per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "4.b) Handling Charges",
+     "Rs. 1,200/-"
+    ],
+    [
+     "4.c) Contract Amendment",
+     "Rs. 1,200/-"
+    ],
+    [
+     "4.d) Extention in maturity of Usance bills under contract",
+     "Rs. 1,200/-"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "5.a) Postage",
+     "Rs. 175/- or actual, whichever is higher"
+    ],
+    [
+     "5.b) Courier Service",
+     "As per actual"
+    ],
+    [
+     "5.c) SWIFT Messages i) Full Text of Letters of Credit ii) Brief Text of Letters of Credit iii) Brief Text/Fax amendment of LCs/cancellation",
+     "Rs. 1,500/- Rs. 600/- Rs. 500/-"
+    ],
+    [
+     "5.d) Obtaining credit reports on supplier from credit rating agency",
+     "Rs.5,000 or at actual whichever is higher."
+    ],
+    [
+     "5.e) Correspondence charges, if any will be recovered",
+     "As per actual"
+    ],
+    [
+     "5.f) Service charges/retirement comm against import transactions i.e. Import bill (PAD), Usance bills under Letter of Credits, collection/contract and consignment basis.",
+     "0.125% flat (Min Rs. 900/-) or per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "5.g) Handling of discrepant documents presented under L/C",
+     "US$ 75 including FED/Sales Tax (to be deducted from the proceeds of import bills where applicable or to be recovered from the presenting bank if amount is already reimbursed)."
+    ],
+    [
+     "5.h) Temporary financing due to non-payment on maturity date of FATR/FIM/FAPC/FAFB, any other liability arising out of unarranged/ forced situation",
+     "Mark-up @ Rs.0.50/- per 1000/- on the bill amount shall be charged or as per arrangement approved by the Credit and Business authorities."
+    ],
+    [
+     "5.i) Issuance of NOC to other Banks for booking Foreign Exchange or effecting remittance under our L/C or registered contract",
+     "Rs. 1,200/- per NOC"
+    ]
+   ]
+  }
+ ]
+}

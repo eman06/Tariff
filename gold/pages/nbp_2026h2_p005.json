@@ -1,0 +1,484 @@
+{
+ "doc_id": "nbp_2026h2",
+ "page": 5,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "S. No.",
+     "DESCRIPTION",
+     "Page #"
+    ],
+    [
+     "17.5",
+     "| Stop payment of cheque",
+     "13"
+    ],
+    [
+     "17.6",
+     "Clearance of Cheques",
+     "13"
+    ],
+    [
+     "17.7",
+     "Collection/encashment of profit coupons",
+     "| 13"
+    ],
+    [
+     "17.8",
+     "_______ Verification of test for other banks/parties",
+     "| 13"
+    ],
+    [
+     "17.9",
+     "Credit information report",
+     "1 | 13"
+    ],
+    [
+     "17.10",
+     "Registration of contract with SBP",
+     "| | 13"
+    ],
+    [
+     "17.11",
+     "Confirmation of balances to auditors.",
+     "13"
+    ],
+    [
+     "17.12",
+     "Balance Confirmation Certificate",
+     "13"
+    ],
+    [
+     "17.13",
+     "Issuance of new cheque book in lieu of lost",
+     "13"
+    ],
+    [
+     "17.14",
+     "Account closing charges",
+     "| 13"
+    ],
+    [
+     "17.15a",
+     "Issuance of Cheque Book",
+     "| | 14"
+    ],
+    [
+     "17.15b",
+     "Issuance of Special Cheques",
+     "14"
+    ],
+    [
+     "17.16",
+     "Charges from employer on Salary Disbursement Services",
+     "| 14"
+    ],
+    [
+     "17.17",
+     "Inland Travellers Cheque",
+     "14"
+    ],
+    [
+     "17.18",
+     "Authorities to encash cheques.",
+     "14"
+    ],
+    [
+     "17.19",
+     "PRISM Transaction Charges",
+     "14"
+    ],
+    [
+     "17.20",
+     "Special Same Day Clearing through NIFT",
+     "14"
+    ],
+    [
+     "17.21",
+     "RTGS Charges",
+     "14"
+    ],
+    [
+     "17.22",
+     "Arms License Fee (Govt. of Sindh) / (Govt. of KPK)",
+     "| | 14"
+    ],
+    [
+     "17.23",
+     "Pasport Fee Challan",
+     "14"
+    ],
+    [
+     "17.24",
+     "Passport Fee Through Digital Channel",
+     "14"
+    ],
+    [
+     "17.25",
+     "Traffic Challan Only Karachi",
+     "1 | 14"
+    ],
+    [
+     "17.26",
+     "Utility Bills Commission Gas / Electricity /",
+     "14"
+    ],
+    [
+     "17.27",
+     "Bank Certificate for the purpose of Visa/Income tax, etc",
+     "| 14"
+    ],
+    [
+     "17.28",
+     "Sindh Driving License - Government of Sindh",
+     "15"
+    ],
+    [
+     "17.29",
+     "KPK Public Service Commission - Government of KPK",
+     "| 15"
+    ],
+    [
+     "17.30",
+     "Payment of Traffic Police - Islamabad Capital Territory(TP- ICT)",
+     "| 15"
+    ],
+    [
+     "17.31",
+     "Payment of BE&OE, OPF and SLICP Fee through",
+     "| | 15"
+    ],
+    [
+     "17.32",
+     "SMS Alert Charges (Banking transactions)",
+     "| 15"
+    ],
+    [
+     "17.33",
+     "NBP Mobile Banking with Ufone",
+     "| 15"
+    ],
+    [
+     "17.34",
+     "Mobile Banking",
+     "|] 15"
+    ],
+    [
+     "17.35",
+     "Premature Encashment Policy",
+     "15"
+    ],
+    [
+     "17.36",
+     "Prime Minister Youth Skill Development Program (Assan A/c.)",
+     "[ 15"
+    ],
+    [
+     "17.37",
+     "Cash Management (Collection) Services for AIOU Fee Deposit",
+     "| 15"
+    ],
+    [
+     "18",
+     "WAIVER OF CHARGES",
+     "| 16"
+    ],
+    [
+     "| 18.1",
+     "| Commission on DD, Pay Orders / Bankers Cheque",
+     "16"
+    ],
+    [
+     "| 18.2",
+     "| Cancellation/Issuance/Duplicate Pay Orders",
+     "16"
+    ],
+    [
+     "| 18.3",
+     "Cheques returned unpaid",
+     "16"
+    ],
+    [
+     "18.4",
+     "Stop payment of Cheques",
+     "| 16"
+    ],
+    [
+     "| 18.5",
+     "Issuance of new cheque book in lieu of lost cheque book.",
+     "| 16"
+    ],
+    [
+     "| 18.6",
+     "Issuance of Duplicate statement of account older than one year.",
+     "| 16"
+    ],
+    [
+     "18.7",
+     "collection business. Commission on Overseas Bills/Inland Bills for",
+     "16"
+    ],
+    [
+     "18.8",
+     "NBP ASAAN ACCOUNT",
+     "| 16"
+    ],
+    [
+     "| 18.9",
+     "NBP Choice Business and NBP ChoiceIndividual Current Accounts",
+     "| | 16"
+    ],
+    [
+     "19 19.1",
+     "| | \"Commercial & SME\" Processing Charges Fresh , Renewals, Enhancements Proposals",
+     "| | 17 17"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "3",
+     "IY =,",
+     ""
+    ],
+    [
+     "13",
+     "",
+     "17.5"
+    ],
+    [
+     "13",
+     "7.",
+     "17.6"
+    ],
+    [
+     "13",
+     "775",
+     "17.7"
+    ],
+    [
+     "13",
+     "I Aouieceysi] rv",
+     "17.8"
+    ],
+    [
+     "13",
+     "Vy",
+     "17.9"
+    ],
+    [
+     "13",
+     "",
+     "17.10"
+    ],
+    [
+     "13",
+     "5疾",
+     "17.11"
+    ],
+    [
+     "13",
+     "I",
+     "17.12"
+    ],
+    [
+     "13",
+     "",
+     "17.13"
+    ],
+    [
+     "13",
+     "22561",
+     "17.14"
+    ],
+    [
+     "14",
+     "行一う9121",
+     "17.15a"
+    ],
+    [
+     "14",
+     "126A4",
+     "17.15b"
+    ],
+    [
+     "14",
+     "SUn",
+     "17.16"
+    ],
+    [
+     "14",
+     "",
+     "17.17"
+    ],
+    [
+     "14",
+     "NE]",
+     "17.18"
+    ],
+    [
+     "14",
+     "E7572)",
+     "17.19"
+    ],
+    [
+     "14",
+     "",
+     "17.20"
+    ],
+    [
+     "14",
+     "",
+     "17.21"
+    ],
+    [
+     "14",
+     "YoY 23 2 RRR\")",
+     "17.22"
+    ],
+    [
+     "14",
+     "",
+     "17.23"
+    ],
+    [
+     "14",
+     "| moa. <7",
+     "17.24"
+    ],
+    [
+     "14",
+     "7] ngmal",
+     "17.25"
+    ],
+    [
+     "14",
+     "¥ 7% |",
+     "17.26"
+    ],
+    [
+     "14",
+     "=F [i",
+     "17.27"
+    ],
+    [
+     "15",
+     "25 Pv EES",
+     "17.28"
+    ],
+    [
+     "15",
+     "==",
+     "17.29"
+    ],
+    [
+     "15",
+     "3",
+     "17.30"
+    ],
+    [
+     "| 15",
+     "BE&OE,OPFSLICP F",
+     "17.31"
+    ],
+    [
+     "15",
+     "",
+     "17.32"
+    ],
+    [
+     "15",
+     "=,",
+     "17.33"
+    ],
+    [
+     "15",
+     "a EGF",
+     "17.34"
+    ],
+    [
+     "| 15",
+     "",
+     "17.35"
+    ],
+    [
+     "15",
+     "(2D",
+     "17.36"
+    ],
+    [
+     "| 15",
+     "",
+     "17.37"
+    ],
+    [
+     "16",
+     "=",
+     "18"
+    ],
+    [
+     "16",
+     "133113315353",
+     "18.1"
+    ],
+    [
+     "16",
+     "2)",
+     "18.2"
+    ],
+    [
+     "16",
+     "",
+     "18.3"
+    ],
+    [
+     "16",
+     "一",
+     "18.4"
+    ],
+    [
+     "16",
+     "Tv go pri",
+     "18.5"
+    ],
+    [
+     "16",
+     "5 Sa s25ed",
+     "18.6"
+    ],
+    [
+     "16",
+     "",
+     "18.7"
+    ],
+    [
+     "| 16",
+     "cevociGow|",
+     "| 18.8"
+    ],
+    [
+     "| 16",
+     "owe ep adds ded E-",
+     "| | 18.9 19"
+    ],
+    [
+     "17",
+     "7777)",
+     ""
+    ],
+    [
+     "17",
+     "",
+     "19.1"
+    ]
+   ]
+  }
+ ]
+}

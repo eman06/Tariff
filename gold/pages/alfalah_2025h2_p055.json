@@ -1,0 +1,51 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 55,
+ "split": "test",
+ "prefilled_from": "pymupdf",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "",
+     "For FCY TDR's"
+    ],
+    [
+     "",
+     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower"
+    ],
+    [
+     "",
+     "For Floating TDR's"
+    ],
+    [
+     "",
+     "Floating Term Deposits with tenors less than 1 year"
+    ],
+    [
+     "",
+     "-Profit payout will be calculated from the start of term deposit at the minimum savings rate*"
+    ],
+    [
+     "",
+     "*Minimum savings rate to be applied will be the rate as advised by the State Bank of Pakistan available at the time of booking or the prevailing rate at the time of TDR encashment, whichever is lower"
+    ],
+    [
+     "",
+     "Floating Term Deposits with tenors of 1 year or more"
+    ],
+    [
+     "",
+     "-Profit will be calculated/adjusted at the booked rate"
+    ],
+    [
+     "15. Bank Alfalah Kamyab Karobar Average Monthly Balance (requirement for services) Banker’s Cheque Cheque Book Charges ATM Issuance Fee* ATM Annual Fee* ADC SMS Alerts Online Banking Transactions *Only Classic/Gold/Paypak All charges mentioned above are free in month of account opening. For all subsequent months, monthly average balance of Rs. 50,000/- and above will be required for free services",
+     "Rs. 50,000/- Free Free Free Free Free Free ."
+    ]
+   ]
+  }
+ ]
+}

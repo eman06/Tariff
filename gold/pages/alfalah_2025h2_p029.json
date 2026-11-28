@@ -1,0 +1,55 @@
+{
+ "doc_id": "alfalah_2025h2",
+ "page": 29,
+ "split": "test",
+ "prefilled_from": "docling",
+ "verified": false,
+ "annotator": null,
+ "notes": "",
+ "tables": [
+  {
+   "rows": [
+    [
+     "viii) Punjab Land Records Authority (PLRA) Service Charges (in Punjab province only)",
+     "Actual as prescribed in the fee challan/schedule issued by PLRA."
+    ],
+    [
+     "ix) Late Payment Charges (LPCs)",
+     "RF / Revolving Lines: Beyond 30 days grace period, LPCs (except PDDC) on account of periodical markup / principle amount of RF Lines: i) For available limits up to Rs. 1.00M: @Rs. 80/- per day till regularization. ii) For available limits up to Rs.5.00M: @Rs. 200/- per day till regularization. iii) For available limits above Rs.5.00M to Rs.25.00 M: @Rs. 250/- per day till regularization. iv) For available limits above Rs.25.00 M: @Rs. 300/- per day till regularization TF Lines: Markup @Rs. 0.82/- per Rs.1,000/- daily product basis on the overdue principal amount shall be charged. Note: i) 25% rebate in renewal fee shall be available where markup servicing & instalment payments are within 7 days from due date during the review cycle. iii) Processing fee shall be payable on or before disbursement of facility"
+    ],
+    [
+     "x) Digital Farm Advisory Services (where customer opts)",
+     "Flat @0.10% of the farm credit limit"
+    ],
+    [
+     "C.1 Agri Finance/Bank Alfalah Kashtkar Credit (AKC)",
+     ""
+    ],
+    [
+     "a) Fresh/Enhancement/Renewal cum Enhancement",
+     "In case of enhancement, fee to be calculated on enhanced amount only i) Up to Rs.0.50 M @Rs 1,500/- ii) Above Rs.0.50 M to Rs.1.0 M @Rs.2, 500/- iii) Above Rs. 1M to Rs. 5M @0.30% of the limit with a minimum Rs. 5,000/- iv) Above Rs. 5M to Rs. 10M @0.25% of the limit with a minimum Rs. 17,000/- v) Above Rs. 10M to Rs. 25M @0.20% of the limit with a minimum Rs. 26,500/- vi) Above Rs. 25M @0.17% of the limit with a minimum Rs. 50,000/-"
+    ],
+    [
+     "b) Renewal Fee (flat)",
+     "i) Up to Rs. 0.50 M @Rs. 1, 200/- ii) Above Rs.0.50 M to Rs.1.0 M @Rs.2,000/- iii) Above Rs. 1M to Rs. 5M @Rs. 6,000/- iv) Above Rs. 5M to Rs. 10M @Rs. 17,000/- v) Above Rs. 10M to Rs. 25M @Rs. 28,000/- vi) Above Rs. 25M @Rs. 50,000/-"
+    ],
+    [
+     "c) Late Payment Charges (LPC)",
+     "RF / Revolving Lines: Beyond 30 days grace period, LPCs on account of periodical markup/principle amount of RF Lines: i) For available limits up to Rs. 3.00M: @Rs. 150/- per day till regularization. ii) For available limits above Rs.3.00M: @Rs.275/- per day till regularization. TF Lines: Markup @Rs. 0.82/- per Rs.1,000/- daily product basis on the overdue principal amount shall be charged. Note: i) 25% rebate in renewal fee shall be available where markup servicing & instalment payments are within 7 days from due date during the review cycle. iii) Processing fee shall be payable on or before disbursement of facility. iv) Also applicable on Agri Finance / Tractor (C.2 below"
+    ],
+    [
+     "x) Digital Farm Advisory Services (where customer opts)",
+     "Flat @0.10% of the farm credit limit"
+    ],
+    [
+     "C. 2 Agri Finance/Tractor",
+     ""
+    ],
+    [
+     "Tractor under AZS / AKC (Per unit)",
+     "i) Flat Rs.5,500/- for facilities upto Rs.1.500 M ii) Flat Rs.7,000/- for facilities above Rs.1.500 M iii) No separate charges for CIB / Nadra verysis"
+    ]
+   ]
+  }
+ ]
+}

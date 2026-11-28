@@ -1,0 +1,105 @@
+{
+ "owner": "Eman",
+ "updated": "2026-11-28T05:04:22+00:00",
+ "errors": [
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p001",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 2 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p003",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 23 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p006",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 32 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p008",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 30 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p009",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 16 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p011",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 24 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p016",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 9 cells vs Docling 15 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p017",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 25 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p031",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 16 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "alfalah_2025h2_p033",
+   "cause": "parser disagreement",
+   "detail": "PyMuPDF 4 cells vs Docling 0 cells, agreement F1 0.00",
+   "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "observed",
+   "item": "nbp_2026h2",
+   "cause": "scanned / OCR text layer",
+   "detail": "32 of 35 pages flagged for the vision fallback (scanned_ocr=31, ocr_noisy=0, empty=1)",
+   "planned_fix": "T3: send flagged pages to the vision-language model (week 2)"
+  }
+ ]
+}

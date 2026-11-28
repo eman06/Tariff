@@ -1,0 +1,425 @@
+{
+ "seed": 7,
+ "pages": [
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 17,
+   "text_layer": "scanned_ocr",
+   "split": "dev",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 18,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 10,
+   "text_layer": "scanned_ocr",
+   "split": "dev",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 8,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 19,
+   "text_layer": "scanned_ocr",
+   "split": "dev",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 9,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 3,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 28,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 15,
+   "text_layer": "ok",
+   "split": "dev",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 34,
+   "text_layer": "scanned_ocr",
+   "split": "dev",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 5,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 10,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 21,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 16,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 55,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 8,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 34,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 16,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 14,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h1_add_feb",
+   "page": 1,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 66,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 24,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 4,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 15,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 31,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 44,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2027h1_changes",
+   "page": 1,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 32,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 27,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 17,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 18,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 56,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 17,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 20,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 4,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 29,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 13,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 2,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 22,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 25,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 28,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 29,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 5,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 6,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 68,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 13,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2027h1_changes",
+   "page": 2,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 7,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 7,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 5,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 40,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 6,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 21,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 53,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "nbp_2026h2",
+   "page": 30,
+   "text_layer": "scanned_ocr",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "meezan_2025h2",
+   "page": 12,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  },
+  {
+   "doc_id": "alfalah_2025h1_add_mar",
+   "page": 1,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 37,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 3,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "pymupdf"
+  },
+  {
+   "doc_id": "alfalah_2025h2",
+   "page": 38,
+   "text_layer": "ok",
+   "split": "test",
+   "prefill": "docling"
+  }
+ ]
+}
