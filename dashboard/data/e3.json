@@ -1,0 +1,11 @@
+{
+ "component": "E3 · Change detection and impact typing",
+ "owner": "Ali Mazhar (23i-0796)",
+ "flow": "B",
+ "updated": "2026-11-28T07:40:33+00:00",
+ "status": "not_run",
+ "gold_changes": 0,
+ "detection": [],
+ "operation_accuracy": null,
+ "impact": []
+}

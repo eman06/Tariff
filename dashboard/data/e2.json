@@ -1,0 +1,54 @@
+{
+ "component": "E2 · Cross-version alignment",
+ "owner": "Ali Mazhar (23i-0796)",
+ "flow": "B",
+ "updated": "2026-11-28T07:40:28+00:00",
+ "status": "not_run",
+ "version_pairs": [
+  {
+   "family": "alfalah_soc",
+   "old": "alfalah_2025h2",
+   "new": "alfalah_2026h1",
+   "gold_row_pairs": 0
+  },
+  {
+   "family": "alfalah_soc",
+   "old": "alfalah_2026h1",
+   "new": "alfalah_2026h2",
+   "gold_row_pairs": 0
+  },
+  {
+   "family": "nbp_soc",
+   "old": "nbp_2026h1",
+   "new": "nbp_2026h2",
+   "gold_row_pairs": 0
+  },
+  {
+   "family": "bop_soc",
+   "old": "bop_2021h1",
+   "new": "bop_2021h2",
+   "gold_row_pairs": 0
+  },
+  {
+   "family": "meezan_soc",
+   "old": "meezan_2025h2",
+   "new": "meezan_2026h1",
+   "gold_row_pairs": 0
+  },
+  {
+   "family": "meezan_soc",
+   "old": "meezan_2026h2",
+   "new": "meezan_2027h1",
+   "gold_row_pairs": 0
+  }
+ ],
+ "methods": [],
+ "grey_zone": {
+  "thresholds": [
+   0.55,
+   0.8
+  ],
+  "pairs_sent_to_llm": 0,
+  "llm_accuracy": null
+ }
+}

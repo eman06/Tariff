@@ -1,0 +1,51 @@
+{
+ "owner": "Ali Mazhar (23i-0796)",
+ "updated": "2026-11-28T12:27:10+00:00",
+ "errors": [
+  {
+   "stage": "E2",
+   "owner": "Ali Mazhar (23i-0796)",
+   "status": "observed",
+   "item": "nbp_2026h1__2026h2 / nbp_2026h1",
+   "cause": "no tables extracted",
+   "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling output not available yet",
+   "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
+  },
+  {
+   "stage": "E2",
+   "owner": "Ali Mazhar (23i-0796)",
+   "status": "observed",
+   "item": "nbp_2026h1__2026h2 / nbp_2026h2",
+   "cause": "no tables extracted",
+   "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling output not available yet",
+   "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
+  },
+  {
+   "stage": "E3",
+   "owner": "Ali Mazhar (23i-0796)",
+   "status": "observed",
+   "item": "meezan_2026h2__2027h1",
+   "cause": "section not extracted",
+   "detail": "15/26 changes in Meezan's published list have no structural record; e.g. 'A-Import Letter of Credit (Minimum charges) Minimum charges 1,875/- Minimum charges 2,325/'. The Import/Export sections are not detected as tables by PyMuPDF.",
+   "planned_fix": "use Docling tables for Meezan; add a text-block fallback for ruled-less tables"
+  },
+  {
+   "stage": "E3",
+   "owner": "Ali Mazhar (23i-0796)",
+   "status": "observed",
+   "item": "alfalah_2025h1__2025h2 alfalah_2025h1:p33:t0:r6.3",
+   "cause": "garbled cell text",
+   "detail": "1 matched rows contain rotated/garbled text (e.g. 'R t eecep i rr sp'); any edit in them becomes a spurious cell change",
+   "planned_fix": "drop tokens from rotated text spans before building rows; prefer Docling cells"
+  },
+  {
+   "stage": "E2",
+   "owner": "Ali Mazhar (23i-0796)",
+   "status": "observed",
+   "item": "alfalah_2025h2__2026h1",
+   "cause": "table split differs",
+   "detail": "only 32/56 old tables matched; the extractor cuts the two versions into different tables (56 vs 44), so rows fall to the global 'moved' pass",
+   "planned_fix": "match rows across all tables of a section, not only inside matched tables"
+  }
+ ]
+}
