@@ -81,10 +81,12 @@ def _post(backend: str, messages: list[dict], temperature: float, seed: Optional
     cfg = BACKENDS[backend]
     body = {"model": cfg["model"], "messages": messages, "temperature": temperature,
             "response_format": {"type": "json_object"}}
-    if seed is not None:
-        body["seed"] = seed
     if backend == "local":
         body["reasoning_effort"] = "none"
+        if seed is not None:
+            body["seed"] = seed
+    # Gemini's OpenAI-compatible endpoint rejects "seed" (400), so API runs are independent samples at the
+    # given temperature; the seed is still logged to tell the runs apart.
     headers = {"Content-Type": "application/json"}
     if cfg["key_env"]:
         headers["Authorization"] = f"Bearer {os.environ[cfg['key_env']]}"
