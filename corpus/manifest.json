@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "note": "Public bank Schedules of Charges used in A3. PDFs are not committed; run `python -m flow_a.download` to fetch them into data/raw and verify sha256.",
+  "documents": [
+    {
+      "id": "meezan_2025h2",
+      "bank": "Meezan Bank",
+      "family": "meezan_soc",
+      "kind": "base",
+      "period": "2025-07-01/2025-12-31",
+      "status": "superseded",
+      "url": "https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/SOC-ENG-Jul-Dec-2025.pdf",
+      "sha256": "09cf8e9af3e51ea298b6f47497c1953585b7f78c40c19825c41dea4b225896fd",
+      "bytes": 798463
+    },
+    {
+      "id": "meezan_2027h1_changes",
+      "bank": "Meezan Bank",
+      "family": "meezan_soc",
+      "kind": "changes_list",
+      "period": "2027-01-01/2027-06-30",
+      "status": "upcoming",
+      "url": "https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/soc-changes.pdf",
+      "sha256": "70ca36c9f52a3d93fe105bd8c3762cedae1609baca9a78d3b4c568a9ef0e8caa",
+      "bytes": 228274
+    },
+    {
+      "id": "alfalah_2025h2",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "base",
+      "period": "2025-07-01/2025-12-31",
+      "status": "superseded",
+      "url": "https://bafblob.blob.core.windows.net/data/SOBC-Conventional-English-Jul-Dec-2025.pdf",
+      "sha256": "d8e9bb8585808b21b9c8296b27d4698ad3b6b50f63640828bc9e468c8edc4e3e",
+      "bytes": 497757
+    },
+    {
+      "id": "alfalah_2025h1_add_feb",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "addendum",
+      "period": "2025-02-01/2025-06-30",
+      "status": "superseded",
+      "url": "https://bafblob.blob.core.windows.net/data/Addendum-General-Banking-Conventional.pdf",
+      "sha256": "1fd22ab42791249923af892fe16c67562494f745a03b7cd48d4b1dd6769fa32b",
+      "bytes": 82093
+    },
+    {
+      "id": "alfalah_2025h1_add_mar",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "addendum",
+      "period": "2025-03-17/2025-06-30",
+      "status": "superseded",
+      "url": "https://bafblob.blob.core.windows.net/data/SoC-Addendum-Trade-IBG-Jan-Jun-2025-Effective-from-17th-March-2025.pdf",
+      "sha256": "036a411d4eef8397b3191ef7a2bc804c771fef2347fd99f8f215addc90405134",
+      "bytes": 422405
+    },
+    {
+      "id": "bop_2021h1",
+      "bank": "Bank of Punjab",
+      "family": "bop_soc",
+      "kind": "base",
+      "period": "2021-01-01/2021-06-30",
+      "status": "superseded",
+      "url": "https://www.bop.com.pk/Documents/Resource_Center/Half%20Year%20Schedule%20of%20Bank%20Charges%20effective%20from%20January%2001,%202021%20to%20June%2030,%202021-%20English%20Version.pdf",
+      "manual_download": true,
+      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
+    },
+    {
+      "id": "bop_2021h2",
+      "bank": "Bank of Punjab",
+      "family": "bop_soc",
+      "kind": "base",
+      "period": "2021-07-01/2021-12-31",
+      "status": "superseded",
+      "url": "https://bop.com.pk/Documents/Resource_Center/SOC%20-%20English%2001.07.2021%20to%2031.12.2021%20-%20Revised.pdf",
+      "manual_download": true,
+      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
+    },
+    {
+      "id": "bop_2024h2",
+      "bank": "Bank of Punjab",
+      "family": "bop_soc",
+      "kind": "base",
+      "period": "2024-07-01/2024-12-31",
+      "status": "superseded",
+      "url": "https://bop.com.pk/Documents/Resource_Center/Half%20Year%20Schedule%20of%20Bank%20Charges%20English%20Version%20(Latest%20-%20w.e.f%2001-07-2024%20).pdf",
+      "manual_download": true,
+      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
+    },
+    {
+      "id": "nbp_2026h2",
+      "bank": "National Bank of Pakistan",
+      "family": "nbp_soc",
+      "kind": "base",
+      "period": "2026-07-01/2026-12-31",
+      "status": "in_force",
+      "url": "https://nbp.com.pk/Rates-Charges/Schedule-of-Bank-Charges-Jul-to-Dec-2026.pdf",
+      "sha256": "7ceedb93a4803ab05245623c792529624d11074ce206979ee6394657184619f5",
+      "bytes": 6741084
+    }
+  ]
+}
