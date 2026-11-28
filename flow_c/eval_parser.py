@@ -4,7 +4,7 @@
     python -m flow_c.eval_parser --split dev    # dev split; prints only (prompt and regex work happen on dev)
 
 Methods: "regex" (query.parse_regex) always; "llm" (query.parse_llm, Gemini 2.5 Flash) only when
-llm.available("api"). Only methods that actually ran are written.
+llm.available(llm.DEFAULT_BACKEND). Only methods that actually ran are written.
 
 Metrics, over the n questions of the split:
     slot_exact_match           micro-average over 5 slots x n (service, customer_type, account_type, time_expression,
@@ -87,7 +87,7 @@ def main() -> None:
           + ("rapidfuzz token_set_ratio >= 90" if fuzz else "exact (rapidfuzz not installed)"))
 
     runs = {"regex": [parse_regex(q["question"], date.fromisoformat(q["today"])) for q in items]}
-    if llm.available("api"):
+    if llm.available(llm.DEFAULT_BACKEND):
         runs["llm"] = [parse_llm(q["question"], date.fromisoformat(q["today"]))[0] for q in items]
     else:
         print("GEMINI_API_KEY not set: only the regex baseline ran. The LLM method still has to be run "

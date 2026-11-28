@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Optional
 
 from flow_c.contracts import Answer, CellDoc, ChangeRecord, Condition, ValidSlice
+from flow_c.llm import BACKENDS, DEFAULT_BACKEND
 
 ROOT = Path(__file__).resolve().parents[1]
 CHANGES_DIR = ROOT / "data" / "flow_b" / "changes"
@@ -55,7 +56,7 @@ def _abstain(question: str, condition: Condition, seed: int, reason: str) -> Ans
 
 
 def ask(question: str, condition: Condition = "P", today: Optional[date] = None, family: Optional[str] = None,
-        backend: str = "api", seed: int = 0, source: str = "canonical", trace: Optional[dict] = None) -> Answer:
+        backend: str = DEFAULT_BACKEND, seed: int = 0, source: str = "canonical", trace: Optional[dict] = None) -> Answer:
     """`trace`, if given, is filled with the parse, interval, slices, change files and per-stage latency."""
     from flow_c import dates, query, validity
     from flow_c.answer import answer
@@ -137,7 +138,7 @@ def main() -> None:
     ap.add_argument("--condition", default="P", choices=["B1", "B2", "P"])
     ap.add_argument("--today", type=date.fromisoformat)
     ap.add_argument("--family")
-    ap.add_argument("--backend", default="api", choices=["api", "local"])
+    ap.add_argument("--backend", default=DEFAULT_BACKEND, choices=list(BACKENDS))
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--source", default="canonical", choices=["canonical", "gold"])
     args = ap.parse_args()

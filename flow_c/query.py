@@ -86,7 +86,7 @@ before after as there any please tell
 """.split())
 
 
-def parse_llm(question: str, today: date, backend: str = "api") -> tuple[ParsedQuery | None, llm.CallLog]:
+def parse_llm(question: str, today: date, backend: str = llm.DEFAULT_BACKEND) -> tuple[ParsedQuery | None, llm.CallLog]:
     # `today` is deliberately not sent: the model only copies the time phrase, dates.resolve does the rest.
     system = PROMPT.read_text(encoding="utf-8")
     return llm.ask(backend, system, f"Question: {question}", ParsedQuery, task=f"parse:{PROMPT_VERSION}")

@@ -32,6 +32,7 @@ from typing import Optional
 
 from flow_a.value_parser import parse_value
 from flow_c.contracts import Answer, QAQuestion
+from flow_c.llm import BACKENDS, DEFAULT_BACKEND
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTIONS = Path(__file__).with_name("questions") / "qa_test.json"
@@ -205,7 +206,7 @@ def main() -> None:
     ap.add_argument("--modes", nargs="+", default=list(MODES), choices=MODES)
     ap.add_argument("--conditions", nargs="+", default=list(CONDITIONS), choices=CONDITIONS)
     ap.add_argument("--seeds", nargs="+", type=int, default=list(SEEDS))
-    ap.add_argument("--backend", default="api", choices=["api", "local"])
+    ap.add_argument("--backend", default=DEFAULT_BACKEND, choices=list(BACKENDS))
     ap.add_argument("--limit", type=int, help="first N questions only; written to runs/smoke/, never reported")
     args = ap.parse_args()
     from flow_c.llm import available

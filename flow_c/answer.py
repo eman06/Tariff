@@ -19,6 +19,7 @@ from typing import Optional
 from pydantic import BaseModel, Field
 
 from flow_c.contracts import Answer, ChangeRecord, Condition, Hit, Interval, ParsedQuery, ValidSlice, VersionInfo
+from flow_c.llm import DEFAULT_BACKEND
 
 PROMPT = Path(__file__).with_name("prompts") / "answer_v1.txt"
 SYSTEM, USER = PROMPT.read_text(encoding="utf-8").split("---USER---\n")
@@ -100,7 +101,7 @@ def build_prompt(question: str, interval: Interval, slices: list[ValidSlice], hi
 
 def answer(question: str, query: ParsedQuery, interval: Interval, slices: list[ValidSlice], hits: list[Hit],
            changes: Optional[list[ChangeRecord]], condition: Condition, seed: Optional[int],
-           backend: str = "api", versions: Optional[list[VersionInfo]] = None) -> Answer:
+           backend: str = DEFAULT_BACKEND, versions: Optional[list[VersionInfo]] = None) -> Answer:
     """`changes=None` means no change records exist for these versions (said in the answer); `versions` gives
     the effective dates (without it, the first day each document governs inside the interval is used)."""
     base = Answer(question=question, condition=condition, seed=seed)

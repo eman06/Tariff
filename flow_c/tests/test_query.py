@@ -55,7 +55,7 @@ def test_parse_llm_uses_prompt_and_returns_slots(monkeypatch):
     monkeypatch.setattr(llm, "ask", fake_ask)
     parsed, log = query.parse_llm("What did Meezan charge for a pay order last half-year?", TODAY)
     assert parsed.time_expression == "last half-year" and parsed.family == "meezan_soc"
-    assert log.valid and seen["backend"] == "api" and seen["schema"] is ParsedQuery
+    assert log.valid and seen["backend"] == llm.DEFAULT_BACKEND and seen["schema"] is ParsedQuery
     assert seen["task"] == "parse:query_v1"
     assert "last half-year?" in seen["user"]
     assert TODAY.isoformat() not in seen["user"] + seen["system"]
