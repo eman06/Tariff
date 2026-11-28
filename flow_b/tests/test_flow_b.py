@@ -133,3 +133,11 @@ def test_kappa():
 
 def test_text_diff_pair_threshold_is_sane():
     assert 0.5 <= PAIR_MIN <= 0.8
+
+
+def test_text_line_value_split():
+    from flow_b.rows import _VALUE_START
+    m = _VALUE_START.search("(vi) Amendment to Contract registration Rs.1,500/- (Flat)")
+    assert m and m.group().lower() == "rs."
+    assert _VALUE_START.search("(ix) Credit Information report At actual").group() == "At actual"
+    assert _VALUE_START.search("Freestyle account for nilesh") is None

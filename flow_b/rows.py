@@ -380,4 +380,64 @@ def logical_tables(doc: CanonicalDocument) -> list[LTable]:
                           heading=heading, columns=[c for i, c in enumerate(col_keys(hdr)) if i not in skip and i not in lab],
                           headers=[h for i, h in enumerate(hdr) if i not in skip and i not in lab],
                           label_cols=lab, rows=rows, page_pos=(first.page - 1) / max(doc.n_pages, 1)))
+    out += text_tables(doc, {t.page for t in doc.tables})
+    out.sort(key=lambda t: (t.pages[0], 1 if ":x" in t.tid else 0))
+    return out
+
+
+# ------------------------------------------------------------------ pages without detected tables
+_VALUE_START = re.compile(r"(?:\b(?:rs\.?|pkr|usd|us\$|nil|free|waived|at actual|as per actual)(?![a-z])|\d+(?:\.\d+)?\s*%)", re.I)
+
+
+def _page_lines(page) -> list[str]:
+    """Physical text lines (spans at the same height joined left to right)."""
+    spans = []
+    for b in page.get_text("dict")["blocks"]:
+        for ln in b.get("lines", []):
+            for sp in ln["spans"]:
+                t = " ".join(sp["text"].split())
+                if t:
+                    spans.append(((sp["bbox"][1] + sp["bbox"][3]) / 2, sp["bbox"][0], t))
+    groups: list[list] = []                       # spans whose vertical centres are within 3 pt = one line
+    for y, x, t in sorted(spans):
+        if groups and abs(groups[-1][0] - y) <= 3:
+            groups[-1][1].append((x, t))
+        else:
+            groups.append([y, [(x, t)]])
+    return [" ".join(t for _, t in sorted(g[1])) for g in groups]
+
+
+def text_tables(doc: CanonicalDocument, table_pages: set[int]) -> list[LTable]:
+    """Schedules often lay charges out as 'label ... Rs. 2,000/- (Flat)' lines with no ruled table, which no
+    extractor returns as a table (Meezan p6 Import charges). One logical table per such page, label | charge."""
+    pdf = RAW / f"{doc.doc_id}.pdf"
+    if not pdf.exists():
+        return []
+    import pymupdf
+    d = pymupdf.open(pdf)
+    ok_pages = {p.page for p in doc.pages if p.text_layer == "ok"} if doc.pages else set(range(1, d.page_count + 1))
+    out = []
+    for pno in range(3, d.page_count + 1):                 # skip cover and contents
+        if pno in table_pages or pno not in ok_pages:
+            continue
+        lines = [l for l in _page_lines(d[pno - 1]) if not _BOILER.search(l) and re.search(r"[A-Za-z]{2}", l)]
+        grid = []
+        for l in lines:
+            m = _VALUE_START.search(l)
+            if m and m.start() > 3:
+                grid.append([l[:m.start()].strip(" .:-"), l[m.start():].strip()])
+            elif m and m.start() <= 3 and grid:
+                grid.append(["", l])                        # value continues on its own line
+            elif grid and grid[-1][1] and enum_level(l) is None and not re.match(r"^[A-Z]\s*[-–.]\s+\w", l):
+                grid[-1][0] = f"{grid[-1][0]} {l}"           # wrapped label of the charge line above
+            else:
+                grid.append([l, ""])
+        if sum(1 for r in grid if r[1]) < 3:
+            continue
+        tid = f"{doc.doc_id}:p{pno}:x0"
+        heading = next((r[0] for r in grid if r[0] and not r[1] and re.match(r"^[A-Z]\s*[-–.]\s+\w", r[0])), "")
+        rows = build_rows([tid], [grid], [pno], [0], ["", "charge"], [0], heading, tid)
+        if rows:
+            out.append(LTable(tid=tid, doc=doc.doc_id, parts=[tid], pages=[pno], heading=heading, columns=["charge"],
+                              headers=["charge"], label_cols=[0], rows=rows, page_pos=(pno - 1) / max(doc.n_pages, 1)))
     return out
