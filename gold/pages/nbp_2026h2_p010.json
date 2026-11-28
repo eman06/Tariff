@@ -4,171 +4,73 @@
  "split": "dev",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page; scanned bilingual. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
  "tables": [
   {
    "rows": [
     [
-     "rÉue National Bank of Pakistan",
-     "",
+     "Note No mark-up will be charged from the date of negotiation till the date of lodgement of documents received under Inland L/Cs where the payment as per reimbursement arrangement is made to the negotiating bank only on receipt of documents.",
      ""
     ],
     [
-     "| | SUEUESGE 心",
-     "",
-     "ons nd"
-    ],
-    [
-     "eed -100",
-     "sf Tw shfe Bhisgkl",
-     "5.4.5"
-    ],
-    [
-     "光生",
-     "",
-     "5.5"
-    ],
-    [
-     "lanl be FES Ea HL wt :",
-     "",
-     "5.5.1"
-    ],
-    [
-     "00=0.40%",
-     ": Zap iy il",
-     "(a)"
-    ],
-    [
-     "0.10%@() 5001=",
-     "MatureExpiryLC",
-     "(b)"
-    ],
-    [
-     "- La",
-     "",
-     "5.5.2"
-    ],
-    [
-     "HHT 16 Ln ling ) WUE eli 1000-0.35%@",
-     "wu erred",
-     "| (a)"
-    ],
-    [
-     "S(a) 2150.75%53",
-     "GemSit",
-     "| (b)"
-    ],
-    [
-     "1000/=44@ 60.20%@",
-     ".Usance",
-     "| (c)"
-    ],
-    [
-     "(RCH/RH)A3VC() 3%+KIBORp.a 25%(ii) (H/)",
-     "[FDR EI rym HEU",
-     "(d)"
-    ],
-    [
-     "(5.5.2c)(5.4.4b)(5.4.4a)",
-     "",
-     "A wd"
-    ],
-    [
-     "Pa",
-     "",
-     "| 6"
-    ],
-    [
-     "SR ld dtd ENN A= Eo h h EnO(MESE)",
-     "",
-     "|"
-    ],
-    [
-     "Leo En FEE co y (UF dn i Babi 8) 1 Sanction@0.50% #15000=（U 62 Sanction@0.25%",
-     "Ate, Ried sn Epa spn (Ge Hi) Estos) » P ¥ NGA enh ER it T",
-     "6.1"
-    ]
-   ]
-  },
-  {
-   "rows": [
-    [
-     "Note",
-     "No mark-up will be charged from the date of negotiation till the date of lodgment of documents received under Inland L/Cs where the payment as per documents.",
-     "reimbursement arrangement is made to the negotiating bank only on receipt of"
-    ],
-    [
-     "5.4.5",
-     "If negotiation is restricted to some other bank",
+     "5.4.5 If negotiation is restricted to some other bank",
      "Forwarding Bank/Branchwould charge handling charges of Rs.500/- (Flat) per bill (commission will not be applicable)."
     ],
     [
-     "5.5",
-     "Usance Bills \"charges negotiable as per arrangement with customer and business (Regional Head)",
+     "5.5 Usance Bills ‘‘charges negotiable as per arrangement with customer and business (Regional Head)",
      ""
     ],
     [
-     "5.5.1",
-     "At opening end",
+     "5.5.1 At opening end",
      ""
     ],
     [
-     "(a)",
-     "Handling Charges.",
+     "(a) Handling Charges.",
      "Rs.0.40% per bill Minimum Rs.600/- at the time of retirement of bill"
     ],
     [
-     "(b)",
-     "If bills matures after expiry of L/C",
+     "(b) If bills matures after expiry of L/C",
      "Usual charges as in (a) above plus delivery of documents against acceptance commission @ 0.10% per month on bill amount on realisation from the date of delivery / acceptance of documents, but minimum Rs.500/-."
     ],
     [
-     "5.5.2",
-     "At Collecting end.",
+     "5.5.2 At Collecting end.",
      ""
     ],
     [
-     "| (a)",
-     "Collection Charges",
-     "Commission @ 0.35% Minimum Rs.1000/- (Collection charges not applicable on discounting / purchase bilf if specifically not mentioned on sanction advice)"
+     "(a) Collection Charges",
+     "Commission @ 0.35% Minimum Rs.1000/- (Collection charges not applicable on discounting / purchase bill if specifically not mentioned on sanction advice)"
     ],
     [
-     "| (b)",
-     "In case of purchase.",
+     "(b) In case of purchase.",
      "Usual Commission as in (a) above and keep mark down @ 0.75% for every 15 days from the date of purchase till the date of maturity."
     ],
     [
-     "| (c)",
-     "Discounting of Inland Usance Bills",
+     "(c) Discounting of Inland Usance Bills",
      "Mark-up on discounting of Inland Usance Bills may please be linked with KIBOR and spread of 2.5 %. Where separate limits are not sanctioned. In that case rates to be decided on case to case basis."
     ],
     [
-     "(d)",
-     "Overdue Markup on Inland Bills Discounting",
+     "(d) Overdue Markup on Inland Bills Discounting",
      "(i) as per arrangment with customer & business (RH/RCH) OR (ii) 25 % p.a. OR Matching KIBOR + 3% Whichever is higher OR Charges negotiable as per arrangement with customer and business (RH/RCH)"
     ],
     [
-     "Note",
-     "All other charges as per quote (5.4.4.a) & (5.4.4.b) and (5.5.2.c ) above wherever applicable will be extra.",
+     "Note All other charges as per quote (5.4.4.a) & (5.4.4.b) and ( 5.5.2.c ) above wherever applicable will be extra.",
      ""
     ],
     [
-     "6",
-     "PROJECT FINANCES/ADVANCES",
+     "6 PROJECT FINANCES/ADVANCES",
      ""
     ],
     [
-     "|",
-     "Following Charges may be recovered in-addition to interest/mark-up return on investment. All these Fee(s) are not applicable on SE, ME and",
+     "Following Charges may be recovered in-addition to interest/mark-up return on investment. All these Fee(s) are not applicable on SE, ME and Commercial Borrowers.",
      ""
     ],
     [
-     "6.1",
-     "1| | | | Commercial Borrowers. Project Application Fee (Non-refundable) Following charges will be recovered in addition to mark- up/Return on Investment Miscellaneous (i.e. charges for documentation, evaluation of security and maintenance there of etc.) 2",
-     "| At actual, in addition: Project examination fee @0.50% (flat) after acceptance of sanction by the company but before disbursement of the total amount of sanction (Funded and Non Funded Both) Minimum Rs.15,000/- Legal documentation fee. @ 0.25% Flat after acceptance of sanction by the company but before disbursement of the total amount of sanction (Funded and Non Funded Both)"
+     "6.1 Project Application Fee (Non-refundable) Following charges will be recovered in addition to mark-up/Return on Investment Miscellaneous (i.e. charges for documentation, evaluation of security and maintenance there of etc.)",
+     "At actual, in addition: 1 Project examination fee @ 0.50% (flat) after acceptance of sanction by the company but before disbursement of the total amount of sanction (Funded and Non Funded Both) Minimum Rs.15,000/- 2 Legal documentation fee. @ 0.25% Flat after acceptance of sanction by the company but before disbursement of the total amount of sanction (Funded and Non Funded Both)"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

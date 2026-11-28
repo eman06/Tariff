@@ -4,7 +4,61 @@
  "split": "dev",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page; scanned bilingual; no prefill. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "26.6 In case of L/G under taking to be issued favoring any bank for providing forward cover exchange risk under Suppliers/Buyers credit on behalf of applicant.",
+     "L/G commission to be charged @ 1.6% per annum to reducing liability on booked rate Minimum Rs.1,000/-"
+    ],
+    [
+     "26.7 Other Guarantees",
+     "Based on volume during a Calendar Year: Upto (a) Rs. 15 (M) 0.40% per Qtr or part thereof (b) Rs. 30 (M) 0.30% per Qtr or part thereof (c) Rs. 50 (M) 0.25% per Qtr or part thereof (d) Rs. 100 (M) 0.20% per Qtr or part thereof (e) Above Rs. 100 (M) Negotiable"
+    ],
+    [
+     "Minimum commission Rs.1,000/- per annum per guarantee wherever guarantee validity is less than one year. Min Rs 1000/=",
+     ""
+    ],
+    [
+     "26.8 Guarantees issued against collateralization of foreign currency deposit.",
+     ""
+    ],
+    [
+     "(i) Deposit upto US$ 500,000/-",
+     "0.25% per quarter or part thereof Minimum Rs.1,500/ - (1% per annum)"
+    ],
+    [
+     "(ii) Deposit more than US$ 500,000/- upto US$ 5,000,000/-",
+     "0.125% per quarter or part thereof Minimum Rs.1500/- (0.5% per annum)"
+    ],
+    [
+     "(iii) Deposit more than US$ 5,000,000/-",
+     "Nil"
+    ],
+    [
+     "(iv) Amendments",
+     "Rs.300/- per amendment (Flat) or 0.40% per quarter or part thereof if amendment involves increase in validity amount or extension in validity Minimum Rs.500/-"
+    ],
+    [
+     "Note (i) All Guarantees issued by bank must contain specific amount and expiry date and commission to be charged from the date of issue till expiry of the L/G up front.",
+     ""
+    ],
+    [
+     "(ii) If period of Bank Guarantee exceeds one year than commission be recovered on year to year basis.",
+     ""
+    ],
+    [
+     "(iii) For calculation purpose a quarter would consist of 3 months starting from the date of issue of Guarantee (Three calendar months will make one quarter)",
+     ""
+    ],
+    [
+     "(iv) Charges may be waived against 100% cash margin kept in margin account.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

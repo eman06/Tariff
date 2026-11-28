@@ -4,7 +4,165 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed; very small print in 17.36/17.37 — check. Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "17.36 Opening of Bank Account for Beneficiaries of Prime Minister Youth Skill Development Program (as per circular No.112/2016 dated October 06, 2016)",
+     "Rs. 300/- from each trainee one time per Year for PMYSDP Assan Account"
+    ],
+    [
+     "17.37 Cash Management (Collection) Services for the collection of AIOU fee (as per Circular No. 88/2016 dated July 29, 2016)",
+     "Rs. 50/- For Deposit of fee AIOU"
+    ],
+    [
+     "17.38 Door Step Banking for Persons with Disabilities (PWDs)***",
+     ""
+    ],
+    [
+     "17.38.1 Facilitation Charges For PWDs By Branches",
+     ""
+    ],
+    [
+     "a Biometric Verification at doorstep",
+     "Free"
+    ],
+    [
+     "b Cheque Book Delivery at doorstep",
+     "Free of Delivery Charges"
+    ],
+    [
+     "c Debit Card Delivery at doorstep",
+     "Free of Delivery Charges"
+    ],
+    [
+     "Note *** In Accordance with the SBP BC&CPD Circular No. 5 of 2021",
+     ""
+    ],
+    [
+     "18 WAIVER OF CHARGES",
+     ""
+    ],
+    [
+     "For customers maintaining Monthly Average Balance of Rs 2.000 (M) and above in Current Account or Rs 5.000 (M) and above in PLS Savings Account/NIDA Account.",
+     ""
+    ],
+    [
+     "18.1 Commission on DD, Pay Orders / Bankers Cheque",
+     ""
+    ],
+    [
+     "18.2 Cancellation/Issuance/Duplicate Pay orders",
+     ""
+    ],
+    [
+     "18.3 Cheques returned unpaid",
+     ""
+    ],
+    [
+     "18.4 Stop payment of Cheques",
+     ""
+    ],
+    [
+     "18.5 Issuance of new cheque book in lieu of lost cheque book.",
+     ""
+    ],
+    [
+     "18.6 Issuance of Duplicate Statement of Account older than one year.",
+     ""
+    ],
+    [
+     "18.7 Commission on Overseas Bills/Inland Bills for collection business. (Subject to recovery of postage, courier, fax, SWIFT Telephone charges wherever applicable).",
+     ""
+    ],
+    [
+     "18.8 NBP ASAAN ACCOUNT",
+     ""
+    ],
+    [
+     "(a) Service charges of Rs 50 per month on current accounts with average monthly balance of below Rs 5000 will not be applicable on NBP Asaan Current Account.",
+     ""
+    ],
+    [
+     "(b) First cheque book (25 leaves) will be issued free of cost in case of NBP Asaan Current and NBP Asaan Savings Account",
+     ""
+    ],
+    [
+     "18.9 NBP Choice Business Current A/c & NBP Choice Individual Current A/c",
+     ""
+    ],
+    [
+     "(a) The Folowing Free Services Will Be Availabale To NBP Choice Business Current A/C Custumers.",
+     ""
+    ],
+    [
+     "Facility",
+     "Frequency"
+    ],
+    [
+     "a Free Issuance & Cancellation Of PO/DD/CD & Bankers Cheque",
+     "Free Unlimited"
+    ],
+    [
+     "b Free 25-Leaf Cheque Book per",
+     "Free Unlimited"
+    ],
+    [
+     "c Free ATM / Debit Card Issuance & Renewal *",
+     "Free"
+    ],
+    [
+     "d Free Online Transactions (Inter Branch Fund Transfer, i.e. NBP to NBP)",
+     "Unlimited"
+    ],
+    [
+     "e Free Account Statements",
+     "Free on demand without restriction"
+    ],
+    [
+     "f SMS Alert Facility",
+     "Bank is already offering free SMS alerts"
+    ],
+    [
+     "g Free Inter City Cheque Clearing",
+     "Free"
+    ],
+    [
+     "h Allotment of one free locker (upon availbality) *",
+     "Waiver of annual rent on medium size locker for Business Account"
+    ],
+    [
+     "i Account Maintenance Charges",
+     "Free"
+    ],
+    [
+     "j Same day clearing",
+     "Free Unlimited"
+    ],
+    [
+     "(b) The following free services will be available to NBP Choice Individual Current A/c customers.",
+     ""
+    ],
+    [
+     "Facility",
+     "Frequency"
+    ],
+    [
+     "a Free issuance & Cancellation of PO/DD/CD & Bankers Cheque",
+     "Free Unlimited"
+    ],
+    [
+     "b Free 25 leaf cheque Book per month",
+     "Free Unlimited"
+    ],
+    [
+     "c Free ATM / Debit Card Issuance / Renewal *",
+     "Free"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

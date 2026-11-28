@@ -4,7 +4,143 @@
  "split": "dev",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page. Table of contents is a column-aligned table (rule 1): letter, section, page. Neither parser found it.",
+ "tables": [
+  {
+   "rows": [
+    [
+     "A",
+     "IMPORT",
+     "2"
+    ],
+    [
+     "B",
+     "INLAND LETTER OF CREDIT",
+     "5"
+    ],
+    [
+     "C",
+     "GUARANTEES",
+     "6"
+    ],
+    [
+     "D",
+     "EXPORT",
+     "7"
+    ],
+    [
+     "E",
+     "FINANCES",
+     "8"
+    ],
+    [
+     "F",
+     "FOREIGN REMITTANCES",
+     "9"
+    ],
+    [
+     "G",
+     "FOREIGN BILLS",
+     "9"
+    ],
+    [
+     "H",
+     "BRANCH BANKING",
+     "10"
+    ],
+    [
+     "I",
+     "LOCAL REMITTANCES",
+     "11"
+    ],
+    [
+     "J",
+     "MEEZAN KAFALAH",
+     "11"
+    ],
+    [
+     "K",
+     "ADC SERVICES",
+     "12"
+    ],
+    [
+     "L",
+     "MEEZAN PREMIUM BANKING",
+     "14"
+    ],
+    [
+     "M",
+     "MEEZAN PLUS ACCOUNT",
+     "15"
+    ],
+    [
+     "N",
+     "MEEZAN ROSHAN DIGITAL ACCOUNT",
+     "16"
+    ],
+    [
+     "O",
+     "IJARAH",
+     "16"
+    ],
+    [
+     "P",
+     "EASY HOME - ISLAMIC HOUSING FINANCE",
+     "17"
+    ],
+    [
+     "Q",
+     "LABBAIK TRAVEL AASAAN",
+     "17"
+    ],
+    [
+     "R",
+     "MEEZAN CONSUMER EASE",
+     "17"
+    ],
+    [
+     "S",
+     "MEEZAN APNI BIKE",
+     "18"
+    ],
+    [
+     "T",
+     "CORPORATE REMITTANCES",
+     "18"
+    ],
+    [
+     "U",
+     "COMMUNICATION TARIFF",
+     "18"
+    ],
+    [
+     "V",
+     "CAPITAL MARKET",
+     "19"
+    ],
+    [
+     "W",
+     "MEEZAN SMART",
+     "19"
+    ],
+    [
+     "X",
+     "OUT OF POCKET EXPENSES",
+     "20"
+    ],
+    [
+     "Y",
+     "INTRODUCTION OF NEW SERVICES",
+     "20"
+    ],
+    [
+     "Z",
+     "IMPORTANT NOTES",
+     "20"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

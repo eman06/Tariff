@@ -4,68 +4,83 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "One ruled table; prefill split it in three, dropped the section rows and the GL Account column, and added a whole-page text cell. Bordered regions kept as one cell (rule 4).",
  "tables": [
   {
    "rows": [
     [
-     "3. Purchase of Bills/Cheques etc. 3.a) i) Documentary Bills other than 0.45% minimum Rs. 200/- plus markup 52330 those drawn against Letter of Credit from the date of purchase to the date of payment and courier charges. ii) Through branches of our Bank As per arrangement with the customer. 52330 3.b) i) Clean Bills/Trade Cheques 0.45% minimum Rs. 200/- plus markup 52330/51500 from the date of purchase to the date of payment and courier charges. ii) Invoice Finance/Guarantee Discounting 0.45% minimum Rs. 200/- plus markup 52330/51500 from the date of finance or discounting to the date of payment. iii) Through branches of our Bank As per arrangement with the customer. 52330/51500 3.c) i) Purchase of Usance Draft under Usual commission as at 3.a above, plus 52330 Usance Letter of Credit markup/markdown from the date of purchase till the date of payment. ii) Markup if retired Up to 21st day Rs. 0.55 per Rs. 1,000/- per day (after 65034 the date of maturity that is next day of maturity till the date of payment). iii) Markup if retired during next 210 Rs. 0.65 per Rs. 1,000/- per day (after 65034 days the date of maturity that is next day of maturity till the date of payment) or as per arrangement approved by the Credit and Business authorities. 3.d) Dividend Warrants, etc. 0.72% of the amount of dividend 52621 warrants, minimum Rs. 60/- 3.e) Negotiation at Sight 0.25% minimum Rs. 500/- 52312 3.f) Collection Charges for Usance Bills 0.40% per bill, minimum Rs. 500/- 52330 4. Unpaid items 4.a) Returning Charges i) Documentary Bills Rs. 400/- per bill 52607 ii) Clean Bills Rs. 400/- per bill 52607 5. Other Charges Relevant 5.a) Collection Agent Charges As per actual Expense Code 5.b) Postage At actual 55507/55581 5.c) Telex Rs. 500/- (full) 55510 5.d) Storage Charges Rs. 50/- per pack per day 52607",
+     "3. Purchase of Bills/Cheques etc.",
+     "",
      ""
     ],
     [
-     "5.a) Collection Agent Charges",
-     "As per actual"
-    ],
-    [
-     "5.b) Postage",
-     "At actual"
-    ],
-    [
-     "5.c) Telex",
-     "Rs. 500/- (full)"
-    ],
-    [
-     "5.d) Storage Charges",
-     "Rs. 50/- per pack per day"
-    ]
-   ]
-  },
-  {
-   "rows": [
-    [
      "3.a) i) Documentary Bills other than those drawn against Letter of Credit ii) Through branches of our Bank",
-     "0.45% minimum Rs. 200/- plus markup from the date of purchase to the date of payment and courier charges. As per arrangement with the customer."
+     "0.45% minimum Rs. 200/- plus markup from the date of purchase to the date of payment and courier charges. As per arrangement with the customer.",
+     "52330 52330"
     ],
     [
      "3.b) i) Clean Bills/Trade Cheques ii) Invoice Finance/Guarantee Discounting iii) Through branches of our Bank",
-     "0.45% minimum Rs. 200/- plus markup from the date of purchase to the date of payment and courier charges. 0.45% minimum Rs. 200/- plus markup from the date of finance or discounting to the date of payment. As per arrangement with the customer."
+     "0.45% minimum Rs. 200/- plus markup from the date of purchase to the date of payment and courier charges. 0.45% minimum Rs. 200/- plus markup from the date of finance or discounting to the date of payment. As per arrangement with the customer.",
+     "52330/51500 52330/51500 52330/51500"
     ],
     [
      "3.c) i) Purchase of Usance Draft under Usance Letter of Credit ii) Markup if retired Up to 21st day iii) Markup if retired during next 210 days",
-     "Usual commission as at 3.a above, plus markup/markdown from the date of purchase till the date of payment. Rs. 0.55 per Rs. 1,000/- per day (after the date of maturity that is next day of maturity till the date of payment). Rs. 0.65 per Rs. 1,000/- per day (after the date of maturity that is next day of maturity till the date of payment) or as per arrangement approved by the Credit and Business authorities."
+     "Usual commission as at 3.a above, plus markup/markdown from the date of purchase till the date of payment. Rs. 0.55 per Rs. 1,000/- per day (after the date of maturity that is next day of maturity till the date of payment). Rs. 0.65 per Rs. 1,000/- per day (after the date of maturity that is next day of maturity till the date of payment) or as per arrangement approved by the Credit and Business authorities.",
+     "52330 65034 65034"
     ],
     [
      "3.d) Dividend Warrants, etc.",
-     "0.72% of the amount of dividend warrants, minimum Rs. 60/-"
+     "0.72% of the amount of dividend warrants, minimum Rs. 60/-",
+     "52621"
     ],
     [
      "3.e) Negotiation at Sight",
-     "0.25% minimum Rs. 500/-"
+     "0.25% minimum Rs. 500/-",
+     "52312"
     ],
     [
      "3.f) Collection Charges for Usance Bills",
-     "0.40% per bill, minimum Rs. 500/-"
-    ]
-   ]
-  },
-  {
-   "rows": [
+     "0.40% per bill, minimum Rs. 500/-",
+     "52330"
+    ],
+    [
+     "4. Unpaid items",
+     "",
+     ""
+    ],
     [
      "4.a) Returning Charges i) Documentary Bills ii) Clean Bills",
-     "Rs. 400/- per bill Rs. 400/- per bill"
+     "Rs. 400/- per bill Rs. 400/- per bill",
+     "52607 52607"
+    ],
+    [
+     "5. Other Charges",
+     "",
+     "Relevant Expense Code"
+    ],
+    [
+     "5.a) Collection Agent Charges",
+     "As per actual",
+     ""
+    ],
+    [
+     "5.b) Postage",
+     "At actual",
+     "55507/55581"
+    ],
+    [
+     "5.c) Telex",
+     "Rs. 500/- (full)",
+     "55510"
+    ],
+    [
+     "5.d) Storage Charges",
+     "Rs. 50/- per pack per day",
+     "52607"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

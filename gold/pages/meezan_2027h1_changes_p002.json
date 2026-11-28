@@ -4,19 +4,13 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill matched apart from a spurious empty row under the title. Bullet glyphs in the Premium Banking cells do not render in the PDF font.",
  "tables": [
   {
    "rows": [
     [
      "Changes in Upcoming Schedule of Charges (January-June-2027)",
-     "",
-     "",
-     ""
-    ],
-    [
-     "",
      "",
      "",
      ""
@@ -41,5 +35,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

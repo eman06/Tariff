@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Existing fees are printed struck through. Merged Section/Charge Type/To Accounts/Page No. cells: text in the top-left cell.",
  "tables": [
   {
    "rows": [
@@ -19,7 +19,7 @@
      "Page No."
     ],
     [
-     "3",
+     "",
      "Digital Banking K. Digital Channels/ Alternate Delivery Channels",
      "15) Cash Deposit Machine Charges",
      "Bank Alfalah Accounts",
@@ -46,7 +46,7 @@
      ""
     ],
     [
-     "",
+     "3",
      "",
      "",
      "",
@@ -74,5 +74,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

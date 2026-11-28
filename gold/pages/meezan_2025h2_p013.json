@@ -4,14 +4,86 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "H – Branch Banking item/charge list is a column-aligned table (rule 1); the two cheque-book grids are nested tables (rule 2). Prefill found only the grids, joined into one.",
  "tables": [
   {
    "rows": [
     [
+     "(i) Outward Bills for collection (OBC) Lodgment",
+     "Rs. 400/- per item Plus Courier charges"
+    ],
+    [
+     "(ii) Inward Bills for collection (IBC)",
+     "Rs. 400/- per item Plus Courier Charges"
+    ],
+    [
+     "(iii) Issuance of Cheque Return Memo with reason of insufficient funds in Inward Clearing/ Fund Transfer/ Cash Counter",
+     "Rs. 500/- (Flat) per Cheque (local & online)"
+    ],
+    [
+     "(iv) Standing Instruction Fee",
+     "Rs. 200/- per execution (Standing instructions fee will be recovered in addition to the usual charges on remittances, if any)"
+    ],
+    [
+     "(v) Providing duplicate Debit/Credit advices, additional copies of L/C’s SWIFT etc.",
+     "Rs. 50/- per item."
+    ],
+    [
+     "(vi) Issuance of Performance Certificate or verification of statement except EE & EF form",
+     "Rs. 100/- per item"
+    ],
+    [
+     "(vii) Balance confirmation to Auditors",
+     "Rs. 300/- (Flat)"
+    ],
+    [
+     "(viii) Account Closure",
+     "NIL"
+    ],
+    [
+     "(ix) Any type of certificate issued regarding business dealing with the bank",
+     "Rs. 300/- per certificate (No charges will be applied if certificate issued for Zakat or Withholding Tax deducted at source)"
+    ],
+    [
+     "(x) Issuance of Proceeds Realization Certificate (PRC) (Free for Home Remittance Customers)",
+     "Within one year - FREE Over the period one year – Rs.500/- Duplicate PRC – Rs.700/-"
+    ],
+    [
+     "(xi) Registration/permits of student cases",
+     "Rs. 3,000/- (registration/first year) Rs. 2,000/- (subsequent per year)"
+    ],
+    [
+     "(xii) Cheque Book Issuance",
+     ""
+    ],
+    [
+     "(xiii) Cheque Book Safekeeping & Destruction Charges (If customer does not collect cheque book within 60 days from issuance date)",
+     ""
+    ],
+    [
+     "(xiv) Outward Clearing Lodgment:",
+     ""
+    ],
+    [
+     "US Dollar Clearing",
+     "Free"
+    ],
+    [
+     "Same Day Clearing",
+     "Rs. 500/- (Flat) per instrument"
+    ],
+    [
+     "Intercity Clearing",
+     "Rs. 300/- (Flat) per instrument"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
      "Acc. Type",
-     "Non- Premium",
+     "Non-Premium",
      "Premium",
      "Meezan Plus"
     ],
@@ -26,16 +98,14 @@
      "Rs.20 per leaf",
      "Free",
      "Free"
-    ],
-    [
-     "",
-     "",
-     "",
-     ""
-    ],
+    ]
+   ]
+  },
+  {
+   "rows": [
     [
      "Acc. Type",
-     "Non- Premium",
+     "Non-Premium",
      "Premium",
      "Meezan Plus"
     ],
@@ -53,5 +123,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

@@ -4,117 +4,109 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Column-aligned list (rule 1). Numbering merged into labels (rule 6); items (ix), (xvii), (xviii) split one row per label with its own value (rule 4).",
  "tables": [
   {
    "rows": [
     [
-     "(i)",
-     "Meezan VISA Debit Card",
+     "(i) Meezan VISA Debit Card",
      "Classic Card - Rs.3,000/- per annum [1][2] Gold Card - Rs.4,200/- per annum [2][3] Platinum Card - Rs.9,000/- per annum Infinite Card - Rs.40,000/- per annum [4]"
     ],
     [
-     "(ii)",
-     "Meezan MasterCard Debit Card",
+     "(ii) Meezan MasterCard Debit Card",
      "Classic Card - Rs.3,000/- per annum [1][2] Titanium Card - Rs.4,500/- per annum Platinum Card* - Rs.9,000/- per annum (*Only for Premium Customers if permanently downgraded) World Card - Rs. 25,000/- per annum [5] FCY Debit Card - USD 15/- per annum"
     ],
     [
-     "(iii)",
-     "Meezan Women First VISA Debit Card",
+     "(iii) Meezan Women First VISA Debit Card",
      "Rs. 500/- for first issuance Rs. 3,000/- per annum for subsequent years"
     ],
     [
-     "(iv)",
-     "Meezan Kids & Teens VISA Debit Card",
+     "(iv) Meezan Kids & Teens VISA Debit Card",
      "FREE for first issuance Rs.1,250/- per annum for subsequent years"
     ],
     [
-     "(v)",
-     "Meezan PayPak Debit Card",
+     "(v) Meezan PayPak Debit Card",
      "Rs.2,000/- per annum [1][2]"
     ],
     [
-     "(vi)",
-     "Card Replacement Charges",
+     "(vi) Card Replacement Charges",
      "Same as Annual Charges* *Complimentary for Meezan VISA Infinite Debit Card"
     ],
     [
-     "(vii)",
-     "Supplementary Card Charges",
+     "(vii) Supplementary Card Charges",
      "Same as Annual Charges *No supplementary card option for FCY MasterCard Debit Card"
     ],
     [
-     "(viii)",
-     "Debit Card Digital Token Fee",
+     "(viii) Debit Card Digital Token Fee",
      "Free"
     ],
     [
-     "(ix)",
-     "Cash Withdrawal - Meezan ATM Cash Withdrawal - 1Link/MNET ATM",
-     "Free Rs. 23.44/- per transaction (Effective till Jul 31, 2025) Rs. 35/- per transaction (Effective from Aug 01, 2025)"
+     "(ix) Cash Withdrawal – Meezan ATM",
+     "Free"
     ],
     [
-     "(x)",
-     "Balance Inquiry - 1Link/MNET ATM",
+     "Cash Withdrawal – 1Link/MNET ATM",
+     "Rs. 23.44/- per transaction (Effective till Jul 31, 2025) Rs. 35/- per transaction (Effective from Aug 01, 2025)"
+    ],
+    [
+     "(x) Balance Inquiry - 1Link/MNET ATM",
      "Rs.5/- per inquiry"
     ],
     [
-     "(xi)",
-     "Cash Withdrawal - International ATM",
+     "(xi) Cash Withdrawal - International ATM",
      "4% of Amount or Rs.600 whichever is higher"
     ],
     [
-     "(xii)",
-     "Cash Withdrawal - FCY Debit Card",
+     "(xii) Cash Withdrawal - FCY Debit Card",
      "4% of Amount or USD 3 whichever is higher"
     ],
     [
-     "(xiii)",
-     "Balance Inquiry - FCY Debit Card",
+     "(xiii) Balance Inquiry - FCY Debit Card",
      "USD 1/- per inquiry"
     ],
     [
-     "(xiv)",
-     "Balance Inquiry - International ATM",
+     "(xiv) Balance Inquiry - International ATM",
      "Rs.300/- per inquiry"
     ],
     [
-     "(xv)",
-     "Cash Withdrawal by International Card on Meezan ATM",
+     "(xv) Cash Withdrawal by International Card on Meezan ATM",
      "USD 5/- per transaction"
     ],
     [
-     "(xvi)",
-     "Balance Inquiry by International Cards on Meezan ATM",
+     "(xvi) Balance Inquiry by International Cards on Meezan ATM",
      "USD 1/- per inquiry"
     ],
     [
-     "(xvii)",
-     "ATM Receipt Charges (a) MBL Card at MBL ATM",
+     "(xvii) ATM Receipt Charges",
+     ""
+    ],
+    [
+     "(a) MBL Card at MBL ATM",
      "Rs. 2.50/- per receipt (Effective till Jul 31, 2025) Rs. 3.74/- per receipt (Effective from Aug 01, 2025)"
     ],
     [
-     "",
      "(b) MBL Card at Member Bank ATM",
      "Rs. 3.13/- per receipt (Effective till Jul 31, 2025) Rs. 4.67/- per receipt (Effective from Aug 01, 2025)"
     ],
     [
-     "(xviii)",
-     "Purchase Domestic Purchase International (e-Commerce, POS & NFC) Purchase International - FCY",
-     "Free 4% of transaction amount"
+     "(xviii) Purchase Domestic",
+     "Free"
     ],
     [
-     "",
-     "Debit Card",
+     "Purchase International (e-Commerce, POS & NFC)",
+     "4% of transaction amount"
+    ],
+    [
+     "Purchase International – FCY Debit Card",
      "3% of transaction amount"
     ],
     [
-     "(xix)",
-     "Arbitration charges / false charge back (Local & International)",
+     "(xix) Arbitration charges / false charge back (Local & International)",
      "USD 500/- or PKR equivalent per case"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

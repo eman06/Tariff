@@ -4,76 +4,103 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "One ruled table with section rows; prefill split it in four and dropped 1.c and 4.d. The GL Account column sits inside the box without row rules; each code is assigned to the row it is printed beside (rule 4).",
  "tables": [
   {
    "rows": [
     [
+     "1. Letter of Credit",
+     "",
+     ""
+    ],
+    [
      "1.a) i. Advising our customer ii. Advising other customer iii. Advising Inland Letter of Credit",
-     "Rs. 2,000/- (flat) Rs. 3,000/- (flat) Rs. 1,750/- (flat)"
+     "Rs. 2,000/- (flat) Rs. 3,000/- (flat) Rs. 1,750/- (flat)",
+     "52316"
     ],
     [
      "1.b) Amendment",
-     "Amendment Advising for customers Rs. 1,300/- non-customers Rs. 1,500/-"
+     "Amendment Advising for customers Rs. 1,300/- non-customers Rs. 1,500/-",
+     "52316"
     ],
     [
-     "",
-     "0.30% per quarter minimum Rs. 1,200/- or as per arrangement approved by the Credit and Business authorities."
+     "1.c) Confirmation",
+     "0.30% per quarter minimum Rs. 1,200/- or as per arrangement approved by the Credit and Business authorities.",
+     "52315"
     ],
     [
      "1.d) Transfer of Export Letter of Credit",
-     "Rs.1,500/-"
+     "Rs.1,500/-",
+     "52316"
     ],
     [
      "1.e) Export LC Cancellation",
-     "Rs. 1,000/- plus SWIFT charges"
-    ]
-   ]
-  },
-  {
-   "rows": [
+     "Rs. 1,000/- plus SWIFT charges",
+     "52304"
+    ],
+    [
+     "2. Export Bills",
+     "",
+     ""
+    ],
     [
      "2.a) Documents sent to other banks for negotiation under restricted Letter of Credit",
-     "Rs. 1,500/- (flat)"
+     "Rs. 1,500/- (flat)",
+     "55517 55517"
     ],
     [
      "2.b) Reimbursement payment to other local banks from Non-Resident Pak-Rupee Accounts/Asian Clearing Union Accounts",
-     "Rs. 1,500/- (flat)"
+     "Rs. 1,500/- (flat)",
+     "55517"
     ],
     [
      "2.c) Foreign bills sent for collection returned unpaid",
-     "Rs. 1,500/- (flat)"
-    ]
-   ]
-  },
-  {
-   "rows": [
+     "Rs. 1,500/- (flat)",
+     "55517"
+    ],
+    [
+     "3. Collections",
+     "",
+     ""
+    ],
     [
      "3.a) Clean Financial Instruments",
-     "Rs. 245/- per collection"
+     "Rs. 245/- per collection",
+     "65052"
     ],
     [
      "3.b) Documentary (on which bank does not earn any exchange income)",
-     "Rs. 1,200/- per collection"
-    ]
-   ]
-  },
-  {
-   "rows": [
+     "Rs. 1,200/- per collection",
+     ""
+    ],
+    [
+     "4. Service Charges",
+     "",
+     "55517"
+    ],
     [
      "4.a) i) Service Charges against export documents sent on collection basis where payment cover is already received in Bank's Foreign Currency Account/Advance Payment",
-     "Rs.0.15 Per Rs. 100/-. Minimum Rs. 1,250/-"
+     "Rs.0.15 Per Rs. 100/-. Minimum Rs. 1,250/-",
+     "55517 55517"
     ],
     [
      "4.b) i) DLTL per Eform ii) DLTL for full financial year ‘Incremental Cases’",
-     "Min Rs. 1,800/- Per GD/FI 0.125% or Rs. 7,000/-, whichever is lower of the amount reimbursed by SBP or as per arrangement approved by the Credit and Business authorities."
+     "Min Rs. 1,800/- Per GD/FI 0.125% or Rs. 7,000/-, whichever is lower of the amount reimbursed by SBP or as per arrangement approved by the Credit and Business authorities.",
+     "55511"
     ],
     [
      "4.c) Discrepant Documents Charges",
-     "Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities."
+     "Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities.",
+     "52310"
+    ],
+    [
+     "4.d) Clean Document Charges",
+     "Minimum Rs. 2,000/- Maximum 0.05% subject to ceiling of Rs. 4,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities.",
+     "52330"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

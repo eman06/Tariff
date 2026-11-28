@@ -4,7 +4,81 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed; Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "(Non Fund Based)",
+     ""
+    ],
+    [
+     "19.2.2 Limit Amount",
+     "Charges"
+    ],
+    [
+     "Unutilized limit up to 100%",
+     "0.05% per month"
+    ],
+    [
+     "Unutilized limit up to 50%",
+     "0.03% per month"
+    ],
+    [
+     "(i) The Non Utilization / Commitment Charges will be recovered once a year along with last quarter’s markup / at the time of renewal of existing limit and will be calculated on the average monthly limit outstanding of the borrower.",
+     ""
+    ],
+    [
+     "(ii) The above charges not applicable on SE, ME and Commercial Borrowers.",
+     ""
+    ],
+    [
+     "19.3 One Time Transaction /Amendment/ Minor Charges/ Temporary Enhancement Both for Fund Based and Non Fund Based \"Finance Limit\"",
+     ""
+    ],
+    [
+     "Finance Limit",
+     "Charges"
+    ],
+    [
+     "0 upto Rs.5 (M)",
+     "Rs.5,000/-"
+    ],
+    [
+     "> Rs. 5 (M) upto Rs.50 (M)",
+     "Rs.6,000/-"
+    ],
+    [
+     "> Rs.50(M) upto Rs.100(M)",
+     "Rs.7,000/-"
+    ],
+    [
+     "> Rs.100(M) & Above",
+     "Rs.10,000/-"
+    ],
+    [
+     "19.4 Charges for ME/Commercial Borrowers exceeding Rs. 100 (M) exposure are to be negotiated on case to case basis jointly by Regional Head and RBDM/CSC Head (where applicable) of the Region",
+     ""
+    ],
+    [
+     "The above charges are applicable to General Finances only and are not aplicable Finances extended and governed under separate Seasonal Financing Policies such as Rice, Wheat and Cotton etc.",
+     ""
+    ],
+    [
+     ".The above charges are subject to levy of local taxes such as FED which will also be recovered from customers.",
+     ""
+    ],
+    [
+     "21 BLA Charges",
+     ""
+    ],
+    [
+     "Bank Legal Advisor (BLA) Charges for vetting of Finance/ charge documents Genuineness confirmation, notation of Bank’s Charges in records of concerned authorities, Security Perfection etc.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

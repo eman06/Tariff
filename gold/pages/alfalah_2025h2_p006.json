@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill duplicated the whole Page 33 block into the heading cell; the heading cell holds only the section title.",
  "tables": [
   {
    "rows": [
@@ -53,7 +53,7 @@
     ],
     [
      "Page 33",
-     "Acquiring Business – Retail Payment Solutions A. Internet Payment Gateway a) Fixed Fees 1) Integration Charges - One Time Upto PKR 100,000* 2) Annual Recurring Fee Upto PKR 50,000* (Internet Payment Gateway) b) Transaction Fee 3) Merchant Discount Rate 3.50%* 4) Per Transaction Fee PKR 35.00* 5) Surcharge for International Transactions 2.00%* 6) Tokenization Fee PKR 30.00* 7) Shopify Integration App 0.85%* c) Chargeback 8) Presentment Charges $10 per chargeback received 9) Pre-arbitration Charges $25 per case 10) Arbitration Charges $500 per case B. POS a) Fixed Fees NIL b) Transaction Fees 1) Merchant Discount Rate Upto 2.50%* c) POS Terminal Accessories (Replacements) 2) Battery PKR 4,500 3) Charger PKR 12,00 4) ECR Cable PKR 200 *Charges can vary as per business discretion",
+     "Acquiring Business – Retail Payment Solutions",
      "",
      "",
      ""
@@ -158,5 +158,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

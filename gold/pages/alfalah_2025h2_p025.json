@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill dropped the '3.' section number and split 'Property'.",
  "tables": [
   {
    "rows": [
@@ -25,7 +25,7 @@
      "55587"
     ],
     [
-     "Bank Alfalah Karobar Finance",
+     "3. Bank Alfalah Karobar Finance",
      "",
      ""
     ],
@@ -50,7 +50,7 @@
      "Relevant Expense Code"
     ],
     [
-     "iv) P roperty Valuation Charges",
+     "iv) Property Valuation Charges",
      "Actual charges of valuators on the Bank's approved panel.",
      "Relevant Expense Code"
     ],
@@ -61,5 +61,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

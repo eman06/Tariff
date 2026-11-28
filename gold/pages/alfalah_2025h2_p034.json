@@ -4,7 +4,153 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Neither parser's PyMuPDF prefill found this table (empty template); transcribed in full. No horizontal rules, so one row per line item (rule 4).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "xviii) Card Replacement Fee (Except Platinum, and Optimus MasterCard)",
+     "Rs. 1,000/-",
+     "PL55526"
+    ],
+    [
+     "xix) Card Replacement Fee - Platinum, and Optimus Master Card - Basic",
+     "Rs. 2,000/-",
+     "PL55226"
+    ],
+    [
+     "xx) Card Replacement Fee - Platinum, and Optimus MasterCard Supplementary Card Upgradation Fee",
+     "Rs. 1,000/-",
+     "PL55226"
+    ],
+    [
+     "xxi) Cheque Return Charges/Rejected Autopay Service Fee",
+     "Rs. 1,200/-",
+     "PL55530"
+    ],
+    [
+     "xxii) Step by Step/Credit on Phone to SBS Processing Charges",
+     "Rs. 1,000 or 2.5% of transaction amount whichever is higher",
+     "PL55534"
+    ],
+    [
+     "xxiii) Step by Step/Credit on Phone to SBS Premature Settlement Charges",
+     "5% on balance amount or Rs. 1,000/- whichever is higher",
+     "PL55538"
+    ],
+    [
+     "xxiv) Credit Cover Premium",
+     "Up to 0.85% of outstanding amount",
+     "PKR144530050"
+    ],
+    [
+     "xxv) Utility Bill Payment from Credit Card Customer Service Charges",
+     "Rs 50/-per Utility Bill (Below Rs 5,000 through Call, Direct Debit) Rs 65/-per Utility Bill (Above Rs 5,000 through Call, Direct Debit)",
+     "PL55548"
+    ],
+    [
+     "xxvi) Visa Platinum/Visa Infinite Priority Pass Fee:",
+     "",
+     ""
+    ],
+    [
+     "a) Annual Fee",
+     "US$ 10.00",
+     "PKR152150050"
+    ],
+    [
+     "b) Airport Lounge Visit Fee",
+     "US$ 32.00 per visit",
+     "PKR152150050"
+    ],
+    [
+     "AMEX Priority Pass Fee:",
+     "",
+     ""
+    ],
+    [
+     "a) Annual Fee",
+     "None",
+     "PKR152150050"
+    ],
+    [
+     "b) Airport Lounge Visit Fee",
+     "US$ 32.00 per visit",
+     "PKR152150050"
+    ],
+    [
+     "xxvii) ADC SMS Alerts",
+     "Free",
+     "PL55566"
+    ],
+    [
+     "xxviii) SMS Pull Banking Services",
+     "Rs. 50/- per month",
+     "PL55600"
+    ],
+    [
+     "xxix) Merchant Cash Advance Incentive",
+     "Rs. 25/- per transaction",
+     "PL55528"
+    ],
+    [
+     "xxx) Foreign Transactions",
+     "Up to 5% over prevailing market rate or as per SBP directive. Third currency transactions will be first converted into US Dollars as per rate quoted under arrangement with Visa and Master / AMEX Card. Cross border transaction fee will also be charged as per Visa/Master/AMEX Card rules (Same to be applied for DCC transactions)",
+     "PL55613"
+    ],
+    [
+     "xxxi) Arbitration Charges",
+     "US$ 500",
+     "PKR144340050"
+    ],
+    [
+     "xxxii) Insurance Cancellation Charges",
+     "Rs. 100/-",
+     "PL65060"
+    ],
+    [
+     "xxxiii) BTF Processing Fee",
+     "Rs. 600/- or 2.5% of transaction amount, whichever is higher",
+     "PL55534"
+    ],
+    [
+     "xxxiv) Safe Custody Handling Charges",
+     "Rs. 500/- on post dated cheques",
+     "PL65060"
+    ],
+    [
+     "xxxv) Card Conversion Fee (one time charges)",
+     "Up to 2,000/-",
+     "PL65060"
+    ],
+    [
+     "xxxvi) Cheque Book facility on all cards issuance charges",
+     "Rs. 200/-per book (20 leaves)",
+     "PL65060"
+    ],
+    [
+     "xxxvii) Visa Ultra Cash Back Credit Card Programme Conversion Fee",
+     "Rs. 2,000/- per conversion",
+     "PL55611"
+    ],
+    [
+     "xxxviii) Shapes fee (Charges will be levied as per respective spend base criteria)",
+     "Rs.2,500/- + FED / Sales tax on services (charges will be levied as per respective spend base criteria)",
+     "PL65060"
+    ],
+    [
+     "xxxix) Bank Alfalah Premier Karachi Airport lounge Access Charges (for select card variants)",
+     "Rs. 1,000/- for cardholder + Rs. 1,000/Each Accompanying guest",
+     ""
+    ],
+    [
+     "xxxix) Golf Club Excess Visit Fee",
+     "Rs. '2500/- + FED Per visit",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

@@ -4,16 +4,153 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "No horizontal rules: one row per line item (rule 4). Prefill merged the whole upper block into one row and missed the 4b Payroll part.",
  "tables": [
   {
    "rows": [
     [
-     "xix) Balance Enquiry: a) From Bank Alfalah’s ATM b) From 1-Link member bank ATM c) From Visa member bank ATM xx) 1-Link Charges on declined dispute claims xxi) Adv. Withholding Tax on International Transactions xxii) 1-Bill Credit Card Payment Charges",
-     "NIL PKR 6.26/- per enquiry (including receipt charges) Rs. 25/- per enquiry Per Transaction Charges: Rs. 25/- excluding all applicable Govt. Taxes. Filer 5% of the International Spend Amount Non Filer 10% of the International Spend Amount a) Up to Rs. 10K - Rs. 12.50/- b) 10K+ to 100K - Rs. 31.25/- c) 100K+ to 250K - Rs. 62.50/- d) 250K+ to 1M - Rs. 125/- e) 1Mln+ to 2.5Mln- Rs. 250/- f) 2.5Mln+ to 5Mln- Rs. 375/- g) 5Mln+ Rs. 500/-"
+     "xix) Balance Enquiry:",
+     "",
+     ""
+    ],
+    [
+     "a) From Bank Alfalah’s ATM",
+     "NIL",
+     ""
+    ],
+    [
+     "b) From 1-Link member bank ATM",
+     "PKR 6.26/- per enquiry (including receipt charges)",
+     "PKR144310050 PKR144310050"
+    ],
+    [
+     "c) From Visa member bank ATM",
+     "Rs. 25/- per enquiry",
+     "PL55548"
+    ],
+    [
+     "xx) 1-Link Charges on declined dispute claims",
+     "Per Transaction Charges: Rs. 25/- excluding all applicable Govt. Taxes.",
+     "Third party payment"
+    ],
+    [
+     "xxi) Adv. Withholding Tax on International Transactions",
+     "Filer 5% of the International Spend Amount Non Filer 10% of the International Spend Amount",
+     "Third party payment"
+    ],
+    [
+     "xxii) 1-Bill Credit Card Payment Charges",
+     "a) Up to Rs. 10K - Rs. 12.50/- b) 10K+ to 100K - Rs. 31.25/- c) 100K+ to 250K - Rs. 62.50/- d) 250K+ to 1M - Rs. 125/- e) 1Mln+ to 2.5Mln- Rs. 250/- f) 2.5Mln+ to 5Mln- Rs. 375/- g) 5Mln+ Rs. 500/-",
+     ""
+    ],
+    [
+     "4b. Payroll",
+     "",
+     ""
+    ],
+    [
+     "i) Card Issuance Fee",
+     "NIL",
+     ""
+    ],
+    [
+     "ii) Card Replacement Fee",
+     "Rs. 200/-",
+     "PL55526"
+    ],
+    [
+     "iii) Cash Withdrawal:",
+     "",
+     ""
+    ],
+    [
+     "a) From Bank Alfalah’s ATM",
+     "NIL",
+     ""
+    ],
+    [
+     "b) From 1-Link member bank Local ATM",
+     "Rs. 23.44 per transaction",
+     "PKR144310050"
+    ],
+    [
+     "c) From Visa member bank International ATM",
+     "Rs. 400/- or 4% of cash withdrawal amount, whichever is higher",
+     "PL55528"
+    ],
+    [
+     "d) From Non-Bank Alfalah’s POS Machine",
+     "Rs. 300/- or 3% of cash withdrawal amount, whichever is higher",
+     "PL55528"
+    ],
+    [
+     "e) Paper Receipt Printing Fee",
+     "PKR 5/- Per transaction when receipt is printed (On-Us ATMs) PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs)",
+     ""
+    ],
+    [
+     "iv) Balance Enquiry:",
+     "",
+     ""
+    ],
+    [
+     "a) From Bank Alfalah’s ATM",
+     "NIL",
+     ""
+    ],
+    [
+     "b) From 1-Link member bank ATM",
+     "Rs. 3.13/- per enquiry",
+     "PKR144310050"
+    ],
+    [
+     "c) From Visa member bank ATM",
+     "Rs. 25/- per enquiry",
+     "PKR144310050"
+    ],
+    [
+     "d) Paper Receipt Printing Fee",
+     "PKR 5/- Per transaction when receipt is printed (On-Us ATMs) PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs)",
+     ""
+    ],
+    [
+     "v) ADC SMS Alerts",
+     "Free",
+     "PL55566"
+    ],
+    [
+     "vi) SMS Pull Banking Services",
+     "Rs. 50/- per month",
+     "PL55600"
+    ],
+    [
+     "vii) Merchant Cash Advance Incentive/ Call and Pay Fee",
+     "Rs. 25/- per transaction",
+     "PL55528"
+    ],
+    [
+     "viii) Acquiring Bank Charges",
+     "1% of cash advance amount",
+     "PL55528"
+    ],
+    [
+     "ix) Cheque Return Charges/Rejected Autopay Service Fee",
+     "Rs. 800/-",
+     "PL55530"
+    ],
+    [
+     "x) Cheque Book Issuance Charges",
+     "Rs. 300/-",
+     "PL65060"
+    ],
+    [
+     "xi) Foreign Transactions",
+     "Up to 5% over prevailing market rate or as per SBP directive. Third currency transactions will be first converted into US Dollars as per rate quoted under arrangement with Visa and MasterCard. Cross border transaction fee will also be charged as per Visa/MasterCard rules.",
+     "PL55613"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

@@ -4,181 +4,81 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
  "tables": [
   {
    "rows": [
     [
-     "US$ 5/=FUS$ 1000/= USS 15/=US$ 1000/=",
-     ". oo Heenan",
-     "24.2.5"
+     "24.2.5 Collection of Foreign Currency Accounts",
+     "US$ 5.00 for collection upto US$ 1,000/-, US$ 15.00 for collection above US$ 1,000/-."
     ],
     [
-     "0000 =5",
-     "",
-     "25"
-    ],
-    [
-     "Fel LA bimini AE",
-     "ivi 15 15y",
-     "| |"
-    ],
-    [
-     "#601- 12-",
-     "13",
-     "25.1 (ε)"
-    ],
-    [
-     "#01-",
-     "",
-     "25.1 (b)"
-    ],
-    [
-     "60/- 2501-135",
-     "32人3",
-     "25.2"
-    ],
-    [
-     "1501-",
-     "| pak",
-     "25.3 (a)"
-    ],
-    [
-     "#01",
-     "ml = 2AN∠T.TS",
-     "25.3 (b) 25.4"
-    ],
-    [
-     "; 38155a) #1,5001- 10001- PE(3815b) 12001=3 1000/-",
-     "",
-     "25.5 (a)"
-    ],
-    [
-     "100/-a) 400/-b) 50001-c) RH/RCHU",
-     "vis sd",
+     "Note: Issuance of Bank’s No objection/Permission is subject to recovery of above charges from customer.",
      ""
     ],
     [
-     "#01",
-     "ETE =",
-     "25.5 (b)"
-    ],
-    [
-     "5001=",
-     "",
-     "25.6"
-    ],
-    [
-     "10001-",
-     "' Sin A 1216=6131",
-     "25.7"
-    ],
-    [
-     "| Se Sev Enz addi) 1000",
-     "BE a TY EVSNCON 50000016",
-     "| 25.8"
-    ],
-    [
-     "- Tr - rT Seung Red fh A BENT farina Pde ip JT oo",
-     "",
-     "山"
-    ],
-    [
-     "Fede ime SPE ASOCHE Re itn Te Eb 2500 11 UNKS -",
-     "",
-     ""
-    ]
-   ]
-  },
-  {
-   "rows": [
-    [
-     "24.2.5",
-     "Collection of Foreign Currency Accounts",
-     "US$ 5.00 for collection upto US$ 1,000/-, USS 15.00 for collection above US$ 1,000/-."
-    ],
-    [
-     "Note:",
-     "Issuance of Bank's No objection/Permission is subject to recovery of above charges from customer.",
+     "25 MISCELLANEOUS CHARGES",
      ""
     ],
     [
-     "25",
-     "MISCELLANEOUS CHARGES",
-     ""
-    ],
-    [
-     "",
-     "| Postage/Fax/Courier/Swift",
+     "Postage/Fax/Courier/Swift",
      "At actual subject to Minimum, as under :-"
     ],
     [
-     "25.1 (g)",
-     "Postage (Ordinary)",
+     "25.1 (a) Postage (Ordinary)",
      "Local Rs.60/- Inland Rs.125/-"
     ],
     [
-     "| 25.1 (b)",
-     "Postage Charges on Issuance of Bankers Cheques / Travelers Cheques",
+     "25.1 (b) Postage Charges on Issuance of Bankers Cheques / Travelers Cheques",
      "Rs. 0/- (Zero)"
     ],
     [
-     "25.2",
-     "Postage (Registered)",
+     "25.2 Postage (Registered)",
      "Local Rs.60/- Inland Rs.125/- Foreign Postage at actual Min. Rs.250/-"
     ],
     [
-     "25.3 (a)",
-     "Fax/Telephone",
-     "Rs.150/-(Flat)"
+     "25.3 (a) Fax/Telephone",
+     "Rs.150/-( Flat )"
     ],
     [
-     "25.3 (b)",
-     "Telephonic Charges For T.Ts",
+     "25.3 (b) Telephonic Charges For T.Ts",
      "Rs. 0/- (Zero)"
     ],
     [
-     "25.4",
-     "SWIFT",
-     "Foreign: a) Full SWIFT L/C/ Guarantee and long Message Rs.1,500/- for full message, for short message Rs. 1000/- b) L/C/Guarantee amendment, Telegraphic Transfer and Miscellaneous messages Rs.1,200/- for full message, Rs. 1000/- for short message."
+     "25.4 SWIFT",
+     "Foreign: a) Full SWIFT L/C/ Guarantee and long Message Rs.1,500/- for full message, for short message Rs.1000/- b) L/C/Guarantee amendment, Telegraphic Transfer and Miscellaneous messages Rs.1,200/- for full message, Rs.1000/- for short message."
     ],
     [
-     "25.5 (a)",
-     "Courier Charges",
+     "25.5 (a) Courier Charges",
      "a) Local Rs.100/- b) Inland Rs.400/- c) Foreign Actual, Min Rs.5000/- or as per arrangement with customer & approved by RH / RCH."
     ],
     [
-     "25.5 (b)",
-     "Courier Charges on Issuance of Bankers Cheques / Travelers Cheques",
+     "25.5 (b) Courier Charges on Issuance of Bankers Cheques / Travelers Cheques",
      "Rs. 0/- (Zero)"
     ],
     [
-     "25.6",
-     "Issuance of proceeds certificate beyond one Year.",
+     "25.6 Issuance of proceeds certificate beyond one Year.",
      "Rs.500/- (Flat) per certificate."
     ],
     [
-     "25.7",
-     "Issuance of Business Performance certificate /with- holding/Miscellaneous/certificate at customer's request",
+     "25.7 Issuance of Business Performance certificate /with-holding/Miscellaneous/certificate at customer’s request",
      "Rs.1000/-(Flat) per certificate."
     ],
     [
-     "25.8",
-     "| Processing of Prize Money & Face Value of National Prize Bonds upto Rupees 500,000 in the light of SBP Directive",
-     "| | Processing fee Rs. 1000/- (CIT Charges at Actual will be borne by the account holder / applicant)"
+     "25.8 Processing of Prize Money & Face Value of National Prize Bonds upto Rupees 500,000 in the light of SBP Directive",
+     "Processing fee Rs. 1000/- (CIT Charges at Actual will be borne by the account holder / applicant)"
     ],
     [
-     "Note",
-     "Operation Group is authorized to make arrangements including pricing regarding services offered NIFT on business request",
+     "Note Operation Group is authorized to make arrangements including pricing regarding services offered NIFT on business request",
      ""
     ],
     [
-     "Note",
-     "Operation Group is authorized to circulate any change incorporated in SOC by 1-link etc. if 1-link advices any change in their SOC",
+     "Note Operation Group is authorized to circulate any change incorporated in SOC by 1-link etc. if 1-link advices any change in their SOC",
      ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill merged 'International Courier Charges' with 'Assignment of Proceeds…' and left their values on separate rows.",
  "tables": [
   {
    "rows": [
@@ -89,13 +89,13 @@
     ],
     [
      "",
-     "International Courier Charges Assignment of Proceeds to Other Banks and upfront document handling",
+     "International Courier Charges",
      "At actual, minimum Rs. 7,000/- per 500 grams",
      "At actual, minimum Rs. 8,750/- per 500 grams"
     ],
     [
      "",
-     "",
+     "Assignment of Proceeds to Other Banks and upfront document handling",
      "Rs.1,200/-",
      "Nil"
     ],
@@ -109,7 +109,7 @@
      "K - ADC Services (ATM)",
      "Biometric ATM Withdrawal Charges Per Session",
      "(i) Biometric ATM withdrawal / session (Cardholder MBL Customers) Rs.18/- per session",
-     "(i) Biometric ATM Withdrawal Charges Per Session (Cardholder MBL Customers) Rs.20/- per session (ii) Biometric ATM Withdrawal Charges Per Session (Non- Cardholder MBL Customers) Rs. 75/- per person"
+     "(i) Biometric ATM Withdrawal Charges Per Session (Cardholder MBL Customers) Rs.20/- per session (ii) Biometric ATM Withdrawal Charges Per Session (Non-Cardholder MBL Customers) Rs. 75/- per person"
     ],
     [
      "K - ADC Services (Cards)",
@@ -167,5 +167,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

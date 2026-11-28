@@ -4,7 +4,53 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "15 TARIFF FOR CORPORATE CUSTOMERS & MNCS",
+     ""
+    ],
+    [
+     "With aggregate exposure of over Rs.500/- Million (Both funded and non funded) and in case of all MNCs L/C Opening guarantee issuance and remittance charges.Commision on Overseas Bills/inland Bills for collection business” as per negotiation with the customer.",
+     "As per negotiation with the customer."
+    ],
+    [
+     "16 BANK CHARGES FOR GOVERNMENT BUSINESS.",
+     ""
+    ],
+    [
+     "16.1 IMPORT",
+     ""
+    ],
+    [
+     "a Cash Letters of Credit",
+     ""
+    ],
+    [
+     "Less than Rs.250,000/-",
+     "1/8% (0.125%) of the value of the letter of credit."
+    ],
+    [
+     "Rs.250,000/- and above",
+     "1/16% (0.0625%) of the value of the letter of credit."
+    ],
+    [
+     "b Non-reimbursable letter of credit under Barter /Aid loans/Authorization to pay.",
+     "3/8% (0.375%) irrespective of the value of the letter of credit."
+    ],
+    [
+     "c In addition to above, branches will recover the actual swift charges where LCs are desired to be established through swift and confirmation charges of foreign bank’s if foreign bank’s confirmation is also to be added on opener’s request.",
+     ""
+    ],
+    [
+     "Note The above concessionary rates/charges will apply only to those Letters of Credit which cover imports by the Government routed through State Bank of Pakistan. In case LC is received directly from the importing agency, normal charges are to be recovered.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

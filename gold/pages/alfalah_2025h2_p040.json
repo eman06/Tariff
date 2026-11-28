@@ -4,84 +4,113 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "One row per line item (rule 4). Prefill shifted the Off-Us receipt fee and the 1-Bill slabs e)–g) into the wrong rows and split roman numerals into their own column.",
  "tables": [
   {
    "rows": [
     [
-     "ix)",
-     "Balance Enquiry: a) From Bank Alfalah's ATM without receipt b) From Non Bank Alfalah ATM without receipt c) From International ATMs (Visa member banks) d) Paper Receipt Printing Fee",
-     "NIL Rs. 3.13/- per enquiry Rs. 25/- per enquiry PKR 5/- Per transaction when receipt is printed (On-Us ATMs)",
-     "PKR144310050 PKR144310050"
+     "ix) Balance Enquiry:",
+     "",
+     ""
     ],
     [
-     "x)",
-     "Priority Pass Fee a) Annual Fee b) Airport Lounge Visit Fee",
-     "PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs) US$ 10.00 US$ 32.00 per visit",
-     "PKR152150050 PKR152150050"
+     "a) From Bank Alfalah's ATM without receipt",
+     "NIL",
+     ""
     ],
     [
-     "xi)",
-     "Foreign Transactions",
+     "b) From Non Bank Alfalah ATM without receipt",
+     "Rs. 3.13/- per enquiry",
+     "PKR144310050"
+    ],
+    [
+     "c) From International ATMs (Visa member banks)",
+     "Rs. 25/- per enquiry",
+     "PKR144310050"
+    ],
+    [
+     "d) Paper Receipt Printing Fee",
+     "PKR 5/- Per transaction when receipt is printed (On-Us ATMs) PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs)",
+     ""
+    ],
+    [
+     "x) Priority Pass Fee",
+     "",
+     ""
+    ],
+    [
+     "a) Annual Fee",
+     "US$ 10.00",
+     "PKR152150050"
+    ],
+    [
+     "b) Airport Lounge Visit Fee",
+     "US$ 32.00 per visit",
+     "PKR152150050"
+    ],
+    [
+     "xi) Foreign Transactions",
      "Up to 5% over prevailing market rate or as per SBP directive. Third currency transactions will be first converted into US Dollars as per rate quoted under arrangement with Visa and MasterCard. Cross border transaction fee will also be charged as per Visa/MasterCard rules. (Same to be applied for DCC transactions)",
      "PL55613"
     ],
     [
-     "xii) xiii)",
-     "Arbitration Charges CIP Lounge Visit",
-     "US$ 500 NIL",
+     "xii) Arbitration Charges",
+     "US$ 500",
      "PKR144310050"
     ],
     [
-     "xiv)",
-     "ADC SMS Alerts",
+     "xiii) CIP Lounge Visit",
+     "NIL",
+     ""
+    ],
+    [
+     "xiv) ADC SMS Alerts",
      "Free",
      "PL55566"
     ],
     [
-     "xv)",
-     "SMS Pull Banking Services",
+     "xv) SMS Pull Banking Services",
      "Rs. 50/- per month",
      ""
     ],
     [
-     "xvi)",
-     "1-Link Charges on declined dispute claims",
+     "xvi) 1-Link Charges on declined dispute claims",
      "Per Transaction Charges: Rs. 25/- excluding all applicable Govt. Taxes.",
      "Third party payment"
     ],
     [
-     "xvii)",
-     "Adv. Withholding Tax on International Transactions",
+     "xvii) Adv. Withholding Tax on International Transactions",
      "Filer 5% of the International Spend Amount Non Filer 10% of the International Spend Amount",
      "Third party payment"
     ],
     [
-     "xviii) xix)",
-     "Credit Card Bill Payment through ATM 1-Bill Credit Card Payment Charges",
-     "Rs. 25/- per transaction a) Up to Rs. 10K - Rs. 12.50/- b) 10K+ to 100K - Rs. 31.25/- c) 100K+ to 250K - Rs. 62.50/- d) 250K+ to 1M - Rs. 125/-",
+     "xviii) Credit Card Bill Payment through ATM",
+     "Rs. 25/- per transaction",
      ""
     ],
     [
-     "xx)",
-     "Shapes Fee",
-     "Rs,2,500/- Proposed (Charges will be levied if respective spend criteria is not met) e) 1Mln+ to 2.5Mln- Rs. 250/- f) 2.5Mln+ to 5Mln- Rs. 375/- g) 5Mln+ Rs. 500/-",
+     "xix) 1-Bill Credit Card Payment Charges",
+     "a) Up to Rs. 10K - Rs. 12.50/- b) 10K+ to 100K - Rs. 31.25/- c) 100K+ to 250K - Rs. 62.50/- d) 250K+ to 1M - Rs. 125/- e) 1Mln+ to 2.5Mln- Rs. 250/- f) 2.5Mln+ to 5Mln- Rs. 375/- g) 5Mln+ Rs. 500/-",
      ""
     ],
     [
-     "xxi)",
-     "Educational Institution Payment Fee a) LUMS b) Beaconhouse School System (BSS)",
+     "xx) Shapes Fee",
+     "Rs,2,500/- Proposed (Charges will be levied if respective spend criteria is not met)",
+     ""
+    ],
+    [
+     "xxi) Educational Institution Payment Fee a) LUMS b) Beaconhouse School System (BSS)",
      "Rs. 25/-",
      ""
     ],
     [
-     "xxii)",
-     "Bank Alfalah Premier Karachi Airport lounge Access Charges (for select card variants)",
+     "xxii) Bank Alfalah Premier Karachi Airport lounge Access Charges (for select card variants)",
      "Rs. 1,000/- for cardholder + Rs. 1,000/ Each Accompanying guest",
      ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

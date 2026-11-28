@@ -4,11 +4,19 @@
  "split": "dev",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page. M – Meezan Plus Account list is one column-aligned table; prefill split it in two and missed (i).",
  "tables": [
   {
    "rows": [
+    [
+     "(i) Meezan Plus Account – SMS Alert (ADC – Digital Alerts Only)",
+     "Free"
+    ],
+    [
+     "(ii) Debit Card Issuance of following Cards will be offered without charges*:",
+     ""
+    ],
     [
      "Meezan PayPak Debit Card",
      "Free"
@@ -24,11 +32,15 @@
     [
      "Meezan Visa Gold Debit Card",
      "Free"
-    ]
-   ]
-  },
-  {
-   "rows": [
+    ],
+    [
+     "(iii) Following waivers can be availed by Meezan Plus account holders who maintain monthly average balance of Rs.200,000 or above**:",
+     ""
+    ],
+    [
+     "Meezan Plus Accounts SMS Alert (all transactions)",
+     "Free"
+    ],
     [
      "Annual Fee of Debit Cards:",
      ""
@@ -46,7 +58,7 @@
      "Free"
     ],
     [
-     "Meezan VISA- Gold Debit Card",
+     "Meezan VISA– Gold Debit Card",
      "Free"
     ],
     [
@@ -67,5 +79,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

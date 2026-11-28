@@ -4,186 +4,85 @@
  "split": "dev",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page; scanned bilingual. English table transcribed (numbering merged, rule 6); 17.2 transcribed with the print's missing letters ('cha ged', 'r gular'). Urdu table not transcribed (X3).",
  "tables": [
   {
    "rows": [
     [
-     "17",
-     "MISCELLANEOUS CHARGES",
+     "17 MISCELLANEOUS CHARGES",
      ""
     ],
     [
-     "| 17.1",
-     "Service Charges on Current Accounts (excluding Accounts that have been classified/ marked/ flagged as 'dormant', 'inoperative' or 'unclaimed') with monthly average balance below Rs.5000/-.",
+     "17.1 Service Charges on Current Accounts (excluding Accounts that have been classified/ marked/ flagged as ‘dormant’, ‘inoperative’ or ‘unclaimed’) with monthly average balance below Rs.5000/-.",
      "Rs.50/- per month"
     ],
     [
-     "17.2",
-     "| Service Charges on Foreign Currency Accounts (exclu- ding Accounts that have been as 'dormant','inoperative' classified/ marked/flagged or 'unclaimed')with monthly average balance below USS1,000/- or equivalent amount in other Foreign Currencies.",
-     "Bank shall not cha ged more than Rs.50/- per month as Service Charges from their r gular below the Minimum monthly account holders on rfiaintaining average balance"
+     "17.2 Service Charges on Foreign Currency Accounts (excluding Accounts that have been classified/ marked/flagged as ‘dormant’,‘inoperative’ or ‘unclaimed’)with monthly average balance below US$1,000/- or equivalent amount in other Foreign Currencies.",
+     "Bank shall not cha ged more than Rs.50/- per month as Service Charges from their r gular account holders on maintaining below the Minimum monthly average balance"
     ],
     [
-     "17.3",
-     "Duplicate/Additional statements of account",
+     "17.3 Duplicate/Additional statements of account",
      "Rs.35/- per statement of account"
     ],
     [
-     "17.4",
-     "Issuance of SBP/NBP Cheques.",
+     "17.4 Issuance of SBP/NBP Cheques.",
      "Rs.400/- per cheque"
     ],
     [
-     "17.5",
-     "Stop payment of cheque",
+     "17.5 Stop payment of cheque",
      ""
     ],
     [
-     "1]",
      "Local Currency (LCY)",
      "LCY A/c Rs. 500/- + FED Per Instructions"
     ],
     [
-     "Lo",
-     "| Foreign Currency (FCY)",
+     "Foreign Currency (FCY)",
      "FCY A/c USD. 7/- + FED Per Instructions"
     ],
     [
-     "EXTRA",
-     "Stop payment charges are to be levied one time for stop payment instructions whether it is for one or more cheques.",
+     "EXTRA Stop payment charges are to be levied one time for stop payment instructions whether it is for one or more cheques.",
      ""
     ],
     [
-     "17.6",
-     "Clearance of Cheques where Clearing House Facility not established.",
+     "17.6 Clearance of Cheques where Clearing House Facility not established.",
      "No Charges."
     ],
     [
-     "| 17.7",
-     "Collection/encashment of profit coupons on Govt/ Saving Centers under lien to us",
+     "17.7 Collection/encashment of profit coupons on Govt/ Saving Centers under lien to us",
      "Rs.250/- per trip."
     ],
     [
-     "| 17.8",
-     "Verification of test for other banks/parties",
-     "- ] Rs.300/- (Flat)"
+     "17.8 Verification of test for other banks/parties",
+     "Rs.300/- (Flat)"
     ],
     [
-     "17.9",
-     "Credit information report including credit report on foreign suppliers/ buyers.",
+     "17.9 Credit information report including credit report on foreign suppliers/ buyers.",
      "Foreign correspondent/reporting agencies charges at actual + SWIFT Charges."
     ],
     [
-     "17.10",
-     "| | Registration of contract with SBP in respect of private foreign currency loan obtained by borrowers in Pakistan from foreign lenders",
+     "17.10 Registration of contract with SBP in respect of private foreign currency loan obtained by borrowers in Pakistan from foreign lenders",
      "Handling charges Rs.5,000/- (Flat.)"
     ],
     [
-     "17.11",
-     "Confirmation of balances to auditors.",
+     "17.11 Confirmation of balances to auditors.",
      "Rs.500/-"
     ],
     [
-     "| 17.12",
-     "| Balance Confirmation Certificate (required by customers other than auditors)",
+     "17.12 Balance Confirmation Certificate (required by customers other than auditors)",
      "Rs.300/- per certificate USD $2/- or equivalent in other currencies."
     ],
     [
-     "17.13",
-     "| Issuance of new cheque book in lieu of lost cheque book (Rupee A/c only). These Charges are in addition to stop payment charges as prescribed above.",
+     "17.13 Issuance of new cheque book in lieu of lost cheque book (Rupee A/c only). These Charges are in addition to stop payment charges as prescribed above.",
      "Rs.225/- per request plus excise duty if any.US$ 2/- in F.C Account."
     ],
     [
-     "- 17.14",
-     "Account closing charges",
-     "i Nil"
-    ]
-   ]
-  },
-  {
-   "rows": [
-    [
-     "",
-     "",
-     "17"
-    ],
-    [
-     "=111",
-     "Bole Se rnin ) UNたル U 50001=",
-     "17.1"
-    ],
-    [
-     "a, ~ nde csi, Lon Ge I kd 正Rs.50",
-     "BAT [Ee] 26 000 UnCSL",
-     "| 17.2"
-    ],
-    [
-     "351",
-     "5 a flan",
-     "17.3"
-    ],
-    [
-     "=400=",
-     "GdderddeR",
-     "17.4"
-    ],
-    [
-     "21005001- US$ 7=",
-     "Llp or",
-     "17.5"
-    ],
-    [
-     "Te rd £ Gite Lily s FELL bf iog",
-     "",
-     ""
-    ],
-    [
-     "Fadl",
-     "- ashe EH le AAG",
-     "17.6"
-    ],
-    [
-     "#2501=",
-     "- - ETA 19 pepe eid 7 TE . 22d",
-     "17.7"
-    ],
-    [
-     "3001-",
-     "Fine Sel ds -",
-     "17.8"
-    ],
-    [
-     "Sheri . Zul sll 1 Zoe",
-     "wy IETS TE , Eee Ge pps",
-     "17.9"
-    ],
-    [
-     "- #50001=2 CULE",
-     "iki Sees FA ee Ge he FIL fe gba a) urs Lobedid Lou if Hale soed ii",
-     "17.10"
-    ],
-    [
-     "500/=",
-     "Fr SP",
-     "17.11"
-    ],
-    [
-     "GAIL ag us$ 21=300/-",
-     "NE lf fe Fe wll 2} i",
-     "17.12"
-    ],
-    [
-     "#51951C=193»2251- 6US$21=",
-     "RPP RE wg i FAL an haiti",
-     "17.13"
-    ],
-    [
-     ") Nil",
-     "or",
-     "BN 17.14"
+     "17.14 Account closing charges",
+     "Nil"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }
