@@ -7,8 +7,9 @@ Lexical: rank_bm25.BM25Okapi when installed, else the built-in Okapi BM25 below 
 idf = ln(1 + (N - df + 0.5) / (df + 0.5))), so CI needs no extra package.
 Dense: BAAI/bge-m3 through sentence-transformers when the package is installed and the model is
 already in the local cache (never downloaded here); otherwise cosine similarity of character 3-gram
-TF-IDF vectors (sublinear tf, smoothed idf), a lexical stand-in that still matches "w.e.f"/"wef" and
-split words. `bm25_backend` and `dense_backend` record which ones ran, so results state it.
+TF-IDF vectors (sublinear tf, smoothed idf), a lexical stand-in that also matches partial words and
+spelling variants but has no semantics. `bm25_backend` and `dense_backend` record which ones ran, so
+results state it.
 
 `allowed_docs` is a hard filter: only cells of those documents (the versions valid for the question's
 interval, from flow_c.validity) can be returned. None means no filter.
