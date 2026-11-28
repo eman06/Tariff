@@ -19,12 +19,14 @@ from sqlmodel import select
 
 from api.auth import User, current_user
 from api.db import Family, Job, Version, session
+from api.flow_c import router as flow_c_router
 from api.jobs import enqueue
 from api.storage import storage
 
 app = FastAPI(title="Tariff API", version="0.1.0")
 app.add_middleware(CORSMiddleware, allow_origins=os.environ.get("CORS_ORIGINS", "http://localhost:3000").split(","),
                    allow_methods=["*"], allow_headers=["*"])
+app.include_router(flow_c_router)
 MAX_UPLOAD = 40 * 1024 * 1024
 
 
