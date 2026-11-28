@@ -30,19 +30,24 @@ def perf() -> dict:
         for line in LOG.read_text(encoding="utf-8").splitlines():
             c = json.loads(line)
             if c["task"] in TASKS:
-                calls[(c["task"], c["backend"])].append(c)
+                calls[(c["task"], c["backend"], c["model"])].append(c)
     rows = []
-    for (task, backend), cs in sorted(calls.items()):
+    for (task, backend, model), cs in sorted(calls.items()):
+        failed = sum(str(c.get("error") or "").startswith("transport") and not c["valid"] for c in cs)
+        cs = [c for c in cs if not (str(c.get("error") or "").startswith("transport") and not c["valid"])]
+        if not cs:
+            continue
         sec = np.array([c["seconds"] for c in cs])
         cost = np.array([c["cost_usd"] for c in cs])
         valid = sum(c["valid"] for c in cs)
         rows.append({"component": TASKS[task], "owner": OWNER, "unit": "seconds per call", "n": len(cs),
                      "median": round(float(np.median(sec)), 3), "p95": round(float(np.percentile(sec, 95)), 3),
-                     "cost_usd_per_request": round(float(cost.mean()), 6), "where": BACKENDS[backend]["where"],
+                     "cost_usd_per_request": round(float(cost.mean()), 6), "where": BACKENDS[backend]["where"] if BACKENDS[backend]["model"] == model else model,
                      "note": f"n = LLM calls; {valid}/{len(cs)} returned schema-valid JSON; "
                              f"mean tokens in/out {np.mean([c['prompt_tokens'] for c in cs]):.0f}/"
                              f"{np.mean([c['completion_tokens'] for c in cs]):.0f}"
-                             + ("; local CPU, no GPU" if backend == "local" else "; list price")})
+                             + ("; local CPU, no GPU" if backend == "local" else "; list price")
+                             + (f"; {failed} calls that never reached the model left out" if failed else "")})
     return {"owner": OWNER, "updated": now(), "rows": rows}
 
 

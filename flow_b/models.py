@@ -29,11 +29,17 @@ ROOT = Path(__file__).resolve().parents[1]
 LOG = ROOT / "data" / "flow_b" / "llm_calls.jsonl"
 
 # USD per 1M tokens (input, output). Gemini 2.5 Flash list price, paid tier; local models cost 0.
-PRICES = {"gemini-2.5-flash": (0.30, 2.50), "qwen3:8b": (0.0, 0.0)}
+PRICES = {"gemini-2.5-flash": (0.30, 2.50), "google/gemini-2.5-flash": (0.30, 2.50), "qwen3:8b": (0.0, 0.0)}
+
+_API_GOOGLE = {"model": "gemini-2.5-flash", "base": "https://generativelanguage.googleapis.com/v1beta/openai",
+               "key_env": ("GEMINI_API_KEY",), "where": "Gemini 2.5 Flash API"}
+# Google no longer serves gemini-2.5-flash to new API keys (404 "no longer available to new users"), so the same
+# model is reached through OpenRouter when an OpenRouter key is set, as Flow C does.
+_API_OPENROUTER = {"model": "google/gemini-2.5-flash", "base": "https://openrouter.ai/api/v1",
+                   "key_env": ("OPENROUTER_API_KEY", "OPEN_KEY_MAIN"), "where": "Gemini 2.5 Flash via OpenRouter"}
 
 BACKENDS = {
-    "api": {"model": "gemini-2.5-flash", "base": "https://generativelanguage.googleapis.com/v1beta/openai",
-            "key_env": "GEMINI_API_KEY", "where": "Gemini 2.5 Flash API"},
+    "api": _API_GOOGLE,
     "local": {"model": "qwen3:8b", "base": "http://localhost:11434/v1", "key_env": None,
               "where": "local Qwen3-8B (Ollama)"},
 }
@@ -54,6 +60,14 @@ def _load_env() -> None:
 _load_env()
 
 
+def _key(cfg: dict) -> Optional[str]:
+    return next((os.environ[k] for k in cfg["key_env"] or () if os.environ.get(k)), None)
+
+
+if _key(_API_OPENROUTER):
+    BACKENDS["api"] = _API_OPENROUTER
+
+
 @dataclass
 class CallLog:
     task: str
@@ -71,7 +85,7 @@ class CallLog:
 def available(backend: str) -> bool:
     cfg = BACKENDS[backend]
     if cfg["key_env"]:
-        return bool(os.environ.get(cfg["key_env"]))
+        return bool(_key(cfg))
     try:
         with urllib.request.urlopen(cfg["base"].replace("/v1", "") + "/api/tags", timeout=3) as r:
             tags = json.loads(r.read())
@@ -88,7 +102,7 @@ def _post(backend: str, messages: list[dict], temperature: float) -> tuple[str, 
         body["reasoning_effort"] = "none"     # Qwen3: skip the thinking block, we only want JSON
     headers = {"Content-Type": "application/json"}
     if cfg["key_env"]:
-        headers["Authorization"] = f"Bearer {os.environ[cfg['key_env']]}"
+        headers["Authorization"] = f"Bearer {_key(cfg)}"
     req = urllib.request.Request(cfg["base"] + "/chat/completions", data=json.dumps(body).encode(), headers=headers)
     with urllib.request.urlopen(req, timeout=180) as r:
         out = json.loads(r.read())
