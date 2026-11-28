@@ -4,7 +4,165 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed; the premature-encashment policy box is one cell. Tiny print in 17.30/17.31 values — check carefully. Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "17.28 Sindh Driving License - Government of Sindh",
+     ""
+    ],
+    [
+     "Collection of Driving License Fee for Government of sindh",
+     "2.5% of the Driving License Fee"
+    ],
+    [
+     "17.29 KPK Public Service Commission - Government of KPK",
+     ""
+    ],
+    [
+     "a) Collection of KPK -PSC Examination fee through branchless banking channel",
+     "Rs. 40/- inclusive of FED"
+    ],
+    [
+     "b) Collection of KPK -PSC Examination fee through NBP's Mobil Banking applicsation/other ADCs,of through Mobil Wallets of NBP's partner telco (EP/JC",
+     "Rs. 25/- (exclusive of FED)"
+    ],
+    [
+     "17.30 Payment of Traffic Police - Islamabad Capital Territory(TP-ICT) Challan Fine through Authorized BB Agents of NBP",
+     "PKR.25/- against each transaction (inclusive of all taxes) for making payment through authorized BB agents of NBP's Partner Mobile Money Schemes. In addition to the TP-ICT challan amount."
+    ],
+    [
+     "17.31 Payment of BE&OE, OPF and SLICP Fee through Authorized BB Agents of NBP",
+     "PKR.100/- against each transaction (inclusive of all taxes) for making payment through authorized BB agents of NBP's Partner Mobile Money Scheme."
+    ],
+    [
+     "17.32 SMS Alert Charges (Banking transactions)",
+     "Free"
+    ],
+    [
+     "17.33 NBP Mobile Banking with Ufone",
+     ""
+    ],
+    [
+     "a Balance Inquiry",
+     "Nil"
+    ],
+    [
+     "b Mini Statement",
+     "Nil"
+    ],
+    [
+     "c Funds Transfer in / fund Transfer out",
+     "Nil"
+    ],
+    [
+     "17.34 Digital (Mobile Application & Internet Banking)",
+     ""
+    ],
+    [
+     "17.34.1 Mobile Application / Internet Banking",
+     ""
+    ],
+    [
+     "a Mobile Banking / Internet Banking Registration",
+     "Free"
+    ],
+    [
+     "b Pay to any account within NBP (Funds Transfer)",
+     "Free"
+    ],
+    [
+     "c Pay to any Other Bank (Inter Bank Funds Transfer)",
+     "NIL (Less than Rs. 25,000/- 0.1% of the transaction amount or Rs.200, whichever is lower for Rs.25,000/- or above)"
+    ],
+    [
+     "d Utility Bills Payment",
+     "Free"
+    ],
+    [
+     "e Mobile Top-Ups / Air Time Top-Ups",
+     "Free"
+    ],
+    [
+     "f Balance Inquiry",
+     "Free"
+    ],
+    [
+     "g Pay To CNIC (Slabs in Rs**):",
+     ""
+    ],
+    [
+     "h From 01 To 1,000",
+     "Rs. 44"
+    ],
+    [
+     "i From 1,001 To 2,500",
+     "Rs. 88"
+    ],
+    [
+     "j From 2,501 To 4,000",
+     "Rs. 132"
+    ],
+    [
+     "k From 4,001 To 6,000",
+     "Rs. 176"
+    ],
+    [
+     "l From 6,001 To 8,000",
+     "Rs. 220"
+    ],
+    [
+     "m From 8,001 To 10,000",
+     "Rs. 264"
+    ],
+    [
+     "n From 10,001 To 13,000",
+     "Rs. 308"
+    ],
+    [
+     "o From 13,001 To 16,000",
+     "Rs. 352"
+    ],
+    [
+     "p From 16,001 To 20,000",
+     "Rs. 418"
+    ],
+    [
+     "q From 20,001 To 25,000",
+     "Rs. 484"
+    ],
+    [
+     "r From 25,001 To 30,000",
+     "Rs. 552"
+    ],
+    [
+     "s From 30,001 To 40,000",
+     "Rs. 618"
+    ],
+    [
+     "t From 40,001 To 50,000",
+     "Rs. 684"
+    ],
+    [
+     "**FED / Sales Tax will be applicable",
+     ""
+    ],
+    [
+     "17.35 Premature Encashment Policy",
+     ""
+    ],
+    [
+     "The Bank reserves the right to refuse any request for early encashment(premature encashment) of term deposit before its agreed maturity date. In the event that the bank agrees to Customer's request for premature encashment ,the withdrawal of a term deposit (fully or partially) before maturity will be subject to premature encashment penalty and associated costs / charges can be deducted from the accrued profit thereon. The cost/charges of penalty in case of early termination shall be determined as following: 1. Profit Rate: Rate of profit prevailing on date of placement or at the date of premature encashment whichever is lower will be used for calculating profit for the period completed till the date preceding the date of premature termination. 2. Premature Encashment Penalty Rate: The premature encashment penalty rate is applicable on principal amount being encashed based on remaining days of the period as following: If remaining period is a year or less than one year, 0.50% of the principal amount on the remaining period. If the remaining period is greater than one year than 1% of the principal amount on the remaining period. In case penalty amount is greater than the profit paid/ payable ,no profit will be paid to the customer and only the principal will be paid. Any differential in with holding tax or other government levies (arising out of the higher return paid to the customer earlier i.e. monthly, quarterly, etc based on the payout option of the original tenure) will not be refund by the bank. If the certificate is placed for 7 days / 14 days or 1 month and the same is enchased before maturity , then the prevailing profit rate applicable on PLS Saving Accounts will be paid at the time of premature encashment. In case of monthly / quarterly or half- yearly pay out ,if the payment amount exceeds the profit paid, the gross profit (already paid) will be recovered from the customer.",
+     ""
+    ],
+    [
+     "Note Federal Excise Duty (FED) and all other applicable Government levies on any specified services will be charged in addition to the charges mentioned here, If not mentioned otherwise.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

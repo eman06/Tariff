@@ -4,48 +4,68 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill merged the two FCY encashment rows and missed section 16.",
  "tables": [
   {
    "rows": [
     [
      "",
-     "For FCY TDR's"
+     "For FCY TDR's",
+     ""
     ],
     [
      "",
-     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower"
+     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower",
+     ""
     ],
     [
      "",
-     "For Floating TDR's"
+     "Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower",
+     ""
     ],
     [
      "",
-     "Floating Term Deposits with tenors less than 1 year"
+     "For Floating TDR's",
+     ""
     ],
     [
      "",
-     "-Profit payout will be calculated from the start of term deposit at the minimum savings rate*"
+     "Floating Term Deposits with tenors less than 1 year",
+     ""
     ],
     [
      "",
-     "*Minimum savings rate to be applied will be the rate as advised by the State Bank of Pakistan available at the time of booking or the prevailing rate at the time of TDR encashment, whichever is lower"
+     "-Profit payout will be calculated from the start of term deposit at the minimum savings rate*",
+     ""
     ],
     [
      "",
-     "Floating Term Deposits with tenors of 1 year or more"
+     "*Minimum savings rate to be applied will be the rate as advised by the State Bank of Pakistan available at the time of booking or the prevailing rate at the time of TDR encashment, whichever is lower",
+     ""
     ],
     [
      "",
-     "-Profit will be calculated/adjusted at the booked rate"
+     "Floating Term Deposits with tenors of 1 year or more",
+     ""
     ],
     [
-     "15. Bank Alfalah Kamyab Karobar Average Monthly Balance (requirement for services) Banker’s Cheque Cheque Book Charges ATM Issuance Fee* ATM Annual Fee* ADC SMS Alerts Online Banking Transactions *Only Classic/Gold/Paypak All charges mentioned above are free in month of account opening. For all subsequent months, monthly average balance of Rs. 50,000/- and above will be required for free services",
-     "Rs. 50,000/- Free Free Free Free Free Free ."
+     "",
+     "-Profit will be calculated/adjusted at the booked rate",
+     ""
+    ],
+    [
+     "15. Bank Alfalah Kamyab Karobar Average Monthly Balance (requirement for services) Banker’s Cheque Cheque Book Charges ATM Issuance Fee* ATM Annual Fee* ADC SMS Alerts Online Banking Transactions *Only Classic/Gold/Paypak All charges mentioned above are free in month of account opening. For all subsequent months, monthly average balance of Rs. 50,000/- and above will be required for free services.",
+     "Rs. 50,000/- Free Free Free Free Free Free",
+     ""
+    ],
+    [
+     "16. Rupee Current Account Average Monthly Balance (requirement for free services) Banker’s Cheque Cheque Book",
+     "Rs. 50,000/- 5 Free Banker’s Cheque per month 1st Cheque Book Free",
+     ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

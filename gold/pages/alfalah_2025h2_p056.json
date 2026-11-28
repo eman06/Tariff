@@ -4,102 +4,38 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Rules only between sections 17–21, so each section is one row (rule 4); prefill split sections across rows and shifted values between them.",
  "tables": [
   {
    "rows": [
     [
-     "17.",
-     "Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee",
-     "Free Free Free Parent/Guardian of the child will be given locker (small) at half of the normal rate for the first year only on deposit of PKR 500,000/- for one month Free"
-    ],
-    [
-     "",
-     "ADC SMS Alerts",
+     "17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee ADC SMS Alerts Internet Banking Safe Deposit Lockers Cheque Book Cash Withdrawal a) Three withdrawals per month by cheque b) Above three withdrawals per month by cheque",
+     "Free Free Free Free Parent/Guardian of the child will be given locker (small) at half of the normal rate for the first year only on deposit of PKR 500,000/- for one month (subject to availability) Free Nil Rs. 50/- per withdrawal",
      ""
     ],
     [
-     "",
-     "Internet Banking Safe Deposit Lockers",
+     "18. Bank Alfalah Asaan Remittance Account Cheque Book ATM/Debit Card (Issuance and Annual Fee) ADC SMS Alerts E-Statements WHT Exemption",
+     "First Cheque Book Free Free (PayPak and Classic only) Free Free As per SBP Rules and Regulations",
      ""
     ],
     [
-     "",
-     "",
-     "(subject to availability)"
-    ],
-    [
-     "",
-     "Cheque Book Cash Withdrawal",
-     "Free"
-    ],
-    [
-     "",
-     "a) Three withdrawals per month by cheque b) Above three withdrawals per month by cheque",
-     "Nil Rs. 50/- per withdrawal"
-    ],
-    [
-     "18.",
-     "Bank Alfalah Asaan Remittance Account",
+     "19. Bank Alfalah Non-Resident Pakistani (NRP) Account ADC SMS Alerts E-Statements",
+     "Free Free",
      ""
     ],
     [
-     "",
-     "Cheque Book ATM/Debit Card (Issuance and Annual Fee) ADC SMS Alerts E-Statements WHT Exemption",
-     "First Cheque Book Free Free (PayPak and Classic only) Free Free"
-    ],
-    [
-     "",
-     "",
-     "As per SBP Rules and Regulations"
-    ],
-    [
-     "19.",
-     "Bank Alfalah Non-Resident Pakistani (NRP) Account ADC SMS Alerts E-Statements",
-     "Free Free"
-    ],
-    [
-     "20.",
-     "Bank Alfalah Pehchaan Account Cheque Book Alfa Internet Banking E-Statements Online Transactions",
-     "First Cheque Book Free (50 leaves) Free Free Free Free on average balances above PKR 50,000/-"
-    ],
-    [
-     "",
-     "For PKR Accounts (Current and Savings)",
-     "for PKR accounts only Rs. 100/- initial balance and no minimum balance requirement"
-    ],
-    [
-     "",
-     "FCY Current Accounts",
-     "Initial balance requirement and minimum balance requirement is 100 units of GBP, EUR, USD, 5,000 JPY, 1,000 CNY and"
-    ],
-    [
-     "",
-     "For",
-     "500 UAE Dirham Initial balance requirement is 100 units of GBP, EUR, USD, 5,000 JPY, 1,000 CNY and"
-    ],
-    [
-     "21.",
-     "For FCY Savings Accounts ADC SMS Alerts Asaan Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee)",
-     "500 UAE Dirham and minimum balance requirement is NIL Free Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/-"
-    ],
-    [
-     "",
-     "Internet Banking ADC SMS Alerts Alfa",
-     "Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged"
-    ],
-    [
-     "",
-     "Online Transactions",
+     "20. Bank Alfalah Pehchaan Account Cheque Book Alfa Internet Banking E-Statements Online Transactions For PKR Accounts (Current and Savings) For FCY Current Accounts For FCY Savings Accounts ADC SMS Alerts",
+     "First Cheque Book Free (50 leaves) Free Free Free Free on average balances above PKR 50,000/- for PKR accounts only Rs. 100/- initial balance and no minimum balance requirement Initial balance requirement and minimum balance requirement is 100 units of GBP, EUR, USD, 5,000 JPY, 1,000 CNY and 500 UAE Dirham Initial balance requirement is 100 units of GBP, EUR, USD, 5,000 JPY, 1,000 CNY and 500 UAE Dirham and minimum balance requirement is NIL Free",
      ""
     ],
     [
-     "",
-     "E Statements",
-     "Half Yearly Free"
+     "21. Asaan Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements",
+     "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free",
+     ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

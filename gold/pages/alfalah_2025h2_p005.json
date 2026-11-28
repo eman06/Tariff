@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Page 29 block has ruled rows; prefill merged APR and NOC rows.",
  "tables": [
   {
    "rows": [
@@ -35,8 +35,14 @@
     ],
     [
      "",
-     "x) APR xi) Issuance of Duplicate NOC",
-     "Variable up to (1YK +21%) Fixed up to (1YK +24%) *segment based pricing Rs. 1,500/-",
+     "x) APR",
+     "Variable up to (1YK +21%) Fixed up to (1YK +24%) *segment based pricing",
+     ""
+    ],
+    [
+     "",
+     "xi) Issuance of Duplicate NOC",
+     "Rs. 1,500/-",
      ""
     ],
     [
@@ -47,17 +53,30 @@
     ],
     [
      "",
-     "xix) APR xv) Issuance of Duplicate NOC",
-     "Variable upto (1YK+21%) Fixed upto (1YK+24%) *segment based pricing Rs. 1,500/-",
+     "xix) APR",
+     "Variable upto (1YK+21%) Fixed upto (1YK+24%) *segment based pricing",
      ""
     ],
     [
      "",
-     "D. Revolving Loan/InstaCash i) Processing Fee + Tax / Duties iv) Enhancement Fee + Tax / Duties",
+     "xv) Issuance of Duplicate NOC",
+     "Rs. 1,500/-",
+     ""
+    ],
+    [
+     "",
+     "D. Revolving Loan/InstaCash",
+     "",
+     ""
+    ],
+    [
+     "",
+     "i) Processing Fee + Tax / Duties iv) Enhancement Fee + Tax / Duties",
      "Loan amount up to 1 million: Rs. 4,300/- Loan amount greater than 1 million: Rs. 6,500/- Rs. 3,500/-",
      ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

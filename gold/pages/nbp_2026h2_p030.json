@@ -4,7 +4,101 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "23.6.2 For Usance Export Bills Negotiation After Maturity Date till the date of Realization in NOSTRO ACCOUNT",
+     "Deleted"
+    ],
+    [
+     "23.6.3 Foreign Currency Loan (FE-25)Exports",
+     ""
+    ],
+    [
+     "Overdue FE-25 Exports / Imports Loan:",
+     ""
+    ],
+    [
+     "Reference / Bench Mark Rate + Spread / overdue rate or as per BCA Charges Negotiable as per arrangement with customer & Business (RCH/RGH)",
+     ""
+    ],
+    [
+     "23.6.4 FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS",
+     ""
+    ],
+    [
+     "Overdue Loans Overdue Rate of 25% P.A. Or As Per Sanction Advice / 1 Month KIBOR + 3% Or charges negotiable as per arrangment with customer & business. (RH/RCH)",
+     ""
+    ],
+    [
+     "23.6.5 Charges for Export to Afghanistan against Deposit / Surrender of FCY Notes",
+     "UPTO 0.3% Min UPTO Rs. 1000/- or as per arrangment withe the customer & business (RCH/RGH)"
+    ],
+    [
+     "23.6.6 Transfer of Export Proceeds to other Banks",
+     "UPTO Rs. 1500/- (Flat) or as per DCA/Charges Negotiable as per arrangement with customer & business. (RCH/RGH)"
+    ],
+    [
+     "23.6.7 Handling of Refinance Application ERF/LTFF/TERF/REF etc.",
+     "UPTO Rs. 500/- (Flat)"
+    ],
+    [
+     "23.6.8 Export Performance Verification EE/EF",
+     "UPTO Rs. 1000/- Per Case"
+    ],
+    [
+     "23.6.9 Issuance of EE NOC to other Bank",
+     "UPTO Rs. 1000/- Per NOC"
+    ],
+    [
+     "23.6.10 Handling of Substitution cases under ERF Part I",
+     "UPTO Rs. 500/- Per Case"
+    ],
+    [
+     "23.6.11 FBP Discounting / Negotiation (Short Amount Realization)",
+     "Ready Selling Rate (Prevailing Exchange Rate Or Deal Rate, whichever is higher)."
+    ],
+    [
+     "Note: a) All loans overdue on or before 31 Dec 2022 may also be converted to penal rate, to be converted from 01 Jan 2023 b) Any special pricing for any particular client or all shall be diverted at 22% p.a w.e.f 01 Jan 2023",
+     ""
+    ],
+    [
+     "24 REMITTANCES",
+     ""
+    ],
+    [
+     "24.1 OUTWARD",
+     ""
+    ],
+    [
+     "24.1.1 Foreign Traveller Cheques.",
+     "1% of the amount of Traveller Cheques sold Min. Rs.200/-"
+    ],
+    [
+     "24.1.2 Remittance abroad through Foreign Currency Account.",
+     "Commission @ US$ 1.00 per US$ 1,000/- or part thereof Min. US$ 5.00 Maximum US$ 25.00 plus / SWIFT charges."
+    ],
+    [
+     "24.1.3 Remittance against surrender of F.C. Notes or cash deposited in F.C. Account within 10 days from the date of such deposits.",
+     "In addition to charges mentioned under 21.1.2. Service charges at 1.0% to be recovered in case the remittance amount exceeds US$ 5,000/- or its equivalent in other foreign currencies."
+    ],
+    [
+     "Note Service Charges @ 1.0% to be recovered from the customers in case cash deposited in FC Account is encashed /converted into Pak Rupees within 10 days from the date of such deposit.",
+     ""
+    ],
+    [
+     "24.1.4 Inward Collection received (relating to F.C Account) from abroad or local banks/ branches and where the payment is demanded in Foreign Currency.",
+     "US$ 3.00 per US$ 1,000/- or part thereof Minimum US$ 3.00 Maximum US$ 6.00"
+    ],
+    [
+     "24.1.5 Inward cheques received in foreign currency drawn on foreign currency A/cs received from local /upcountry bank’s branches for payment in Pak Rupees after conversion at authorized dealers buying T.T clean rates.",
+     "Commission @ Paisas 15 per Rs. 100/- Minimum Rs.200/-."
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

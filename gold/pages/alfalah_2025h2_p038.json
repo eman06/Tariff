@@ -4,7 +4,133 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Docling found no table (empty template); transcribed in full, one row per line item (rule 4). GL codes beside lines a)–d) of 'Basic Card Replacement Fee' are offset; assignment to a), c), d) is a best reading — check.",
+ "tables": [
+  {
+   "rows": [
+    [
+     "xii) Arbitration Charges",
+     "US$ 500",
+     "PKR144310050"
+    ],
+    [
+     "xiii) 1-Link Charges on declined dispute claims",
+     "Per Transaction Charges: Rs. 25/- excluding all applicable Govt. Taxes.",
+     "Third party payment"
+    ],
+    [
+     "xiv) Adv. Withholding Tax on International Transactions",
+     "Filer 5% of the International Spend Amount Non Filer 10% of the International Spend Amount",
+     "Third party payment"
+    ],
+    [
+     "xv) 1-Bill Credit Card Payment Charges",
+     "a) Up to Rs. 10K - Rs. 12.50/- b) 10K+ to 100K - Rs. 31.25/- c) 100K+ to 250K - Rs. 62.50/- d) 250K+ to 1M - Rs. 125/- e) 1Mln+ to 2.5Mln- Rs. 250/- f) 2.5Mln+ to 5Mln- Rs. 375/- g) 5Mln+ Rs. 500/-",
+     ""
+    ],
+    [
+     "5. Debit Card",
+     "",
+     ""
+    ],
+    [
+     "i) Basic Card Issuance/Annual Fee",
+     "Rs. 3200/- per Classic / AKK Debit Card Per Year Rs. 4,400/- per Gold / AKF Debit Card Per Year Rs. 2,500/- per Unioun Pay Co-badged Classic Debit Card per Year Rs. 3,000/- per Unioun pay Co-badged Gold Debit Card per Year Rs. 6,000/- per Unioun pay Co-badged Platinum Debit Card per Year Rs. 4,400/- per Pehchaan Debit Card Per Year Rs. 8,500/- per Platinum Debit Card Per Year Rs. 20,500/- per Signature Debit Card Per Year Rs. 1,000/- per Gold / digital bundle per year Rs. 2,500/- per PayPak Debit Card Per Year Gold Card issuance on Roshan Digital Account is Free however, Annual Fee of Rs. 4,400/- will be levied",
+     "PL55611"
+    ],
+    [
+     "ii) FCY Debit Card Issuance/Annual Fee",
+     "",
+     ""
+    ],
+    [
+     "a) Foreign Currency Account Debit Card - USD (FCY ATM) Issuance/Annual Fee",
+     "USD 15 Per Year",
+     ""
+    ],
+    [
+     "b) Foreign Currency Account Debit Card - GBP (FCY ATM) Issuance/Annual Fee",
+     "GBP 15 Per Year",
+     ""
+    ],
+    [
+     "iii) Basic Card Replacement Fee:",
+     "",
+     ""
+    ],
+    [
+     "a) Classic, PayPak, Replacement Fee",
+     "Rs. 1600/-",
+     "PL55526"
+    ],
+    [
+     "b) Pehchaan & Gold Card Replacement Fee",
+     "Rs. 2,000/-",
+     ""
+    ],
+    [
+     "c) Platinum Cards Replacement Fee",
+     "Rs. 3,000/-",
+     "PL55526"
+    ],
+    [
+     "d) Signature Card Replacement Fee",
+     "Rs. 3,000/-",
+     "PL55526"
+    ],
+    [
+     "e) FCY Debit Card replacement fee",
+     "USD 5",
+     ""
+    ],
+    [
+     "f) UnionPay Co-badged Card replacement fee",
+     "Rs. 1,300/- per Classic Debit Card Rs. 1,600/- per Gold Debit Card Rs. 3,000/- per Platinum Debit Card",
+     ""
+    ],
+    [
+     "g) Foreign Currency Account Debit Card - USD (FCY ATM) replacement fee",
+     "USD 5",
+     ""
+    ],
+    [
+     "h) Foreign Currency Account Debit Card - GBP (FCY ATM) replacement fee",
+     "GBP 5",
+     ""
+    ],
+    [
+     "iv) Supplementary Card Issuance/Annual",
+     "",
+     ""
+    ],
+    [
+     "a) Supplementary Card Issuance Fee/Annual Fee",
+     "Rs. 1,600/- per Classic Debit Card Rs. 2,200/- per Gold Debit Card Rs. 2,200/- per Gold Debit Card for RDA customers Rs. 2,200/- per Pehchaan Debit Card Rs. 4,250/- per Platinum Debit Card Rs. 10,250/- per Signature Debit Card Rs. 1,250/- per PayPak Debit Card Rs. 1,250/- per Unioun Pay Co-badged Classic Debit Card Rs. 1,500/- per Unioun Pay Co-badged Gold Debit Card Rs. 3,000/- per Unioun Pay Co-badged Platinum Debit Card",
+     ""
+    ],
+    [
+     "b) Supplementary Card Replacement Fee",
+     "As per basic card replacement fee",
+     ""
+    ],
+    [
+     "v) Debit Card Replacement Fee on Roshan Digital Account",
+     "Rs. 6,600/-",
+     ""
+    ],
+    [
+     "vi) Debit Card Delivery Fee on Roshan Digital Account",
+     "At Actual (Capped at Rs.5,000/-)",
+     "PL55539"
+    ],
+    [
+     "vii) Signature Debit Card Annual/Issuance Fee on Roshan Digital Account",
+     "Rs. 20,500/-",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

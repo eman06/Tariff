@@ -4,7 +4,85 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged into labels, rule 6); Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "10 SAFE CUSTODY ARTICLES IN SAFE-DEPOSIT",
+     ""
+    ],
+    [
+     "Safe Deposit fee (to be recovered in advance at the time of deposit or at the commencement of each Quarter)",
+     ""
+    ],
+    [
+     "(i) For Boxes and Packages.",
+     "Rs.5/- per 100 cubic inches or any part thereof with a Minimum of Rs.400/- per quarter."
+    ],
+    [
+     "(ii) For Envelopes. (Contents unknown)",
+     "Rs.3/- per 25 square inches or any part thereof with a minimum of Rs.300/-"
+    ],
+    [
+     "10.1 Safe Deposit Lockers Fee for Safe Deposit lockers (to be recovered in advance or at the commencement of the period yearly, half yearly, quarterly as the case may be.)",
+     ""
+    ],
+    [
+     "(i) Upto 0.41 cft Small",
+     "Rs.5000/- per annum + FED"
+    ],
+    [
+     "(ii) From 0.42 to 0.80 cft From 0.82 to 1.35 cft Medium",
+     "Rs.7500/- per annum +FED"
+    ],
+    [
+     "(iii) From 1.36 to 1.75 cft From 1.76 to 2.00 cft Large",
+     "Rs. 10000/- per annum +FED"
+    ],
+    [
+     "(iv) From 2.01 to 2.50 cft From 2.51 to 3.00 cft Extra- Large",
+     "Rs. 12500/- per annum"
+    ],
+    [
+     "Note: 50% Discount on 01 (One) Locker For In Service Staff Only.",
+     ""
+    ],
+    [
+     "10.2 Key Deposit",
+     ""
+    ],
+    [
+     "(i) Small",
+     "Rs.4,000/-"
+    ],
+    [
+     "(ii) Medium",
+     "Rs.5,000/-"
+    ],
+    [
+     "(iii) Large",
+     "Rs.6,000/-"
+    ],
+    [
+     "(iv) Extra Large",
+     "Rs.8,000/-"
+    ],
+    [
+     "10.3 Locker Breaking Charges.",
+     "Rs.6000/- per locker or Actual, whichever is higher"
+    ],
+    [
+     "Note Deposit will apply at the time of issuance of new locker",
+     ""
+    ],
+    [
+     "10.4 Service charges for investment in Pakistan Investment Bonds (PIB) Custodial charges.",
+     "NIL"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

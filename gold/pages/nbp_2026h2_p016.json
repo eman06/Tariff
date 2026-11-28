@@ -4,7 +4,229 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed; late-payment and early-payment grids are nested tables (rule 2). Small print at 175 dpi; worth a careful human check. Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "12.2 Other Costs",
+     ""
+    ],
+    [
+     "(i) Income Estimation",
+     "At actual"
+    ],
+    [
+     "(ii) Lawyer’s Fee (including all stages)",
+     "At actual"
+    ],
+    [
+     "(iii) Valuator’s Fee",
+     "At actual"
+    ],
+    [
+     "(iv) Valuator’s Fee for Construction and LPC Cases",
+     "At actual"
+    ],
+    [
+     "Fees on diffrent stages may vary from region to region",
+     ""
+    ],
+    [
+     "Note All Stamp Duties, Legal Charges, Documentation, Govt. Duties, Levies and other applicable charges and duties shall be borne by the customer.",
+     ""
+    ],
+    [
+     "12.3 Property Taxes",
+     "At Actual"
+    ],
+    [
+     "12.4 Services Charges",
+     ""
+    ],
+    [
+     "(i) In case of late payment, up to Rs.10,000/-.",
+     "Rs.5/- per day for late/overdue/ defaulted installment"
+    ],
+    [
+     "(ii) Amount from Rs.10,001/- up to Rs.20,000/-.",
+     "Rs.10/- per day for late/overdue/ defaulted installment"
+    ],
+    [
+     "(iii) Above Rs.20,000/-",
+     "Rs.20/- per day for late/overdue/ defaulted installment"
+    ],
+    [
+     "(iv) In case of Returned Cheques,",
+     "Charges will be as per Bank’s approved tariff"
+    ],
+    [
+     "(v) In case of delay in construction",
+     ""
+    ],
+    [
+     "a Delay of 1 to 89 days",
+     "No Penalty"
+    ],
+    [
+     "b Delay of 90 to 119 days",
+     "1% of outstanding amount"
+    ],
+    [
+     "c Delay of 120 + days",
+     "Recall Finance. (with the prior approval of Head Office)"
+    ],
+    [
+     "12.5 NBP Saibaan Housing Scheme",
+     "Low Cost Housing Scheme"
+    ],
+    [
+     "Early Payments: ● Prepayment of finance account, full or partial within 5 years.will be subject to early payment service charges @ of 2% of the amount being prepaid ● In Case of beyond 5 years no early payment service egharges will be levied",
+     "● No Restrictions and Penalty on Early Payment"
+    ],
+    [
+     "General Terms & Conditions:",
+     ""
+    ],
+    [
+     "Organization Specific Charges will apply, against respective commision head, for employees of organizations with which NBP has executed “Employee Banking” agreement",
+     ""
+    ],
+    [
+     "12.6 NBP Secured Running Finance (SRF) Mortgage",
+     ""
+    ],
+    [
+     "12.6.1 Processing Fees",
+     "2% of limit or maximum Rs.15,000"
+    ],
+    [
+     "12.6.2 Other Charges",
+     ""
+    ],
+    [
+     "a Income Estimation",
+     "At Actual"
+    ],
+    [
+     "b Lawyer Fee (All Stages)",
+     "At Actual"
+    ],
+    [
+     "c Valuation",
+     "At Actual"
+    ],
+    [
+     "Note: Fees on different stages may vary from region to region. All stamp duties, legal charges, documentation, government duties, levies and other applicable charges and duties shall be borne by the customer",
+     ""
+    ],
+    [
+     "12.6.3 Property Taxes",
+     "At Actual"
+    ],
+    [
+     "12.6.4. Late payment charges:",
+     ""
+    ],
+    [
+     "General Terms & Conditions:",
+     ""
+    ],
+    [
+     "\"Organization specific charges will apply, against respective commission head, for employees of organizations with which NBP has executed \"Employee Banking\" agreement.",
+     ""
+    ],
+    [
+     "13 NBP “ADVANCE SALARY”",
+     ""
+    ],
+    [
+     "13.1 Processing fees",
+     "● For fresh Cases:- Rs.2000/- or 2% of Loan Amount whichever is higher, subject to maximum ceiling of Rs.20,000/- ● For Rollover / enhancement cases:- Rs. 2,000/- or 2% of the net /fresh enhanced amount whichever is higher, subject to maximum ceiling of Rs. 20,000/-"
+    ],
+    [
+     "13.2 Verification Charges",
+     "at actual to verification agency"
+    ],
+    [
+     "13.3 Early Payment Charges",
+     ""
+    ],
+    [
+     "13.4 E-CIB Report Charges",
+     "Included in Processing fee"
+    ],
+    [
+     "13.5 Documentation Charges",
+     "At actual"
+    ],
+    [
+     "General Terms & Conditions:",
+     ""
+    ],
+    [
+     "Organization Specific Charges will apply, against respective commision head, for employees of organizations with which NBP has executed “Employee Banking” agreement",
+     ""
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "Amount Payable",
+     "Penalty Amount"
+    ],
+    [
+     "Rs.1 to 100,000",
+     "Rs.50/day"
+    ],
+    [
+     "Rs.100,001 to 200,000",
+     "Rs.100/day"
+    ],
+    [
+     "Rs.200,001 to 300,000",
+     "Rs.150/day"
+    ],
+    [
+     "Rs. 300,001 to 400,000",
+     "Rs.200/day"
+    ],
+    [
+     "Rs. 400,001 to 500,000",
+     "Rs.250/day"
+    ],
+    [
+     "Rs. 500,001 or above",
+     "Rs.500/day"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "Year of Termination after availing Loan",
+     "Early Payment Charges"
+    ],
+    [
+     "1st Year",
+     "7%"
+    ],
+    [
+     "2nd Year",
+     "5%"
+    ],
+    [
+     "3rd Year and above",
+     "3%"
+    ],
+    [
+     "Note: Early Payment Charges will not be applicable in case of Rollover & Settlement of NPL Accounts after loan Maturity.",
+     ""
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

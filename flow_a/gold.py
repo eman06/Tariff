@@ -138,6 +138,16 @@ def cmd_init(dpi: int) -> None:
     print(f"wrote {made} new templates in gold/pages; images in gold/img")
 
 
+def draft_pages(split: str | None = "test") -> list[dict]:
+    """Pages labelled by an AI assistant and not yet checked by a person (provisional only)."""
+    out = []
+    for f in sorted((GOLD / "pages").glob("*.json")) if (GOLD / "pages").exists() else []:
+        g = json.loads(f.read_text(encoding="utf-8"))
+        if g.get("draft") and not g.get("verified") and (split is None or g.get("split") == split):
+            out.append(g)
+    return out
+
+
 def verified_pages(split: str | None = "test") -> list[dict]:
     out = []
     for f in sorted((GOLD / "pages").glob("*.json")) if (GOLD / "pages").exists() else []:
@@ -180,7 +190,38 @@ def cmd_status() -> None:
     s = json.loads((GOLD / "sample.json").read_text(encoding="utf-8")) if (GOLD / "sample.json").exists() else {"pages": []}
     test = [p for p in s["pages"] if p["split"] == "test"]
     print(f"test pages sampled: {len(test)}  verified: {len(verified_pages('test'))}  "
-          f"dev verified: {len(verified_pages('dev'))}")
+          f"AI-drafted awaiting check: {len(draft_pages('test'))}  dev verified: {len(verified_pages('dev'))}")
+
+
+def _cell_html(x: str) -> str:
+    import html
+    return f"<td>{html.escape(x)}</td>" if x else "<td class=e></td>"
+
+
+def cmd_review() -> None:
+    """Write gold/review.html: each page image beside its labelled grid, for fast checking."""
+    import html
+    pages = sorted((GOLD / "pages").glob("*.json"))
+    parts = ["<!doctype html><meta charset=utf-8><title>Gold review</title><style>"
+             "body{font:13px system-ui;margin:0}section{display:grid;grid-template-columns:48% 52%;gap:10px;"
+             "border-bottom:3px solid #333;padding:10px}img{width:100%;border:1px solid #ccc}"
+             "table{border-collapse:collapse;margin:6px 0 14px}td{border:1px solid #bbb;padding:2px 4px;"
+             "vertical-align:top;max-width:380px}td.e{background:#f3f3f3}h2{margin:0 0 4px;font-size:15px}"
+             ".v{color:#1f7a4d}.d{color:#a15c00}.grid{max-height:95vh;overflow:auto}</style>"
+             "<p style='padding:10px'>Open <code>gold/pages/&lt;page&gt;.json</code> next to this view. Fix any cell, "
+             "then set <code>\"verified\": true</code>, <code>\"draft\": false</code> and your name in "
+             "<code>annotator</code>. Re-run <code>python -m flow_a.gold review</code> to refresh.</p>"]
+    for f in pages:
+        g = json.loads(f.read_text(encoding="utf-8"))
+        key = f.stem
+        state = "<span class=v>verified</span>" if g.get("verified") else "<span class=d>AI draft, not checked</span>"             if g.get("draft") else "not labelled"
+        grids = "".join("<table>" + "".join("<tr>" + "".join(_cell_html(c) for c in r) + "</tr>" for r in t["rows"])
+                        + "</table>" for t in g["tables"])
+        parts.append(f"<section id='{key}'><div><h2>{key} · {g['split']} · {state}</h2>"
+                     f"<p>{html.escape(g.get('notes') or '')}</p><img loading=lazy src='img/{key}.png'></div>"
+                     f"<div class=grid>{grids or '<p>(no table)</p>'}</div></section>")
+    (GOLD / "review.html").write_text("".join(parts), encoding="utf-8")
+    print(f"wrote gold/review.html ({len(pages)} pages)")
 
 
 def main() -> None:
@@ -189,11 +230,14 @@ def main() -> None:
     a = sub.add_parser("sample"); a.add_argument("--n", type=int, default=50); a.add_argument("--dev", type=int, default=10); a.add_argument("--seed", type=int, default=7)
     b = sub.add_parser("init"); b.add_argument("--dpi", type=int, default=110)
     sub.add_parser("status")
+    sub.add_parser("review")
     args = ap.parse_args()
     if args.cmd == "sample":
         cmd_sample(args.n, args.dev, args.seed)
     elif args.cmd == "init":
         cmd_init(args.dpi)
+    elif args.cmd == "review":
+        cmd_review()
     else:
         cmd_status()
 

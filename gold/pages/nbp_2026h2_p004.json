@@ -4,49 +4,49 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3) — a human Urdu reader should fill them or the page should be scored on the English table only.",
  "tables": [
   {
    "rows": [
     [
-     "",
-     "yw",
-     ""
+     "صفحہ نمبر",
+     "تفصیل",
+     "سیریل نمبر"
     ],
     [
      "8",
-     "oy Ye",
+     "",
      "10"
     ],
     [
-     "| | 8",
-     "A ir",
+     "8",
+     "",
      "10.1"
     ],
     [
-     "I 8",
-     "二235",
+     "8",
+     "",
      "10.2"
     ],
     [
      "8",
-     ">",
+     "",
      "10.3"
     ],
     [
-     "| | 8",
-     "pL SM 23ST",
+     "8",
+     "",
      "10.4"
     ],
     [
      "9",
-     "Fakir 3B",
+     "",
      "11"
     ],
     [
      "9",
-     "~~ (O),NBP",
+     "",
      "11.3"
     ],
     [
@@ -56,47 +56,47 @@
     ],
     [
      "9",
-     "+ 29]",
+     "",
      "12.1"
     ],
     [
      "9",
-     "LECE",
+     "",
      "12.2"
     ],
     [
-     "| 9",
-     "83<4",
+     "9",
+     "",
      "12.3"
     ],
     [
      "10",
-     "元U3",
+     "",
      "12.4"
     ],
     [
-     "I 10",
-     "U3？",
+     "10",
+     "",
      "12.5"
     ],
     [
      "10",
-     "I.",
+     "",
      "12.6"
     ],
     [
      "10",
-     "SF se",
+     "",
      "13"
     ],
     [
      "10",
-     "I -",
+     "",
      "13.1"
     ],
     [
      "10",
-     "Ir 2.4355",
+     "",
      "13.2"
     ],
     [
@@ -106,58 +106,58 @@
     ],
     [
      "10",
-     "[000 E-CIB",
-     "| 13.4"
-    ],
-    [
-     "| 10",
      "",
-     "| 13.5"
+     "13.4"
     ],
     [
      "10",
-     "do",
+     "",
+     "13.5"
+    ],
+    [
+     "10",
+     "",
      "14"
     ],
     [
-     "| 10",
-     "Aen",
+     "10",
+     "",
      "14.1"
     ],
     [
      "10",
-     "SPRL",
+     "",
      "14.2"
     ],
     [
      "10",
-     "Et 所",
+     "",
      "14.3"
     ],
     [
-     "| 10",
-     "[0",
-     "| 14.4"
+     "10",
+     "",
+     "14.4"
     ],
     [
      "10",
-     "ス",
+     "",
      "14.5"
     ],
     [
      "11",
-     "23623",
-     "| 14.6"
+     "",
+     "14.6"
     ],
     [
      "12",
      "",
-     "| 15"
+     "15"
     ],
     [
-     "| 12",
-     "2",
-     "| 16"
+     "12",
+     "",
+     "16"
     ],
     [
      "12",
@@ -175,18 +175,18 @@
      "17.1"
     ],
     [
-     "| 13",
+     "13",
      "",
      "17.2"
     ],
     [
      "13",
-     "61",
+     "",
      "17.3"
     ],
     [
      "13",
-     "EKG deg",
+     "",
      "17.4"
     ]
    ]
@@ -206,52 +206,52 @@
     [
      "10.1",
      "Safe Deposit Lockers Fee for Safe Deposit lockers",
-     "| 8"
+     "8"
     ],
     [
      "10.2",
      "Key Deposit",
-     "| 8"
+     "8"
     ],
     [
      "10.3",
      "Locker Breaking Charges.",
-     "| 8"
+     "8"
     ],
     [
      "10.4",
      "Service charges for investment in PIBs",
-     "| 8"
+     "8"
     ],
     [
      "11",
      "Financing against Gold",
-     "| 9"
+     "9"
     ],
     [
      "11.3",
      "NBP Roshan Ghar (Solar Finance)",
-     "1 | 9"
+     "9"
     ],
     [
      "12",
-     "NBP \"SAIBAN\"HOUSING SCHEME",
-     "| 9"
+     "NBP “SAIBAN” HOUSING SCHEME",
+     "9"
     ],
     [
      "12.1",
      "Processing Fee",
-     "| 9"
+     "9"
     ],
     [
      "12.2",
      "Other Costs",
-     "| 9"
+     "9"
     ],
     [
      "12.3",
      "Property Taxes",
-     "| 9"
+     "9"
     ],
     [
      "12.4",
@@ -265,13 +265,13 @@
     ],
     [
      "12.6",
-     "| NBP Secured Running Finance",
-     "| 10"
+     "NBP Secured Running Finance",
+     "10"
     ],
     [
      "13",
-     "NBP\"ADVANCE SALARY\"",
-     "| 10"
+     "NBP “ADVANCE SALARY”",
+     "10"
     ],
     [
      "13.1",
@@ -296,52 +296,52 @@
     [
      "13.5",
      "Documentation Charges",
-     "| 10"
+     "10"
     ],
     [
      "14",
-     "[10 ATM FACILITY",
-     "| 10"
+     "ATM FACILITY",
+     "10"
     ],
     [
      "14.1",
      "Annual Renewal Fee",
-     "| 10"
+     "10"
     ],
     [
      "14.2",
      "Transaction cost for NBP Customer",
-     "| 10"
+     "10"
     ],
     [
      "14.3",
      "Balance Inquiry",
-     "| 10"
+     "10"
     ],
     [
      "14.4",
      "ATM Card Lost / Replacement Charges",
-     "[ 10"
+     "10"
     ],
     [
      "14.5",
-     "Debit Card (Exclusive of FED)",
-     "| 10"
+     "Debit Card ( Exclusive of FED)",
+     "10"
     ],
     [
      "14.6",
      "OTHER DEBIT CARD CHARGES UPI,MASTER AND OTHERS (EXCLUSIVE OF FED)",
-     "| 11"
+     "11"
     ],
     [
      "15",
      "TARIFF FOR CORPORATE CUSTOMERS & MNCS",
-     "[ | 12"
+     "12"
     ],
     [
      "16",
      "BANK CHARGES FOR GOVERNMENT BUSINESS.",
-     "| 12"
+     "12"
     ],
     [
      "16.1",
@@ -356,24 +356,25 @@
     [
      "17.1",
      "Service Charges on Current Accounts",
-     "| 13"
+     "13"
     ],
     [
      "17.2",
      "Service Charges on Foreign Currency Accounts",
-     "| 13"
+     "13"
     ],
     [
      "17.3",
      "Duplicate/Additional Statements of Account",
-     "[ 13"
+     "13"
     ],
     [
      "17.4",
      "Issuance of SBP/NBP Cheques.",
-     "| 13"
+     "13"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

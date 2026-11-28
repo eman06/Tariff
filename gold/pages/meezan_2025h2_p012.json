@@ -4,9 +4,17 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "The two ruled fee tables match the prefill. The F and G item/charge lists are column-aligned and count as tables (rule 1); neither parser found them.",
  "tables": [
+  {
+   "rows": [
+    [
+     "(xvi) Processing, structuring and advisory fees*. In case of renewal, it will be applicable on Short Term Facility",
+     ""
+    ]
+   ]
+  },
   {
    "rows": [
     [
@@ -98,6 +106,63 @@
      "2,500,000"
     ]
    ]
+  },
+  {
+   "rows": [
+    [
+     "(i) Outward:",
+     ""
+    ],
+    [
+     "(a) Foreign Demand Draft (FDD)",
+     "US$ 15/- OR equivalent including SWIFT Charges"
+    ],
+    [
+     "(b) Foreign Telegraphic Transfer (FTT)",
+     "US$ 35/- OR equivalent plus SWIFT charges 0.50% additional charges on amount withdrawn via FTT/FDD/Conversion/Transfer/Inward Clearing, within 15 days of FCY Cash deposit. ONLY for Trade Transactions: USD 35/- additional if customer wants to bear intermediary charges"
+    ],
+    [
+     "(c) Foreign Telegraphic Transfer (FTT) for Hajj/Umrah Operators",
+     "USD 10/- Flat"
+    ],
+    [
+     "(ii) Correspondent Bank Charges on Inward Remittances",
+     "At Actual"
+    ],
+    [
+     "(iii) Cancellation Charges of FDD",
+     "US$ 10/- OR equivalent Plus SWIFT charges"
+    ],
+    [
+     "(iv) Stop Payment Charges of FDD",
+     "US$ 10/- OR equivalent Plus SWIFT charges"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "(i) Outward Bills for Collection (Not related to Export payments) *",
+     "0.5% minimum Rs.300/- maximum Rs.1,500/- plus, Courier & SWIFT Charges, if applicable"
+    ],
+    [
+     "(ii) FOBC Return (Irrespective of reason)",
+     "At Actual"
+    ],
+    [
+     "(iii) Inquiry / correspondence regarding FOBC sent for collection",
+     "Rs.500/- as SWIFT Charges"
+    ],
+    [
+     "(iv) Inward Bills for Collection",
+     "USD 10/- including SWIFT Charges"
+    ],
+    [
+     "(v) Correspondent’s Charges, if any",
+     "At actual"
+    ]
+   ]
   }
- ]
+ ],
+ "draft": true
 }

@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill matches the printed table; the empty GL Account column has no text on this page.",
  "tables": [
   {
    "rows": [
@@ -51,5 +51,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

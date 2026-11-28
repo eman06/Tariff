@@ -4,7 +4,73 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged, rule 6); (b)/(c) values split per label (rule 4). Urdu table not transcribed (X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "24.1.6 Remittances abroad other than through Foreign Currency Account.",
+     ""
+    ],
+    [
+     "(a) Students (for education purposes)",
+     "Rs.200/- plus SWIFT charges"
+    ],
+    [
+     "(b) Other than students.",
+     "Rs.50/- per US$ 1,000/- Min. Rs.200/- and Max. Rs.500/- plus SWIFT charges for telegraphic transfer or usual postal charges as prescribed."
+    ],
+    [
+     "(c) Service Charges against issuance of Foreign Demand Drafts (FDDs) Foreign Telegraphic Transfer (FTT)",
+     "@ Paisas 10 % or Rs.1/- per Rs. 1,000/-."
+    ],
+    [
+     "(d) FDD/FTT/ Cancellation Charges for foreign currency account",
+     "Rs.300/- per item plus SWIFT/ postage charges."
+    ],
+    [
+     "(e) Issuance of Duplicate FDD.",
+     "Rs.500/- plus usual SWIFT/ postage charges."
+    ],
+    [
+     "(f) Foreign Bills sent for collections returned unpaid",
+     "Rs.350/- (Flat) plus SWIFT charges plus corrospondent Bank's charges if any."
+    ],
+    [
+     "(g) Standing Instruction Charges in Foreign Currency Accounts.",
+     "US$ 6.00 per instruction"
+    ],
+    [
+     "Charges for Cheques returned unpaid (when fault lies with the customer) to be recovered from the client on Whose behalf the instrument is being collected and collecting bank will apply these charges. In case bearer cheque returned on the counter no such charges will be applicable.",
+     "Rupee Account 250/- per cheque. F.C. Account US$ 5/-per cheque"
+    ],
+    [
+     "Note: Issuance of the Bank's No Objection /Permission is subject to recover of above charges from the Customer.",
+     ""
+    ],
+    [
+     "24.2 INWARD",
+     ""
+    ],
+    [
+     "24.2.1 Home Remittance",
+     "No Charges (Zero Tariff)"
+    ],
+    [
+     "24.2.2 Others.",
+     "Nil, if proceeds are credited to an account with the drawee bank. In other case a flat charges of Rs.10/"
+    ],
+    [
+     "24.2.3 Service Charges on payment of Inward Foreign Drafts/Foreign Mail Transfers where payment is made to beneficiaries after payment cover is received to our Foreign Currency Account. These charges are to be recovered only when T.T buying rate is applied.",
+     "@ Paisas 15 per Rs.100 /- Minimum Rs.200/-"
+    ],
+    [
+     "24.2.4 Commission/Handling Charges on Deposits of Currency notes for the credit of Foreign Currency Accounts.",
+     "Nil, if no remittance effected within 10 days of the date of deposit, otherwise remittance charges as per schedule (21.2.2)"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

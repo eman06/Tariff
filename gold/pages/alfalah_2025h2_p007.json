@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill missed the '5. Issuance, Retrieval…' row and moved the end of the Page 43 text into the SnaPack cell.",
  "tables": [
   {
    "rows": [
@@ -65,6 +65,11 @@
      ""
     ],
     [
+     "",
+     "5. Issuance, Retrieval, etc. of Statements/Certificates/Documents",
+     ""
+    ],
+    [
      "Page 39",
      "5.h) ix)FCY Savings Accounts. (account opening balance USD 100/EUR 100/GBP 100/ JPY 5,000/CNY 1,000/AED 500 )",
      "NIL"
@@ -77,12 +82,12 @@
     [
      "",
      "",
-     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for"
+     "Encashment within 1-Month Profit will be paid as per FCY savings rate* of corresponding currency tier wise. *Rate to be applied will be either at the time of booking or the prevailing rate, whichever is lower Encashment After 1-Month Profit will be paid at the nearest prevailing completed tenor rate* of Branch FCY Term Deposit applied for the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower"
     ],
     [
      "Page 44",
      "17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee Internet Banking",
-     "Free Free Free the completed period. *Rate to be applied will be either the nearest completed tenor at the time of booking or the prevailing nearest completed tenor rate, whichever is lower"
+     "Free Free Free"
     ],
     [
      "",
@@ -101,5 +106,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

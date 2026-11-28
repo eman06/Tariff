@@ -4,7 +4,101 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no parser prefill. English table transcribed in full; the mirrored Urdu table is not transcribed (extended feature X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "3.2 Issuance of Duplicate Call Deposit Receipt",
+     ""
+    ],
+    [
+     "3.2.1 For Account holder",
+     "Rs. 700/-"
+    ],
+    [
+     "3.2.2 For Non Account holder",
+     "Rs. 600/-"
+    ],
+    [
+     "3.3 Cancellation of Call Deposit Receipt (For A/c Holder Only)",
+     "Rs. 400/-"
+    ],
+    [
+     "4 INLAND LETTERS OF CREDIT",
+     ""
+    ],
+    [
+     "4.1 Opening of L/C",
+     "Upto Rs.50 (M) 0.40% Upto Rs.75(M) 0.35% Upto Rs.100(M) Upto 0.4 % SUB Qtr 0.30 % Above 100 (M) UPTO 0.20% Sub Qtr 0.10 % Upto Minimum Pkr 1800/-"
+    ],
+    [
+     "4.2 Amendment Charges",
+     "Without increase in amount or extension in period of shipment Rs.1500/- (Flat) UPTO PKR 1500/- + Commission as per 4.1"
+    ],
+    [
+     "4.3 Advising/Amendment/Confirmation",
+     ""
+    ],
+    [
+     "Above Rs.500(M)",
+     "Same as applicable in case of Export L/Cs Rs.1000/- (Flat)."
+    ],
+    [
+     "Note Charges negotiable on case to case basis under approval of Business Group Head.",
+     ""
+    ],
+    [
+     "4.4 Inland L/C cancellation charges",
+     "UPTO PKR 2000/- + SWIFT Charges"
+    ],
+    [
+     "4.5 Discrepancy Charges in Inland L/C Documents",
+     ""
+    ],
+    [
+     "i Discrepancy Charges",
+     "UPTO PKR 1200/-"
+    ],
+    [
+     "5 BILLS*",
+     ""
+    ],
+    [
+     "5.1 Collection",
+     ""
+    ],
+    [
+     "5.1.1 Documentary Bills",
+     "0.40% Minimum Rs.600/- plus postage/courier charges."
+    ],
+    [
+     "5.1.2 Clean (including cheques/ dividend warrants / bank drafts etc)",
+     "0.25% Minimum Rs.150/- plus postage/courier charges as mentioned above ,Maximum Rs10,000/-"
+    ],
+    [
+     "Note No commission should be charged on out station cheques, drawn on places where there is an office of the bank, which are received from Government Departments for credit to Government Account. This waiver does not apply to outstation cheques tendered by the PUBLIC in payment of Government dues upon which the Bank’s usual charges should be levied.",
+     ""
+    ],
+    [
+     "Note As per Zakat & Ushr Ordinance 1980, (Amended in 1997) banking services and services connected with the assessment collection or disbursement of Zakat & Ushr realizable on compulsory basis under this ordinance are to be rendered free of charge. Hence no collection charges shall be recovered on cheques drawn on Central Zakat Fund for crediting to account of their beneficiary.",
+     ""
+    ],
+    [
+     "5.1.3 For NBP own cheques/ DD/PO",
+     "0.15% Minimum Rs.100/- plus applicable postage/courier. Maximum Rs5,000/-"
+    ],
+    [
+     "5.1.4 Purchase of Bills, cheques etc.",
+     ""
+    ],
+    [
+     "(i) Documentary Bills other than those drawn against Letters of Credit",
+     "0.40% Minimum Rs. 400/- plus applicable postage/courier charges"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

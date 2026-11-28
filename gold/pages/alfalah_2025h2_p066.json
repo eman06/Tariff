@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill matches the printed table.",
  "tables": [
   {
    "rows": [
@@ -71,5 +71,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

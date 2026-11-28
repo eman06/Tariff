@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Prefill matches the ruled membership-criteria table, including the merged salaried-customers cell.",
  "tables": [
   {
    "rows": [
@@ -46,5 +46,6 @@
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

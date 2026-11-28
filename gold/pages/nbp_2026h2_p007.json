@@ -4,7 +4,280 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
- "tables": []
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Scanned bilingual page; no parser prefill. English main table and slab table transcribed in full (numbering merged into labels, rule 6); Urdu slab table numbers transcribed; the Urdu main table is not transcribed (extended feature X3).",
+ "tables": [
+  {
+   "rows": [
+    [
+     "Note: “FED/Provincial Sales Tax will be applicable on all charges except where actual expense is charged to customers (e.g., Courier charges, lawyer fee, etc.).”",
+     ""
+    ],
+    [
+     "1.0 REMITTANCES",
+     ""
+    ],
+    [
+     "1(a) Banker’s Cheque",
+     ""
+    ],
+    [
+     "(i) Issuance of Bankers Cheque (only for Account Holders)",
+     ""
+    ],
+    [
+     "For Account holders only",
+     "Flat Rs. 550/-"
+    ],
+    [
+     "(ii) Duplicate Banker’s Cheque",
+     ""
+    ],
+    [
+     "For Account holders only",
+     "Rs. 750/-"
+    ],
+    [
+     "(iii) Cancellation of Banker’s Cheque (BC)",
+     ""
+    ],
+    [
+     "For Account holders only",
+     "Rs. 450/-"
+    ],
+    [
+     "(iv) For Students depositing fees/dues of Educational Institutions HEC/Board etc",
+     "0.50% of fees dues or Rs. 25/- per instrument which ever is less"
+    ],
+    [
+     "(v) Issuance of T.T. For Scheduled Bank / Financial Institutions -",
+     "0.04%"
+    ],
+    [
+     "1(b) Demand Draft",
+     ""
+    ],
+    [
+     "(i) Issuance of Draft Discontinued & Replaced with Banker’s Cheque.",
+     ""
+    ],
+    [
+     "(ii) Cancellation of Draft",
+     ""
+    ],
+    [
+     "For Account holder",
+     "Rs.300/- (Flat)"
+    ],
+    [
+     "For Non-Account holder",
+     "Rs.500/- (Flat)"
+    ],
+    [
+     "1(c) Inter Branch Transaction",
+     "Electronic Fund Transfer"
+    ],
+    [
+     "(i) Fund Transfer Via Counter",
+     "Free For Six Months"
+    ],
+    [
+     "(ii) Cash Transaction Via Counter",
+     "Free For Six Months"
+    ],
+    [
+     "(iii) Statement of Account",
+     "Rs.35/- + Courier Charges"
+    ],
+    [
+     "Note No IBT charges are applicable on any transaction (Deposit, Transfer, withdrawal, IBT, DD/PO/Bankers cheque issuance) where originating or beneficiary account is of ARMY personnel(JCO, Soldier, NCB, NCE, Civilian, paid out of defense estimates and officers) as per NBP Head Office Circular letter No. CRBG/OPG/PAATMP/6587 dated 17.08.2017.",
+     ""
+    ],
+    [
+     "(iv) Account to CNIC fund transfer (Bank to unbanked)",
+     ""
+    ],
+    [
+     "2.0 Payorder",
+     ""
+    ],
+    [
+     "2.1 Issuance of Payorder",
+     "DISCONTINUED"
+    ],
+    [
+     "2.2 Cancellation of Payorder",
+     ""
+    ],
+    [
+     "(i) For Account holder",
+     "Rs.450/-"
+    ],
+    [
+     "(ii) For Non-Account holder",
+     "Rs.480/-"
+    ],
+    [
+     "3.0 CALL DEPOSIT RECEIPT",
+     ""
+    ],
+    [
+     "3.1 Issuance of Call Deposit Receipt",
+     ""
+    ],
+    [
+     "3.1.1 For Account holder",
+     "Rs.350/-"
+    ],
+    [
+     "3.1.2 For Non-Account holder",
+     "Rs.600/-"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "Slab Start",
+     "Salab End",
+     "Total Service Charges (inclusive of all Taxes)"
+    ],
+    [
+     "1",
+     "1,000",
+     "44.00"
+    ],
+    [
+     "1,001",
+     "2,500",
+     "88.00"
+    ],
+    [
+     "2,501",
+     "4,000",
+     "132.00"
+    ],
+    [
+     "4,001",
+     "6,000",
+     "176.00"
+    ],
+    [
+     "6,001",
+     "8,000",
+     "220.00"
+    ],
+    [
+     "8,001",
+     "10,000",
+     "264.00"
+    ],
+    [
+     "10,001",
+     "13,000",
+     "308.00"
+    ],
+    [
+     "13,001",
+     "16,000",
+     "352.00"
+    ],
+    [
+     "16,001",
+     "20,000",
+     "418.00"
+    ],
+    [
+     "20,001",
+     "25,000",
+     "484.00"
+    ],
+    [
+     "25,001",
+     "30,000",
+     "552.00"
+    ],
+    [
+     "30,001",
+     "40,000",
+     "618.00"
+    ],
+    [
+     "40,001",
+     "50,000",
+     "684.00"
+    ]
+   ]
+  },
+  {
+   "rows": [
+    [
+     "44.00",
+     "1,000",
+     "1"
+    ],
+    [
+     "88.00",
+     "2,500",
+     "1,001"
+    ],
+    [
+     "132.00",
+     "4,000",
+     "2,501"
+    ],
+    [
+     "176.00",
+     "6,000",
+     "4,001"
+    ],
+    [
+     "220.00",
+     "8,000",
+     "6,001"
+    ],
+    [
+     "264.00",
+     "10,000",
+     "8,001"
+    ],
+    [
+     "308.00",
+     "13,000",
+     "10,001"
+    ],
+    [
+     "352.00",
+     "16,000",
+     "13,001"
+    ],
+    [
+     "418.00",
+     "20,000",
+     "16,001"
+    ],
+    [
+     "484.00",
+     "25,000",
+     "20,001"
+    ],
+    [
+     "552.00",
+     "30,000",
+     "25,001"
+    ],
+    [
+     "618.00",
+     "40,000",
+     "30,001"
+    ],
+    [
+     "684.00",
+     "50,000",
+     "40,001"
+    ]
+   ]
+  }
+ ],
+ "draft": true
 }

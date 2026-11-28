@@ -25,3 +25,4 @@ dashboard/tsconfig.tsbuildinfo
 .env
 .env.*
 !.env.example
+gold/review.html

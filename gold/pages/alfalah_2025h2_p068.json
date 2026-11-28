@@ -4,8 +4,8 @@
  "split": "test",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Eligibility grid has no horizontal rules: one row per line item (rule 4). The boxed waiver list below is a single-column list, not a table.",
  "tables": [
   {
    "rows": [
@@ -14,10 +14,23 @@
      "Minimum Threshold"
     ],
     [
-     "Current Account Savings Account Combination 1: Current Account & Bancassurance Combination 2: Assets Under Management (AUM)",
-     "PKR 3 Million, or PKR 7 Million, or PKR 2 Million Current Account & PKR 1 Million Bancassurance, or PKR 10 Million AUM* including at least PKR 2 Million in Current Account"
+     "Current Account",
+     "PKR 3 Million, or"
+    ],
+    [
+     "Savings Account",
+     "PKR 7 Million, or"
+    ],
+    [
+     "Combination 1: Current Account & Bancassurance",
+     "PKR 2 Million Current Account & PKR 1 Million Bancassurance, or"
+    ],
+    [
+     "Combination 2: Assets Under Management (AUM)",
+     "PKR 10 Million AUM* including at least PKR 2 Million in Current Account"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }
