@@ -71,9 +71,9 @@ def test_upcoming_changes_list_is_announced_but_never_a_source():
     vs = load_versions()
     got = valid_slices(vs, "meezan_soc", _iv("2025-12-01", "2025-12-31"))
     assert _plain(got) == [("2025-12-01", "2025-12-31", ["meezan_2025h2"])]
-    assert got[0].upcoming == ["meezan_2027h1_changes"]
+    assert got[0].upcoming == ["meezan_2027h1", "meezan_2027h1_changes"]
     in_force = valid_slices(vs, "meezan_soc", _iv("2027-02-01", "2027-02-28"))
-    assert _plain(in_force) == [("2027-02-01", "2027-02-28", [])] and in_force[0].upcoming == []
+    assert _plain(in_force) == [("2027-02-01", "2027-02-28", ["meezan_2027h1"])] and in_force[0].upcoming == []
 
 
 def test_two_bases_claiming_the_same_dates_conflict():
@@ -89,7 +89,7 @@ def test_load_versions_reads_periods_and_links_addenda_to_their_base():
     vs = {v.doc_id: v for v in load_versions()}
     feb = vs["alfalah_2025h1_add_feb"]
     assert (feb.kind, feb.effective_from, feb.effective_to) == ("addendum", date(2025, 2, 1), date(2025, 6, 30))
-    assert feb.base_doc_id is None          # the Jan-Jun 2025 base is not in the manifest
+    assert feb.base_doc_id == "alfalah_2025h1"
     assert vs["meezan_2027h1_changes"].kind == "changes_list" and vs["meezan_2027h1_changes"].status == "upcoming"
     manifest = {"documents": [
         {"id": "alfalah_2025h1", "bank": "Bank Alfalah", "family": "alfalah_soc", "kind": "base",

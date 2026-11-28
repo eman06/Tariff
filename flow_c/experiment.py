@@ -24,7 +24,6 @@ Error attribution (applied by report_c.py to every wrong pipeline answer, first 
 from __future__ import annotations
 
 import argparse
-import inspect
 import json
 import time
 from datetime import date, datetime, timezone
@@ -155,17 +154,12 @@ def diagnose(q: QAQuestion, condition: str, cells: dict, changes: list, retrieve
 
 
 def _ask(pipeline, q: QAQuestion, condition: str, backend: str, seed: int, source: str) -> tuple[Answer, Optional[list[str]]]:
-    """pipeline.ask is the agreed interface. If the pipeline also offers ask_traced (Answer, hits), use it so
-    E4 and E5 can be separated."""
-    kw = dict(question=q.question, condition=condition, today=q.today, family=q.family, backend=backend,
-              seed=seed, source=source)
-    traced = getattr(pipeline, "ask_traced", None)
-    if traced is not None:
-        a, hits = traced(**kw)
-        return a, [h.cell.cell_id for h in hits]
-    if "temperature" in inspect.signature(pipeline.ask).parameters:
-        kw["temperature"] = TEMPERATURE
-    return pipeline.ask(**kw), None
+    """pipeline.ask fills `trace["hits"]` with the retrieved cells, so E4 and E5 can be separated."""
+    trace: dict = {}
+    a = pipeline.ask(question=q.question, condition=condition, today=q.today, family=q.family, backend=backend,
+                     seed=seed, source=source, trace=trace)
+    hits = trace.get("hits")
+    return a, None if hits is None else [h["cell_id"] for h in hits]
 
 
 def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out: Path = RUNS) -> list[Path]:
