@@ -1,0 +1,9 @@
+# API + worker (Flow A endpoints). Docling is in requirements.txt and installed in the image.
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlmodel==0.0.24
+python-multipart==0.0.20
+celery[redis]==5.5.2
+pyjwt==2.10.1
+httpx==0.28.1
+psycopg[binary]==3.2.9

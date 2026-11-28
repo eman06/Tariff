@@ -62,7 +62,7 @@ class VPage(BaseModel):
     tables: list[VTable]
 
 
-def _load_env() -> None:
+def load_env() -> None:
     env = ROOT / ".env"
     if env.exists():
         for line in env.read_text(encoding="utf-8").splitlines():
@@ -109,6 +109,32 @@ def vtable_to_table(doc_id: str, page: int, k: int, vt: VTable) -> Table:
                  header_rows=vt.header_rows, cells=_with_values(cells))
 
 
+def apply_fallback(base: CanonicalDocument, pdf: Path, flagged: list[int], key: str, log: Path) -> CanonicalDocument:
+    """Replace the tables on flagged pages with the model's transcription; log every call."""
+    done: dict[int, list[Table]] = {}
+    t0 = time.perf_counter()
+    with pymupdf.open(pdf) as d, log.open("w", encoding="utf-8") as lg:
+        for pg in flagged:
+            png = d[pg - 1].get_pixmap(dpi=DPI).tobytes("png")
+            try:
+                vp, meta = call_gemini(png, key)
+            except RuntimeError as e:
+                lg.write(json.dumps({"page": pg, "error": str(e)}) + "
+")
+                print(f"  p{pg}: FAILED ({e}); keeping Docling's tables")
+                continue
+            done[pg] = [vtable_to_table(base.doc_id, pg, k, vt) for k, vt in enumerate(vp.tables)]
+            lg.write(json.dumps({"page": pg, "tables": len(vp.tables), **meta}) + "
+")
+            print(f"  p{pg}: {len(vp.tables)} tables  {meta['seconds']}s  ${meta['cost_usd']}")
+    tables = [t for t in base.tables if t.page not in done] + [t for ts in done.values() for t in ts]
+    out = CanonicalDocument(doc_id=base.doc_id, parser="docling_vlm",
+                            parser_version=f"{base.parser} {base.parser_version} + {MODEL}",
+                            n_pages=base.n_pages, tables=sorted(tables, key=lambda t: (t.page, t.table_id)),
+                            seconds=round(base.seconds + time.perf_counter() - t0, 3))
+    return canonicalise(out, pdf)
+
+
 def run(doc_id: str, key: str | None, dry_run: bool) -> None:
     base_file = CANON / f"{doc_id}.docling.json"
     pages_file = CANON / f"{doc_id}.pages.json"
@@ -121,26 +147,7 @@ def run(doc_id: str, key: str | None, dry_run: bool) -> None:
         return
     if not key:
         raise SystemExit("GEMINI_API_KEY is not set (put it in .env; never commit it)")
-    log = CANON / f"{doc_id}.docling_vlm.calls.jsonl"
-    done: dict[int, list[Table]] = {}
-    t0 = time.perf_counter()
-    with pymupdf.open(RAW / f"{doc_id}.pdf") as d, log.open("w", encoding="utf-8") as lg:
-        for pg in flagged:
-            png = d[pg - 1].get_pixmap(dpi=DPI).tobytes("png")
-            try:
-                vp, meta = call_gemini(png, key)
-            except RuntimeError as e:
-                lg.write(json.dumps({"page": pg, "error": str(e)}) + "\n")
-                print(f"  p{pg}: FAILED ({e}); keeping Docling's tables")
-                continue
-            done[pg] = [vtable_to_table(doc_id, pg, k, vt) for k, vt in enumerate(vp.tables)]
-            lg.write(json.dumps({"page": pg, "tables": len(vp.tables), **meta}) + "\n")
-            print(f"  p{pg}: {len(vp.tables)} tables  {meta['seconds']}s  ${meta['cost_usd']}")
-    tables = [t for t in base.tables if t.page not in done] + [t for ts in done.values() for t in ts]
-    out = CanonicalDocument(doc_id=doc_id, parser="docling_vlm", parser_version=f"docling {base.parser_version} + {MODEL}",
-                            n_pages=base.n_pages, tables=sorted(tables, key=lambda t: (t.page, t.table_id)),
-                            seconds=round(base.seconds + time.perf_counter() - t0, 3))
-    out = canonicalise(out, RAW / f"{doc_id}.pdf")
+    out = apply_fallback(base, RAW / f"{doc_id}.pdf", flagged, key, CANON / f"{doc_id}.docling_vlm.calls.jsonl")
     (CANON / f"{doc_id}.docling_vlm.json").write_text(out.model_dump_json(indent=1), encoding="utf-8")
 
 
@@ -149,7 +156,7 @@ def main() -> None:
     ap.add_argument("--docs", nargs="+", required=True)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
-    _load_env()
+    load_env()
     for doc in args.docs:
         run(doc, os.environ.get("GEMINI_API_KEY"), args.dry_run)
 

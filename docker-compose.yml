@@ -1,0 +1,28 @@
+# Local stack: API + Celery worker + Redis. Database and storage default to SQLite and a
+# shared volume; set DATABASE_URL / SUPABASE_* in .env to use Supabase instead.
+#   docker compose up --build       → API on http://localhost:8000/docs
+services:
+  redis:
+    image: redis:7.4-alpine
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    env_file: [.env]
+    environment:
+      CELERY_BROKER_URL: redis://redis:6379/0
+      STORAGE_DIR: /data/store
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
+    volumes: [appdata:/data]
+    ports: ["8000:8000"]
+    depends_on: [redis]
+  worker:
+    build: { context: ., dockerfile: api/Dockerfile }
+    command: celery -A api.worker worker --loglevel=info --concurrency=1
+    env_file: [.env]
+    environment:
+      CELERY_BROKER_URL: redis://redis:6379/0
+      STORAGE_DIR: /data/store
+      DATABASE_URL: ${DATABASE_URL:-sqlite:////data/app.db}
+    volumes: [appdata:/data]
+    depends_on: [redis]
+volumes:
+  appdata:
