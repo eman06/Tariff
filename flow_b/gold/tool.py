@@ -279,11 +279,13 @@ def cmd_apply_review(a) -> None:
         ai = re.search(r"^AI: align `([^`]*)` · changes `([^`]*)`", b, re.M)
         al = re.search(r"^- align: `([^`]*)`", b, re.M)
         ch = re.search(r"^- changes: `([^`]*)`", b, re.M)
+        src = re.search(r"^- source: (\S+)", b, re.M)
         if not (m and ai and al and ch):
             errors.append(f"cannot read block: {b[:60]!r}")
             continue
         by_pair.setdefault(m.group(1), {})[int(m.group(2))] = {
-            "ai": (ai.group(1), ai.group(2)), "you": (al.group(1), ch.group(1))}
+            "ai": (ai.group(1), ai.group(2)), "you": (al.group(1), ch.group(1)),
+            "ai_guess": bool(src and src.group(1) == "ai-best-guess")}
     edited, writes = 0, []
     for pid, rows in by_pair.items():
         p = _pair(pid)
@@ -298,7 +300,8 @@ def cmd_apply_review(a) -> None:
             if r is None:
                 errors.append(f"{pid} #{k}: missing in review file")
                 continue
-            edited += r["ai"] != r["you"]
+            changed = r["ai"] != r["you"] and not r["ai_guess"]
+            edited += changed
             try:
                 lab = _parse_align(r["you"][0], it)
                 groups = {} if lab["unsure"] else _change_groups(r["you"][1], it, lab["partners"])
@@ -307,7 +310,8 @@ def cmd_apply_review(a) -> None:
                 continue
             it.update(lab)
             it["ai_prelabel"] = {"align": r["ai"][0], "changes": r["ai"][1]}
-            it["edited"] = r["ai"] != r["you"]
+            it["edited"] = changed
+            it["ai_best_guess"] = r["ai_guess"]  # first marked unsure; label is the AI's guess, not checked
             if lab["unsure"] or lab["label"] is None:
                 continue
             if lab["label"] in ("removed", "added"):
@@ -327,7 +331,7 @@ def cmd_apply_review(a) -> None:
                     c["old"] = ro.values.get(col) if ro and col else None
                     c["new"] = rn.values.get(col) if rn and col else None
                 units.append({"old": o, "new": n, "align_label": lab["label"], "changes": chs,
-                              "from_item": k, "edited": it["edited"]})
+                              "from_item": k, "edited": it["edited"], "ai_best_guess": r["ai_guess"]})
         writes.append((fa, g, _f(pid, "change"), {"pair": pid, "split": p["split"], "labeller": a.who,
                                                    "method": g["method"], "items": units}))
     if errors:
@@ -345,7 +349,7 @@ def cmd_apply_review(a) -> None:
 def cmd_second(a) -> None:
     rng = random.Random(a.seed)
     src = _load(_f(a.pair, "align"))
-    blind = ("ai_prelabel", "edited")
+    blind = ("ai_prelabel", "edited", "ai_best_guess")
     items = [{**{k: v for k, v in it.items() if k not in blind}, "label": None, "partners": [], "unsure": False,
               "bad_extraction": False, "comment": ""} for it in src["items"]]
     k = max(1, round(0.2 * len(items)))

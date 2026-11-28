@@ -10,7 +10,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 1,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p15:x0:r30",
@@ -27,7 +28,8 @@
     }
    ],
    "from_item": 2,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r41",
@@ -35,7 +37,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 3,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p8:t0:r34",
@@ -43,7 +46,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 4,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p11:t0:r8",
@@ -51,7 +55,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 5,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r17",
@@ -59,7 +64,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 6,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r33",
@@ -67,7 +73,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 7,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p14:t0:r1",
@@ -75,7 +82,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 8,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r28",
@@ -83,7 +91,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 9,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r55",
@@ -91,7 +100,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 10,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p12:t0:r6",
@@ -99,7 +109,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 11,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r2",
@@ -107,7 +118,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 12,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p18:x0:r20",
@@ -124,7 +136,8 @@
     }
    ],
    "from_item": 13,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p11:t0:r3",
@@ -132,7 +145,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 14,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r4",
@@ -140,7 +154,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 15,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r7",
@@ -148,7 +163,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 16,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r52",
@@ -156,7 +172,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 17,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r15",
@@ -164,7 +181,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 18,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p20:x0:r15",
@@ -172,7 +190,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 19,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r7",
@@ -180,7 +199,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 20,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r40",
@@ -188,7 +208,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 21,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r55",
@@ -196,7 +217,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 22,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r1",
@@ -213,7 +235,8 @@
     }
    ],
    "from_item": 23,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r47",
@@ -221,7 +244,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 24,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p15:x0:r11",
@@ -246,7 +270,8 @@
     }
    ],
    "from_item": 25,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p19:t0:r1",
@@ -254,7 +279,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 26,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p8:t0:r24",
@@ -262,7 +288,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 27,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p8:t0:r23",
@@ -270,7 +297,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 28,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r10",
@@ -278,7 +306,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 29,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r52",
@@ -286,7 +315,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 30,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p7:t0:r56",
@@ -294,7 +324,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 31,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r42",
@@ -302,7 +333,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 32,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p11:t0:r9",
@@ -310,7 +342,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 33,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p19:t0:r0",
@@ -318,7 +351,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 34,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r29",
@@ -326,7 +360,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 35,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p9:x0:r31",
@@ -351,7 +386,8 @@
     }
    ],
    "from_item": 36,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p10:x0:r5",
@@ -359,7 +395,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 37,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p21:t0:r1",
@@ -367,7 +404,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 38,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p6:x0:r9",
@@ -375,7 +413,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 39,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p20:x0:r3",
@@ -383,7 +422,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 40,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p18:x0:r5",
@@ -391,7 +431,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 41,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p8:t0:r58",
@@ -399,7 +440,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 42,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p8:t0:r17",
@@ -407,7 +449,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 43,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r23",
@@ -415,7 +458,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 44,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p6:x0:r4",
@@ -432,7 +476,8 @@
     }
    ],
    "from_item": 45,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": null,
@@ -449,7 +494,8 @@
     }
    ],
    "from_item": 46,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r25",
@@ -457,7 +503,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 47,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p4:t0:r32",
@@ -465,7 +512,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 48,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p13:t0:r20",
@@ -482,7 +530,8 @@
     }
    ],
    "from_item": 49,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "meezan_2026h2:p19:t1:r2",
@@ -490,7 +539,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 50,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ]
 }

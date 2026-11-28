@@ -93,3 +93,7 @@ At least 300 gold row pairs over the pairs, and at least 150 gold changes. Sprea
   `edited` flag. The pipeline's own models (rules, Qwen3-8B, Gemini) were never shown. Second-labeller copies are blind:
   no AI answer and no first label. Threat: anchoring on the AI answer can inflate agreement with it; the edit rate and the
   blind kappa are reported.
+- 2026-11-29: of the 41 items the AI had marked unsure, 34 were given the AI's best guess at the labeller's request
+  (found by searching the whole other document where the right row was not among the candidates). These were not checked
+  against the PDF; they carry `ai_best_guess: true` and should be reported separately or excluded in a robustness check.
+  7 unreadable NBP fragments stay unsure and are excluded from scoring.

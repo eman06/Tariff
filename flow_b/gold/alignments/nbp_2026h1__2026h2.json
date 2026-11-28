@@ -57,7 +57,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -107,7 +108,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -157,7 +159,8 @@
     "align": "5",
     "changes": "row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -207,7 +210,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -257,7 +261,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -307,7 +312,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -357,7 +363,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -396,16 +403,19 @@
      "text": "July to December 2026 › 5.5 | c0: 光生"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p14:t1:r4"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -453,7 +463,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -503,7 +514,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -553,7 +565,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -603,7 +616,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -651,7 +665,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -699,7 +714,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -738,16 +754,19 @@
      "text": "July to December 2026 › E | c3: | 5.2"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p14:t1:r12"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -786,16 +805,19 @@
      "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › #300/= — _ \" SF 3 Ele] Sl id LL Ale el | c2: 23.5.2"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p26:t0:r3"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -845,7 +867,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -895,7 +918,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -945,7 +969,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -984,16 +1009,19 @@
      "text": "July to December 2026 › : Zap iy il — (a) | c0: 00=0.40%"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p14:t0:r15"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1043,7 +1071,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1094,7 +1123,8 @@
     "align": "s 2,5?",
     "changes": "row_split N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1144,7 +1174,8 @@
     "align": "3",
     "changes": "none ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1194,7 +1225,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1233,16 +1265,19 @@
      "text": "July to December 2026 › 8 | c2: 4"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p16:t0:r6"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1290,7 +1325,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1338,7 +1374,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1388,7 +1425,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1438,7 +1476,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1486,7 +1525,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1525,16 +1565,19 @@
      "text": "July to December 2026 › 351 — 5 a flan | c2: 17.3"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p32:t0:r10"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1584,7 +1627,8 @@
     "align": "6",
     "changes": "row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1623,16 +1667,19 @@
      "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.2 | Delivery Charges › If a godown keeper is not posted Conveyance Charges will be recovered. | july to december 2026#2: Actual."
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p12:t1:r5"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1671,16 +1718,19 @@
      "text": "July to December 2026 › 623.6.2 › AEs EEA Tr FAAS — 24.1.2 | c0: us$ 1000/=us$ 1%@ us $ 5/=265"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p17:t1:r7"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -1730,7 +1780,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1769,16 +1820,19 @@
      "text": "DOMESTIC BANKING › ..§;P | 3: 1 | id: 2"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p19:t0:r1"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -1828,7 +1882,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1879,7 +1934,8 @@
     "align": "g 5,1",
     "changes": "5: row_merge N | 1: row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1918,16 +1974,19 @@
      "text": "January to June 2026 › Account closing charges | c0: 17.14 | c2: Nil"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p5:t1:r14"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -1966,16 +2025,19 @@
      "text": "January to June 2026 › 25 MISCELLANEOUS CHARGES › 25.6 — Issuance of proceeds certificate beyond one Year. | c2: Rs.500/ (Flat) per certificate."
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p20:t1:r20"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2014,16 +2076,19 @@
      "text": "January to June 2026 › .. 6° | c2: 25"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p29:t1:r16"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2071,7 +2136,8 @@
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2121,7 +2187,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2160,16 +2227,19 @@
      "text": "DOMESTIC BANKING › ~fE'(3<'< | 2: 9 | iii: 12.3"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p4:t0:r29"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2219,7 +2289,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2258,16 +2329,19 @@
      "text": "January to June 2026 › >~.J'=1 | c2: 5.5"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p22:t0:r8"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2317,7 +2391,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2356,16 +2431,19 @@
      "text": "DOMESTIC BANKING › __,#\"¥a4¢L7¢53é¢-.&f/,f&q | 3: 15 | hj: 17.35"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p5:t1:r31"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2404,16 +2482,19 @@
      "text": "DOMESTIC BANKING › £/JWf | 3: 2 | id: 4"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p4:t0:r25"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2463,7 +2544,8 @@
     "align": "4?",
     "changes": "none ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",

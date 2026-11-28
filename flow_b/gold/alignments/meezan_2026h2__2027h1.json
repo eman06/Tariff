@@ -57,7 +57,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -107,7 +108,8 @@
     "align": "6",
     "changes": "footnote_change A"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -157,7 +159,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -207,7 +210,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -257,7 +261,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -307,7 +312,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -357,7 +363,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -407,7 +414,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -457,7 +465,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -507,7 +516,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -557,7 +567,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -607,7 +618,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -657,7 +669,8 @@
     "align": "1?",
     "changes": "cell_edit V charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -707,7 +720,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -757,7 +771,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -807,7 +822,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -857,7 +873,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -907,7 +924,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -957,7 +975,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1007,7 +1026,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1057,7 +1077,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1107,7 +1128,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1155,7 +1177,8 @@
     "align": "r",
     "changes": "row_remove A"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1205,7 +1228,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1255,7 +1279,8 @@
     "align": "5",
     "changes": "cell_edit V charge; row_add A charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1305,7 +1330,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1355,7 +1381,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1405,7 +1432,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1455,7 +1483,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1505,7 +1534,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1555,7 +1585,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1605,7 +1636,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1655,7 +1687,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1705,7 +1738,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1755,7 +1789,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1805,7 +1840,8 @@
     "align": "4",
     "changes": "cell_edit V charge; row_move N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1855,7 +1891,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1905,7 +1942,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1955,7 +1993,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2005,7 +2044,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2055,7 +2095,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2105,7 +2146,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2155,7 +2197,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2205,7 +2248,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2255,7 +2299,8 @@
     "align": "1",
     "changes": "cell_edit V charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2303,7 +2348,8 @@
     "align": "a",
     "changes": "row_add A"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2353,7 +2399,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2403,7 +2450,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2453,7 +2501,8 @@
     "align": "4?",
     "changes": "row_rename N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2503,7 +2552,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",

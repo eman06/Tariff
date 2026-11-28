@@ -10,7 +10,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 1,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p27:t0:r10",
@@ -18,7 +19,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 2,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p46:t0:r5",
@@ -26,7 +28,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 3,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p64:x0:r43",
@@ -43,7 +46,8 @@
     }
    ],
    "from_item": 4,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p16:t0:r2",
@@ -51,7 +55,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 5,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p18:t0:r16",
@@ -68,7 +73,8 @@
     }
    ],
    "from_item": 6,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p59:t0:r15",
@@ -76,7 +82,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 7,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p20:t0:r27",
@@ -84,7 +91,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 8,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p44:t0:r1",
@@ -117,7 +125,8 @@
     }
    ],
    "from_item": 9,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p61:t0:r4",
@@ -125,7 +134,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 10,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p17:t0:r22",
@@ -133,7 +143,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 11,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p56:t0:r1",
@@ -141,7 +152,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 12,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p30:t0:r5",
@@ -149,7 +161,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 13,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p15:t0:r18",
@@ -157,7 +170,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 14,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p20:t0:r12",
@@ -165,7 +179,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 15,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p49:t0:r5",
@@ -173,7 +188,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 16,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p48:t0:r1",
@@ -181,7 +197,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 17,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p18:t0:r13",
@@ -189,7 +206,17 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 18,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p33:t0:r19",
+   "new": "alfalah_2026h1:p39:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 19,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p20:t0:r2",
@@ -197,7 +224,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 20,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p60:t0:r1",
@@ -205,7 +233,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 21,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p48:t0:r7",
@@ -213,7 +242,17 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 22,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p17:t0:r23",
+   "new": "alfalah_2026h1:p20:t0:r0",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 23,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p60:t0:r7",
@@ -221,7 +260,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 24,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p25:t0:r13",
@@ -240,7 +280,35 @@
     }
    ],
    "from_item": 25,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p31:t0:r6",
+   "new": null,
+   "align_label": "removed",
+   "changes": [
+    {
+     "operation": "row_remove",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 26,
+   "edited": false,
+   "ai_best_guess": true
+  },
+  {
+   "old": "alfalah_2025h2:p64:x0:r21",
+   "new": "alfalah_2026h1:p67:t0:r12",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 27,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p64:x0:r15",
@@ -248,7 +316,17 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 28,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p17:t0:r5",
+   "new": "alfalah_2026h1:p20:t0:r0",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 29,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p61:t0:r16",
@@ -256,7 +334,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 30,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p61:t0:r8",
@@ -264,7 +343,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 31,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p46:t0:r7",
@@ -281,7 +361,8 @@
     }
    ],
    "from_item": 32,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p16:t0:r3",
@@ -289,7 +370,44 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 33,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p31:t0:r4",
+   "new": "alfalah_2026h1:p29:t0:r13",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "c1",
+     "old": "For Bullet (STF) & EMI (Term Loans): 0.1% per day of the overdue installment amount For RF Limit: Rs. 200/- per day after 15 days of becoming due",
+     "new": null
+    }
+   ],
+   "from_item": 34,
+   "edited": false,
+   "ai_best_guess": true
+  },
+  {
+   "old": "alfalah_2025h2:p59:t0:r15",
+   "new": "alfalah_2026h1:p65:t0:r16",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 35,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": null,
@@ -306,7 +424,8 @@
     }
    ],
    "from_item": 36,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p66:t0:r10",
@@ -314,7 +433,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 37,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p63:t0:r22",
@@ -322,7 +442,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 38,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": null,
@@ -339,7 +460,8 @@
     }
    ],
    "from_item": 39,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p37:t0:r26",
@@ -347,7 +469,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 40,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p66:t0:r3",
@@ -355,7 +478,17 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 41,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p38:t0:r3",
+   "new": "alfalah_2026h1:p41:t0:r11.0",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 42,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p68:t0:r1",
@@ -372,7 +505,8 @@
     }
    ],
    "from_item": 43,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p30:t0:r6",
@@ -391,7 +525,8 @@
     }
    ],
    "from_item": 44,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p62:t0:r10",
@@ -399,7 +534,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 45,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p25:t0:r14",
@@ -407,7 +543,8 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 46,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "old": "alfalah_2025h2:p59:t0:r11",
@@ -415,7 +552,26 @@
    "align_label": "matched",
    "changes": [],
    "from_item": 47,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
+  },
+  {
+   "old": null,
+   "new": "alfalah_2026h1:p26:t1:r0",
+   "align_label": "added",
+   "changes": [
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 48,
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "old": "alfalah_2025h2:p57:t0:r1",
@@ -456,7 +612,8 @@
     }
    ],
    "from_item": 49,
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ]
 }

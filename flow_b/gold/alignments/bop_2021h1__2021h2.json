@@ -57,7 +57,8 @@
     "align": "6",
     "changes": "row_move N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -96,16 +97,19 @@
      "text": "II- › Large | c3: Rs.8120/-"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p17:t0:r4"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -153,7 +157,8 @@
     "align": "r",
     "changes": "row_remove N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -203,7 +208,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -253,7 +259,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -303,7 +310,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -342,16 +350,19 @@
      "text": "Asaan Current Account › BOP Kissan Dost Current Account | c0: 8"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p28:t2:r6"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -401,7 +412,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -451,7 +463,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -501,7 +514,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -551,7 +565,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -601,7 +616,8 @@
     "align": "4",
     "changes": "row_move N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -651,7 +667,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -701,7 +718,8 @@
     "align": "3",
     "changes": "cell_edit C c3 ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -751,7 +769,8 @@
     "align": "2",
     "changes": "cell_edit C charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -801,7 +820,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -851,7 +871,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -901,7 +922,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -951,7 +973,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1001,7 +1024,8 @@
     "align": "1",
     "changes": "cell_edit V charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1051,7 +1075,8 @@
     "align": "1",
     "changes": "none ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1101,7 +1126,8 @@
     "align": "4?",
     "changes": "row_move N ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1151,7 +1177,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1190,16 +1217,19 @@
      "text": "II- › Classic Debit Master Card Free for Salary Accounts of Govt, Semi Govt, Corporate employees — Yes | c0: 1 | c3: Issuance & Renewal/Replacement PKR 900 per annum Supplementary @ PKR 550 per annum"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p27:t0:r9"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1249,7 +1279,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1299,7 +1330,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1349,7 +1381,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1399,7 +1432,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1449,7 +1483,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1499,7 +1534,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1549,7 +1585,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1588,16 +1625,19 @@
      "text": "II- › Account maintaining charges on CD A/Cs only where the Average Balance is below Rs.10,000/- during a month | c0: 19 | c3: i) Rs.50/- (inclusive of FED/PST) per month (except staff members, zakat committees, students, mustehqeen-e-zakat, salary A/cs of Govt/Semi Govt employees, Pensioner's account (only for salary/pension purpose) including widows/children of deceased employees eligible for family pension/benevolent fund grant etc. ii) All CD accounts opened by the TDR holders, exclusively for the purpose of crediting half year return, account opened for for the purpose of availing BOP con"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p18:t0:r16"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1647,7 +1687,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1697,7 +1738,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1747,7 +1789,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1797,7 +1840,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1847,7 +1891,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1897,7 +1942,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1947,7 +1993,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1997,7 +2044,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2047,7 +2095,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2097,7 +2146,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2147,7 +2197,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2197,7 +2248,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2247,7 +2299,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2286,16 +2339,19 @@
      "text": "II- › a) Reactivation of Dormant/Unclaimed Account within branch — Yes | c0: 1 | c3: FREE (FOR RELATION STRENGTHENING)"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p20:t0:r14"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2345,7 +2401,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2396,7 +2453,8 @@
     "align": "g 5,6",
     "changes": "6: row_merge N; cell_edit V charge | 5: row_merge N; cell_edit V charge"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2435,16 +2493,17 @@
      "text": "II- › G- BILLS › II — Purchase of Bills, Cheques etc. Documentary Bills other than those Drawn against Letters of Credit and Clean Bills/Trade Cheques — No Yes | c3: Markup rate 6 Months KIBOR + 5% with a minimum of Rs. 500/- (plus charges as applicable w.r.t. clearing /collection service used) or any other special rate approved by the relavant credit committee."
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
-   "unsure": true,
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2494,7 +2553,8 @@
     "align": "2",
     "changes": "row_move N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",

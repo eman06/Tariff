@@ -57,7 +57,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -107,7 +108,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -157,7 +159,8 @@
     "align": "2?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -207,7 +210,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -257,7 +261,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -307,7 +312,8 @@
     "align": "1",
     "changes": "cell_edit V c1 ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -357,7 +363,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -407,7 +414,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -457,7 +465,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -507,7 +516,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -557,7 +567,8 @@
     "align": "4",
     "changes": "row_move N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -607,7 +618,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -657,7 +669,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -707,7 +720,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -757,7 +771,8 @@
     "align": "3?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -807,7 +822,8 @@
     "align": "6?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -857,7 +873,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -907,7 +924,8 @@
     "align": "6?",
     "changes": "none ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -957,7 +975,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1007,7 +1026,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1057,7 +1077,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1107,7 +1128,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1157,7 +1179,8 @@
     "align": "6",
     "changes": "cell_edit V+S c2; cell_edit V+S c3"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1207,7 +1230,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1246,16 +1270,19 @@
      "text": "Visa/MasterCard/AMEX Card › xxii) Over-limit Fee xxiii) Cheque Return Charges/Rejected Autopay Service Fee xxiv) Step by Step/Credit on Phone to SBS Processing Charges xxv) Step by Step/Credit on Phone to SBS Premature Settlement Charges xxvi) B TF Processing Fee xxvii) Credit Cover Premium xxviii)Utility Bill Payment xxix) Pay via Bank Alfalah Credit Card on Alfa App & Web xxx) SMS Alerts Fee xxxi) SMS Pull Banking Services xxxii) Foreign Transactions xxxiii)Arbitration Charges xxxiv)Insurance Cancellation Charges xxxv)C ard Conversion Fee (one time charges) xxxvi)Visa Ultra Credit Card Progr"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p41:t0:r0"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1305,7 +1332,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1355,7 +1383,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1405,7 +1434,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1455,7 +1485,8 @@
     "align": "5?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1505,7 +1536,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1555,7 +1587,8 @@
     "align": "4?",
     "changes": "row_move N; cell_edit C label ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1605,7 +1638,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1655,7 +1689,8 @@
     "align": "5",
     "changes": "row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1705,7 +1740,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1755,7 +1791,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1805,7 +1842,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1855,7 +1893,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1905,7 +1944,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1955,7 +1995,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2005,7 +2046,8 @@
     "align": "4?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2055,7 +2097,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2105,7 +2148,8 @@
     "align": "5?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2155,7 +2199,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2207,7 +2252,8 @@
     "align": "g 5,3,1",
     "changes": "5: row_merge N; cell_edit V c1 | 3: row_merge N | 1: row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2257,7 +2303,8 @@
     "align": "6",
     "changes": "row_rename N ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2305,7 +2352,8 @@
     "align": "a",
     "changes": "row_add N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2355,7 +2403,8 @@
     "align": "2?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2405,7 +2454,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2455,7 +2505,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2505,7 +2556,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",

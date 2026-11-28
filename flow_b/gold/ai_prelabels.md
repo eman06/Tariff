@@ -1274,8 +1274,9 @@ candidates in the new version:
 AI: align `u` · changes `` · only the USD row is shown
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 1`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · only the USD sub-row was extracted in new; same service
 
 ---
 
@@ -1394,8 +1395,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `r`
+- changes: `row_remove A`
+- source: ai-best-guess (was unsure; not checked against the PDF) · no 'SMS Alerts on Digital Transactions' row in new; Meezan Plus row is a different account
 
 ---
 
@@ -2056,8 +2058,9 @@ candidates in the new version:
 AI: align `u` · changes `` · 13,920 vs 6,960 rows; can't tell which table
 
 your label:
-- align: `u`
-- changes: ``
+- align: `1`
+- changes: `cell_edit V c3`
+- source: ai-best-guess (was unsure; not checked against the PDF) · nearest 'Medium' row; 13,920 -> 6,960 (may be a different table)
 
 ---
 
@@ -2156,8 +2159,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 2`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · nearest Salary Plus Account row
 
 ---
 
@@ -2496,8 +2500,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `5`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · replacement PKR 1,500 (platinum tier unchanged)
 
 ---
 
@@ -2656,8 +2661,9 @@ candidates in the new version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `5`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · same account-closing row, label glued
 
 ---
 
@@ -2936,8 +2942,9 @@ candidates in the old version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `3`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · nearest free cash-withdrawal row
 
 ---
 
@@ -2996,8 +3003,9 @@ candidates in the old version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `a`
+- changes: `row_add A`
+- source: ai-best-guess (was unsure; not checked against the PDF) · no 'Other ATM' row in the old extraction
 
 ---
 
@@ -3398,8 +3406,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 6`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · glued credit-card block that contains Cash Advance Fee
 
 ---
 
@@ -3478,8 +3487,9 @@ candidates in the new version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 6`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · Clean Document Charges sit inside the glued Exports note
 
 ---
 
@@ -3538,8 +3548,9 @@ candidates in the new version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `r`
+- changes: `row_remove A`
+- source: ai-best-guess (was unsure; not checked against the PDF) · no Gold Loan / Shroff row anywhere in the new extraction
 
 ---
 
@@ -3558,8 +3569,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 1`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · same 0 - 1,000 slab, Rs. 39.66
 
 ---
 
@@ -3598,8 +3610,9 @@ candidates in the new version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 6`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · Transfer of Export LC Rs. 1,500 sits inside the glued Exports note
 
 ---
 
@@ -3698,8 +3711,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `4`
+- changes: `cell_edit C c1`
+- source: ai-best-guess (was unsure; not checked against the PDF) · nearest late-payment row (Rs 200 per day after 15 days); bullet/EMI clause gone
 
 ---
 
@@ -3718,8 +3732,9 @@ candidates in the old version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `2`
+- changes: `cell_edit V`
+- source: ai-best-guess (was unsure; not checked against the PDF) · UnionPay card replacement PKR 1,500 -> up to Rs. 500
 
 ---
 
@@ -3858,8 +3873,9 @@ candidates in the old version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 3`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · old glued debit-card block contains 'Classic, PayPak, Replacement'
 
 ---
 
@@ -3978,8 +3994,9 @@ candidates in the old version:
 AI: align `u` · changes `` · right row not among candidates
 
 your label:
-- align: `u`
-- changes: ``
+- align: `a`
+- changes: `row_add A`
+- source: ai-best-guess (was unsure; not checked against the PDF) · no Godown Rent row anywhere in the old extraction
 
 ---
 
@@ -4520,8 +4537,9 @@ candidates in the new version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 4`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · balance enquiry block, From Bank Alfalah's ATM
 
 ---
 
@@ -5182,8 +5200,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p14:t1:r4`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · section 10.1 locker fee
 
 ---
 
@@ -5322,8 +5341,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p14:t1:r12`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · section 10.2 key deposit
 
 ---
 
@@ -5342,8 +5362,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p26:t0:r3`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · 22.2.2 amendments Rs 1,200
 
 ---
 
@@ -5422,8 +5443,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p14:t0:r15`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · same garbled 8000 (iv) fragment
 
 ---
 
@@ -5522,8 +5544,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p16:t0:r6`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · 12.3 property taxes
 
 ---
 
@@ -5642,8 +5665,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p32:t0:r10`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · 25.5 (b)
 
 ---
 
@@ -5682,8 +5706,9 @@ candidates in the new version:
 AI: align `u` · changes `` · heading-only row
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 4`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · section-7 header; nearest is 7.1
 
 ---
 
@@ -5702,8 +5727,9 @@ candidates in the new version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h2:p17:t1:r7`
+- changes: `cell_edit V c2; cell_edit V c2`
+- source: ai-best-guess (was unsure; not checked against the PDF) · PayPak-Classic debit card 900 -> 1,000 and 1,800 -> 2,000
 
 ---
 
@@ -5742,8 +5768,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b; index row
 
 your label:
-- align: `u`
-- changes: ``
+- align: `4`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · 17.1 service charges on current accounts
 
 ---
 
@@ -5802,8 +5829,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h1:p5:t1:r14`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · index row 17.17
 
 ---
 
@@ -5822,8 +5850,9 @@ candidates in the old version:
 AI: align `u` · changes ``
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 3`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · Bank Certificate row is inside the glued old row
 
 ---
 
@@ -5842,8 +5871,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h1:p29:t1:r16`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · 23.6.1
 
 ---
 
@@ -5902,8 +5932,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 5`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · index 16
 
 ---
 
@@ -5942,8 +5973,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h1:p22:t0:r8`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · same p22 fragment, c2 18
 
 ---
 
@@ -5982,8 +6014,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b 1`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · index 17.34
 
 ---
 
@@ -6002,8 +6035,9 @@ candidates in the old version:
 AI: align `u` · changes `` · b
 
 your label:
-- align: `u`
-- changes: ``
+- align: `b m nbp_2026h1:p4:t0:r25`
+- changes: `none`
+- source: ai-best-guess (was unsure; not checked against the PDF) · index 14.4
 
 ---
 

@@ -57,7 +57,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -107,7 +108,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -157,7 +159,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -207,7 +210,8 @@
     "align": "1",
     "changes": "row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -257,7 +261,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -307,7 +312,8 @@
     "align": "1",
     "changes": "cell_edit V c1"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -357,7 +363,8 @@
     "align": "6?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -407,7 +414,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -457,7 +465,8 @@
     "align": "4",
     "changes": "row_add A label; row_add A label; row_rename A label ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -507,7 +516,8 @@
     "align": "3?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -557,7 +567,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -607,7 +618,8 @@
     "align": "4",
     "changes": "none ?"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -657,7 +669,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -707,7 +720,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -757,7 +771,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -807,7 +822,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -857,7 +873,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -907,7 +924,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -946,16 +964,19 @@
      "text": "Visa/MasterCard/AMEX Card › i) Service Fee ii) Late Fee iii) Cash Withdrawal Fee: (a) Cash Advance Fee (b) Acquiring Bank Charges iv) Cheque/Cash Pickup Fee v) Over-limit Fee vi) Card Replacement Fee vii) Cheque Return Charges/Rejected Autopay Service Fee viii) Utility Bill Payment ix) ADC SMS Alerts x) SMS Pull Banking Services xi) Merchant Cash Advance Incentive xii) Foreign Transactions xiii) Arbitration Charges xiv) Annual Fee xv) Card Renewal Fee xvi) Card Issuance Fee xvii) CIP Lounge Fee xviii) Balance Enquiry: a) From Bank Alfalah’s ATM b) From 1-Link member bank ATM c) From Visa membe"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p39:t0:r1"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1005,7 +1026,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1055,7 +1077,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1105,7 +1128,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1144,16 +1168,19 @@
      "text": "Exports › note | note: 1. Letter of Credit 1.a) i. Advising our customer Rs. 2,500/- (flat) 52316 ii. Advising other customer Rs. 3,500/- (flat) iii. Advising Inland Letter of Credit Rs. 2,000/- (flat) 1.b) Amendment Amendment Advising for customers 52316 Rs. 1,600/- non-customers Rs. 1,800/ 0.30% per quarter minimum Rs. 1,200/- 52315 or as per arrangement approved by the Credit and Business authorities. 1.d) Transfer of Export Letter of Credit Rs.1,500/- 52316 1.e) Export LC Cancellation Rs. 1,000/- plus SWIFT charges 52304 2. Export Bills 2.a) Documents sent to other banks for Rs. 1,500/- (f"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p20:t0:r0"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1203,7 +1230,8 @@
     "align": "3?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1253,7 +1281,8 @@
     "align": "6?",
     "changes": "cell_edit V+C label"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1292,16 +1321,17 @@
      "text": "Advances/Finances › Bank Alfalah Merchant Line | c0: 7."
     }
    ],
-   "label": null,
+   "label": "removed",
    "partners": [],
-   "unsure": true,
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1340,16 +1370,19 @@
      "text": "D. Miscellaneous Charges › Rs. 500/- | c1: Rs. 340/- per certificate"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p67:t0:r12"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1399,7 +1432,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1438,16 +1472,19 @@
      "text": "Exports › note | note: 1. Letter of Credit 1.a) i. Advising our customer Rs. 2,500/- (flat) 52316 ii. Advising other customer Rs. 3,500/- (flat) iii. Advising Inland Letter of Credit Rs. 2,000/- (flat) 1.b) Amendment Amendment Advising for customers 52316 Rs. 1,600/- non-customers Rs. 1,800/ 0.30% per quarter minimum Rs. 1,200/- 52315 or as per arrangement approved by the Credit and Business authorities. 1.d) Transfer of Export Letter of Credit Rs.1,500/- 52316 1.e) Export LC Cancellation Rs. 1,000/- plus SWIFT charges 52304 2. Export Bills 2.a) Documents sent to other banks for Rs. 1,500/- (f"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p20:t0:r0"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "old",
@@ -1497,7 +1534,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1547,7 +1585,8 @@
     "align": "3?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1597,7 +1636,8 @@
     "align": "5",
     "changes": "row_merge N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1647,7 +1687,8 @@
     "align": "4",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "old",
@@ -1686,16 +1727,19 @@
      "text": "Advances/Finances › Bank Alfalah Milkiat Finance | c0: 4."
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p29:t0:r13"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -1734,16 +1778,19 @@
      "text": "Digital Banking › 2. UnionPay Chip Card › iii) Annual Fee* | note fees will be applicable on all branchless banking carded wallet products#1: PKR 1,500/-"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p59:t0:r15"
+   ],
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -1791,7 +1838,8 @@
     "align": "a?",
     "changes": "row_add A"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1841,7 +1889,8 @@
     "align": "3",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1891,7 +1940,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1939,7 +1989,8 @@
     "align": "a?",
     "changes": "row_add A"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -1989,7 +2040,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2039,7 +2091,8 @@
     "align": "5",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2078,16 +2131,19 @@
      "text": "Consumer Banking › A. Visa/MasterCard/AMEX Card › xx) Card Replacement Fee - Platinum, and Optimus MasterCard Supplementary Card Upgradation Fee | c1: Rs. 1,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
-   "unsure": true,
-   "bad_extraction": false,
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p38:t0:r3"
+   ],
+   "unsure": false,
+   "bad_extraction": true,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2137,7 +2193,8 @@
     "align": "4",
     "changes": "row_split N"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2187,7 +2244,8 @@
     "align": "3",
     "changes": "cell_edit S+C c1"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2237,7 +2295,8 @@
     "align": "1",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2287,7 +2346,8 @@
     "align": "6",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2337,7 +2397,8 @@
     "align": "2",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2376,16 +2437,17 @@
      "text": "Advances/Finances › F. Guarantees › 1.h) Service charges for handling claim lodgment against LGs by the beneficiary | c1: Rs. 3,000/- plus actual"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
-   "unsure": true,
+   "unsure": false,
    "bad_extraction": false,
    "comment": "",
    "ai_prelabel": {
     "align": "u",
     "changes": ""
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": true
   },
   {
    "side": "new",
@@ -2435,7 +2497,8 @@
     "align": "5",
     "changes": "cell_edit V c1; cell_edit V c1; cell_edit V c1; cell_edit C c1"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   },
   {
    "side": "new",
@@ -2485,7 +2548,8 @@
     "align": "4?",
     "changes": "none"
    },
-   "edited": false
+   "edited": false,
+   "ai_best_guess": false
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
