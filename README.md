@@ -18,7 +18,10 @@ question answering compared with no change information (B1) or text-diff notes (
 ```
 common/schema.py        shared Pydantic contract (schema v1, frozen for A3)
 corpus/manifest.json    every source PDF: bank, period, kind, URL, sha256
-flow_a/                 download, text-layer check, PyMuPDF/Docling extraction, value parser, gold tables, E1 eval
+flow_a/                 download, text-layer check, PyMuPDF/Docling extraction, canonical tables (row paths,
+                        stitching, footnotes), value parser, vision fallback, gold tables, E1 eval
+api/                    FastAPI: families, upload, ingestion job (Celery/thread), tables, page images
+web/                    product frontend (Next.js): families, upload, viewer; compare/ask/watch screens
 flow_b/                 aligner, change typer, text-diff baseline, E2/E3, census      (Ali)
 flow_c/                 date resolver, retrieval, answering, E4/E5, experiment        (Umaima)
 gold/                   hand-verified labels (committed); gold/img is regenerated
@@ -41,6 +44,19 @@ pytest -q
 
 Bank of Punjab PDFs sit behind a bot-protection page; download them in a browser and save them as
 `data/raw/<id>.pdf` using the ids in the manifest, then re-run `python -m flow_a.download --check`.
+
+## Product (Flow A screens: upload F1, viewer F2)
+
+```bash
+uvicorn api.main:app --reload --port 8000           # API docs at http://localhost:8000/docs
+cd web && npm ci && npm run dev                      # http://localhost:3000 (NEXT_PUBLIC_API_URL, default localhost:8000)
+docker compose up --build                            # API + Celery worker + Redis
+```
+
+Without Supabase settings the API runs in local dev mode (SQLite in `data/app.db`, files in `data/store`, one
+organisation "dev"). With `SUPABASE_JWT_SECRET`, `DATABASE_URL` and `SUPABASE_SERVICE_KEY` set it verifies the
+user's token and keeps each organisation's families private. Ingestion uses Docling (`INGEST_PARSER=pymupdf` for
+fast local runs) and the vision fallback when `GEMINI_API_KEY` is set.
 
 ## Dashboard
 

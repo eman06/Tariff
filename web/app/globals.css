@@ -1,0 +1,41 @@
+:root { --bg:#f6f7f9; --panel:#fff; --ink:#1c2026; --muted:#5f6772; --line:#e1e4e8; --accent:#1f5fbf; --ok:#1f7a4d; --okbg:#e3f4ea; --warn:#8a5a00; --warnbg:#fff3d6; --bad:#b42318; --badbg:#fde8e7; --sel:#ffe58a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111418; --panel:#1a1e24; --ink:#e6e8eb; --muted:#9aa3ad; --line:#2b313a; --accent:#7fb0ff; --ok:#6fd3a0; --okbg:#163326; --warn:#f3c66b; --warnbg:#3a2e10; --bad:#ff8a80; --badbg:#3a1a18; --sel:#6b5a12; } }
+* { box-sizing: border-box; }
+html, body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+header.top { display:flex; align-items:center; gap:24px; padding:12px 24px; background:var(--panel); border-bottom:1px solid var(--line); }
+header.top .brand { font-weight:700; font-size:18px; color:var(--ink); }
+header.top nav { display:flex; gap:16px; font-size:14px; }
+main { max-width:1300px; margin:0 auto; padding:22px 24px 60px; }
+h1 { font-size:24px; margin:0 0 6px; } h2 { font-size:17px; margin:0 0 10px; }
+.muted { color:var(--muted); } .small { font-size:13px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:14px 0; }
+.row { display:flex; gap:12px; flex-wrap:wrap; align-items:end; }
+label { display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:4px; }
+input, select, button { font:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--ink); }
+button { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; }
+button:disabled { opacity:.5; cursor:default; } button.ghost { background:transparent; color:var(--accent); }
+table.list { width:100%; border-collapse:collapse; font-size:14px; }
+table.list th, table.list td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+table.list th { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; }
+.badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:99px; font-weight:600; }
+.b-ok { color:var(--ok); background:var(--okbg); } .b-warn { color:var(--warn); background:var(--warnbg); } .b-bad { color:var(--bad); background:var(--badbg); } .b-idle { color:var(--muted); background:var(--bg); }
+.err { color:var(--bad); background:var(--badbg); padding:8px 12px; border-radius:6px; white-space:pre-wrap; font-size:13px; }
+.viewer { display:grid; grid-template-columns:minmax(320px, 46%) 1fr; gap:16px; align-items:start; }
+.pagebox { position:sticky; top:12px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px; }
+.pageimg { position:relative; width:100%; } .pageimg img { width:100%; display:block; border:1px solid var(--line); }
+.tbox { position:absolute; border:2px solid var(--accent); background:rgba(31,95,191,.06); cursor:pointer; }
+.tbox.on { border-color:#e0a800; background:rgba(255,213,0,.18); }
+.pager { display:flex; gap:8px; align-items:center; margin-bottom:8px; font-size:14px; flex-wrap:wrap; }
+.grid { overflow:auto; max-height:70vh; border:1px solid var(--line); border-radius:8px; }
+.grid table { border-collapse:collapse; font-size:12.5px; }
+.grid td { border:1px solid var(--line); padding:4px 6px; vertical-align:top; min-width:60px; max-width:340px; }
+.grid td.h { background:var(--bg); font-weight:600; }
+.grid td.lab { background:rgba(31,95,191,.05); }
+.grid td.val { font-variant-numeric:tabular-nums; }
+.grid td.sel { outline:2px solid #e0a800; background:var(--sel); }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
+.chip { font-size:12px; padding:2px 8px; border:1px solid var(--line); border-radius:99px; cursor:pointer; background:var(--panel); color:var(--ink); }
+.chip.on { border-color:var(--accent); color:var(--accent); font-weight:600; }
+.kv { font-size:13px; } .kv b { color:var(--muted); font-weight:500; }
+@media (max-width:900px) { .viewer { grid-template-columns:1fr; } .pagebox { position:static; } }
