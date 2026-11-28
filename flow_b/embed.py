@@ -1,12 +1,13 @@
 """Sentence embeddings for row labels.
 
 Uses a small sentence-transformer (BAAI/bge-small-en-v1.5) when the package is installed,
-otherwise a character 3-gram TF-IDF vector (deterministic, no download). The backend that
+otherwise (or with FLOW_B_EMBED=tfidf) a character 3-gram TF-IDF vector (deterministic, no download). The backend that
 was used is recorded in every alignment output so results can be reproduced.
 """
 from __future__ import annotations
 
 import math
+import os
 import re
 from collections import Counter
 from functools import lru_cache
@@ -18,6 +19,8 @@ MODEL = "BAAI/bge-small-en-v1.5"
 
 @lru_cache(maxsize=1)
 def _st():
+    if os.environ.get("FLOW_B_EMBED") == "tfidf":   # force the fallback (CI, reproducibility checks)
+        return None
     try:
         from sentence_transformers import SentenceTransformer
         return SentenceTransformer(MODEL, device="cpu")

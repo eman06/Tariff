@@ -29,7 +29,7 @@ SEP = " › "
 _KEY_HEADER = re.compile(r"\b(from|to|upto|up to|range|slab|tenor|days?|months?|amount range|limit|facilit\w*|category|type|account)\b", re.I)
 _ENUM = re.compile(r"^\s*(?:\(?([A-Z])[.)]|(\d{1,2}(?:\.\d{1,2})*)[.)]?(?=\s|[A-Za-z])|\(?([a-h])\)|\(?((?:x{0,3})(?:ix|iv|v?i{0,3}))\))\s*", re.I)
 _SUBITEM = re.compile(r"(?:^|\s)\(?((?:x{0,3})(?:ix|iv|v?i{1,3})|[a-h])\)\s", re.I)
-_BOILER = re.compile(r"(schedule of (bank |service )?charges|page \d+|www\.|copyright|excluding fed|the way forward)", re.I)
+_BOILER = re.compile(r"(^gl account|^gl code|^(from\s+)?\d{1,2}(st|nd|rd|th)?\s+[a-z]+,?\s+\d{4}$|effective from|schedule of (bank |service )?charges|page \d+|www\.|copyright|excluding fed|the way forward)", re.I)
 
 
 @dataclass
@@ -106,6 +106,21 @@ def _grid(t: Table) -> list[list[str]]:
     return g
 
 
+def table_top(t: Table, page_h: float = 842.0) -> float:
+    """Distance of the table's top edge from the top of the page. Docling bboxes use a bottom-left origin."""
+    if not t.bbox:
+        return 0.0
+    y0, y1 = t.bbox[1], t.bbox[3]
+    return page_h - y0 if y0 > y1 else y0
+
+
+def page_heights(pdf: Path) -> dict[int, float]:
+    if not pdf.exists():
+        return {}
+    import pymupdf
+    return {i + 1: p.rect.height for i, p in enumerate(pymupdf.open(pdf))}
+
+
 def page_headings(pdf: Path, tables: list[Table]) -> dict[str, str]:
     """Closest non-boilerplate text line above each table on its page (within 90 pt)."""
     out: dict[str, str] = {}
@@ -113,6 +128,7 @@ def page_headings(pdf: Path, tables: list[Table]) -> dict[str, str]:
         return out
     import pymupdf
     doc = pymupdf.open(pdf)
+    heights = {i + 1: p.rect.height for i, p in enumerate(doc)}
     by_page: dict[int, list[Table]] = {}
     for t in tables:
         by_page.setdefault(t.page, []).append(t)
@@ -128,7 +144,7 @@ def page_headings(pdf: Path, tables: list[Table]) -> dict[str, str]:
         for t in ts:
             if not t.bbox:
                 continue
-            top = t.bbox[1]
+            top = table_top(t, heights.get(page, 842.0))
             cands = [l for l in lines if top - 90 <= l[1] <= top + 2]
             if cands:
                 out[t.table_id] = max(cands, key=lambda l: l[1])[2]
@@ -321,20 +337,23 @@ def load_doc(doc_id: str, parser: str = "pymupdf") -> Optional[CanonicalDocument
 
 
 def logical_tables(doc: CanonicalDocument) -> list[LTable]:
-    tables = sorted(doc.tables, key=lambda t: (t.page, t.bbox[1] if t.bbox else 0))
-    heads = page_headings(RAW / f"{doc.doc_id}.pdf", tables) if doc.parser == "pymupdf" else {}
+    pdf = RAW / f"{doc.doc_id}.pdf"
+    H = page_heights(pdf)
+    top = lambda t: table_top(t, H.get(t.page, 842.0))
+    tables = sorted(doc.tables, key=lambda t: (t.page, top(t)))
+    heads = page_headings(pdf, tables)
     groups: list[list[Table]] = []
     for t in tables:
         g = groups[-1] if groups else None
         if g:
             prev = g[-1]
-            first_on_page = t is min((x for x in tables if x.page == t.page), key=lambda x: x.bbox[1] if x.bbox else 0)
-            last_on_page = prev is max((x for x in tables if x.page == prev.page), key=lambda x: x.bbox[1] if x.bbox else 0)
+            first_on_page = t is min((x for x in tables if x.page == t.page), key=top)
+            last_on_page = prev is max((x for x in tables if x.page == prev.page), key=top)
             same_hdr = (t.header_rows == 0 or _header(_grid(t), t.header_rows, t.n_cols)
                         == _header(_grid(prev), prev.header_rows, prev.n_cols))
             new_head = (t.section_heading or heads.get(t.table_id)) and \
                        (t.section_heading or heads.get(t.table_id)) != (g[0].section_heading or heads.get(g[0].table_id))
-            near_top = not t.bbox or t.bbox[1] < 140
+            near_top = not t.bbox or top(t) < 140
             if (t.page == prev.page + 1 and t.n_cols == prev.n_cols and first_on_page and last_on_page
                     and same_hdr and (not new_head or near_top)):
                 g.append(t)
