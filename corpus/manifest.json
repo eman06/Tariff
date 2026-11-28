@@ -100,6 +100,84 @@
       "url": "https://nbp.com.pk/Rates-Charges/Schedule-of-Bank-Charges-Jul-to-Dec-2026.pdf",
       "sha256": "7ceedb93a4803ab05245623c792529624d11074ce206979ee6394657184619f5",
       "bytes": 6741084
+    },
+    {
+      "id": "alfalah_2025h1",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "base",
+      "period": "2025-01-01/2025-06-30",
+      "status": "superseded",
+      "url": "https://bafblob.blob.core.windows.net/data/SOBC-Conventional-2025-English-Black.pdf",
+      "sha256": "ed05bcf9dfb2460afc540eb277cf51f1885b71fbc1a779f47655e3f11015b9f2",
+      "bytes": 479782
+    },
+    {
+      "id": "alfalah_2026h1",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "base",
+      "period": "2026-01-01/2026-06-30",
+      "status": "superseded",
+      "url": "https://prodbaf.blob.core.windows.net/data/SOC%20Conventional%20English%20Black%20(Jan-Jun%202026)%2002-12-25.pdf",
+      "sha256": "cdf8c07fac5d48f846f822bb8c98a95a7dbe75ab3627cb711ca6ce89b01cba97",
+      "bytes": 471834
+    },
+    {
+      "id": "alfalah_2026h2",
+      "bank": "Bank Alfalah",
+      "family": "alfalah_soc",
+      "kind": "base",
+      "period": "2026-07-01/2026-12-31",
+      "status": "in_force",
+      "url": "https://prodbaf.blob.core.windows.net/data/Schedule%20of%20Charges%20July%20-%20Dec%202026%20(conventional).pdf",
+      "sha256": "b6ec69514099191f1dc6a1d175ba83ebdbfded8915f0a2fe695056e925b434ce",
+      "bytes": 467713
+    },
+    {
+      "id": "nbp_2026h1",
+      "bank": "National Bank of Pakistan",
+      "family": "nbp_soc",
+      "kind": "base",
+      "period": "2026-01-01/2026-06-30",
+      "status": "superseded",
+      "url": "https://www.nbp.com.pk/Rates-Charges/SOC-Conventional-Jan-to-June-2026.pdf",
+      "sha256": "f2d7171eee55f007b157d93f5fd4def38772459b5b9c79082a7d70058c0b76fb",
+      "bytes": 34050549
+    },
+    {
+      "id": "meezan_2026h1",
+      "bank": "Meezan Bank",
+      "family": "meezan_soc",
+      "kind": "base",
+      "period": "2026-01-01/2026-06-30",
+      "status": "superseded",
+      "url": "https://web.archive.org/web/20251206201829id_/https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/SOC-ENG-Jan-Jun-2026.pdf",
+      "note": "Meezan removed this file from its site (the link redirects to the home page); fetched from the Wayback Machine snapshot of 2025-12-06. Original URL: https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/SOC-ENG-Jan-Jun-2026.pdf",
+      "sha256": "6071c00496fdec03ab16c17e44639f1af3130cf5ce71749936944080d202c1cd",
+      "bytes": 803436
+    },
+    {
+      "id": "meezan_2026h2",
+      "bank": "Meezan Bank",
+      "family": "meezan_soc",
+      "kind": "base",
+      "period": "2026-07-01/2026-12-31",
+      "status": "in_force",
+      "url": "https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/SOC-ENG-Jul-Dec-2026.pdf",
+      "sha256": "c0d2cdcf6e416bd5f13b0da07200c462bf020d765fd431fc1af0247036cc36b2",
+      "bytes": 810392
+    },
+    {
+      "id": "meezan_2027h1",
+      "bank": "Meezan Bank",
+      "family": "meezan_soc",
+      "kind": "base",
+      "period": "2027-01-01/2027-06-30",
+      "status": "upcoming",
+      "url": "https://www.meezanbank.com/wp-content/themes/mbl/downloads/home-downloads/SOC-ENG-Jan-Jun-2027.pdf",
+      "sha256": "192bde2e0c344cf486d25cace7d3f50cd6514c89fa4be13fd4c2ac0280846876",
+      "bytes": 814155
     }
   ]
 }

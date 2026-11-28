@@ -1,0 +1,141 @@
+{
+ "seed": 4009,
+ "today": "2026-11-28",
+ "facts": {
+  "dev": {
+   "control/identical": 184,
+   "text_visible/value_changed": 19
+  },
+  "test": {
+   "control/addendum": 1,
+   "control/identical": 222,
+   "structure_only/row_added_under_existing_service": 2,
+   "text_visible/addendum": 4,
+   "text_visible/changes_list": 19,
+   "text_visible/value_changed": 17
+  }
+ },
+ "questions": {
+  "dev": {
+   "total": 30,
+   "by_qtype": {
+    "control": 20,
+    "text_visible": 10
+   },
+   "by_template": {
+    "condition_applies": 4,
+    "fee_no_date": 7,
+    "fee_on_date": 6,
+    "went_up": 6,
+    "what_changed": 7
+   },
+   "by_qtype_template": {
+    "control/condition_applies": 4,
+    "control/fee_no_date": 4,
+    "control/fee_on_date": 4,
+    "control/went_up": 4,
+    "control/what_changed": 4,
+    "text_visible/fee_no_date": 3,
+    "text_visible/fee_on_date": 2,
+    "text_visible/went_up": 2,
+    "text_visible/what_changed": 3
+   },
+   "by_pair": {
+    "alfalah_2025h1__2025h2": 30
+   },
+   "by_subtype": {
+    "control/identical": 20,
+    "text_visible/value_changed": 10
+   },
+   "distinct_cells_changed": 10,
+   "natural_phrasing": [
+    "dev:alfalah_2025h1__2025h2:005",
+    "dev:alfalah_2025h1__2025h2:010",
+    "dev:alfalah_2025h1__2025h2:011",
+    "dev:alfalah_2025h1__2025h2:019",
+    "dev:alfalah_2025h1__2025h2:023",
+    "dev:alfalah_2025h1__2025h2:024"
+   ]
+  },
+  "test": {
+   "total": 104,
+   "by_qtype": {
+    "control": 50,
+    "structure_only": 4,
+    "text_visible": 50
+   },
+   "by_template": {
+    "condition_applies": 12,
+    "fee_no_date": 21,
+    "fee_on_date": 25,
+    "went_up": 22,
+    "what_changed": 24
+   },
+   "by_qtype_template": {
+    "control/condition_applies": 5,
+    "control/fee_no_date": 11,
+    "control/fee_on_date": 12,
+    "control/went_up": 11,
+    "control/what_changed": 11,
+    "structure_only/fee_on_date": 2,
+    "structure_only/what_changed": 2,
+    "text_visible/condition_applies": 7,
+    "text_visible/fee_no_date": 10,
+    "text_visible/fee_on_date": 11,
+    "text_visible/went_up": 11,
+    "text_visible/what_changed": 11
+   },
+   "by_pair": {
+    "alfalah_2025h1__add_feb": 4,
+    "alfalah_2025h2__2026h1": 9,
+    "alfalah_2026h1__2026h2": 38,
+    "meezan_2026h1__2026h2": 15,
+    "meezan_2026h2__2027h1": 38
+   },
+   "by_subtype": {
+    "control/identical": 50,
+    "structure_only/row_added_under_existing_service": 4,
+    "text_visible/addendum": 4,
+    "text_visible/changes_list": 25,
+    "text_visible/value_changed": 21
+   },
+   "distinct_cells_changed": 42,
+   "natural_phrasing": [
+    "test:meezan_2026h2__2027h1:003",
+    "test:meezan_2026h2__2027h1:006",
+    "test:meezan_2026h2__2027h1:009",
+    "test:meezan_2026h2__2027h1:010",
+    "test:alfalah_2025h2__2026h1:011",
+    "test:meezan_2026h2__2027h1:013",
+    "test:meezan_2026h2__2027h1:014",
+    "test:alfalah_2025h1__add_feb:019",
+    "test:alfalah_2025h1__add_feb:020",
+    "test:meezan_2026h2__2027h1:026",
+    "test:meezan_2026h2__2027h1:028",
+    "test:alfalah_2025h1__add_feb:029",
+    "test:meezan_2026h2__2027h1:033",
+    "test:meezan_2026h2__2027h1:044",
+    "test:meezan_2026h2__2027h1:046",
+    "test:meezan_2026h2__2027h1:047",
+    "test:alfalah_2026h1__2026h2:058",
+    "test:meezan_2026h1__2026h2:059",
+    "test:meezan_2026h1__2026h2:063",
+    "test:alfalah_2026h1__2026h2:065",
+    "test:meezan_2026h2__2027h1:066",
+    "test:alfalah_2026h1__2026h2:067",
+    "test:alfalah_2026h1__2026h2:068",
+    "test:meezan_2026h1__2026h2:069",
+    "test:alfalah_2026h1__2026h2:073",
+    "test:alfalah_2026h1__2026h2:076",
+    "test:alfalah_2026h1__2026h2:078",
+    "test:alfalah_2026h1__2026h2:085",
+    "test:alfalah_2026h1__2026h2:088",
+    "test:meezan_2026h1__2026h2:090",
+    "test:alfalah_2025h2__2026h1:092",
+    "test:alfalah_2026h1__2026h2:096",
+    "test:meezan_2026h1__2026h2:098",
+    "test:alfalah_2025h2__2026h1:103"
+   ]
+  }
+ }
+}
