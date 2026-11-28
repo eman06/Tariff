@@ -50,7 +50,7 @@ A row that is matched and whose charge changed gets one `cell_edit` per changed 
 | **N** | no change in meaning: formatting, "Rs." ↔ "PKR", "/-", reordering, synonyms, renumbering | "Rs. 1,000/-" → "PKR 1,000" |
 | **V** | the amount, rate, minimum or maximum changed (the customer pays a different number) | "Rs. 500" → "Rs. 750"; "Rs. 500 (flat)" → "Free" |
 | **C** | a condition changed: when / under which circumstances it applies (waivers, thresholds, time limits, "whichever is higher" ↔ "lower") | "waived for balance ≥ Rs 100k" added |
-| **A** | applicability changed: who or what it applies to (customer group, account, product, card type), including a charge row for a new group | biometric ATM withdrawal: a new row for **non-cardholders** → `row_add`, **A** |
+| **A** | applicability changed: who or what it applies to (customer group, account, product, card type), including a charge row for a new group or a whole new service, and a removed one | biometric ATM withdrawal: a new row for **non-cardholders** → `row_add`, **A** |
 | **S** | scope or basis changed: period, unit, calculation base, currency, what one charge covers | Kafalah fee "5% of initial investment" → "5% … divided by the number of years" → **S** |
 
 Period changes: compare the yearly cost. "Rs 2,800 per annum" → "Rs 250 per month" is 2,800 → 3,000 a year:
