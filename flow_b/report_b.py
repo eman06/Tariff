@@ -96,7 +96,23 @@ def errors() -> dict:
                                    f"({n_old} vs {sum(1 for l in d['tables'] if l['new'])}), so rows fall to the global 'moved' pass",
                          "planned_fix": "match rows across all tables of a section, not only inside matched tables"})
         olds, news = align.pair_rows(p)
-        bad = [l for l in d["rows"] if l["old"] and l["new"] and l["kind"] == "matched"
+        rem = [olds[l["old"]] for l in d["rows"] if l["kind"] == "removed"]
+        add = [news[l["new"]] for l in d["rows"] if l["kind"] == "added"]
+        if rem and add:
+            from rapidfuzz import fuzz, process
+            from flow_b.rows import norm
+            al = [norm(r.path[-1]) for r in add]
+            near = [(r, add[m[2]]) for r in rem if len(norm(r.path[-1]).split()) >= 4
+                    and (m := process.extractOne(norm(r.path[-1]), al, scorer=fuzz.token_sort_ratio)) and m[1] >= 90]
+            if len(near) >= 5:
+                o, n = near[0]
+                errs.append({"stage": "E2", "owner": OWNER, "status": "observed", "item": f"{p['id']} {o.rid}",
+                             "cause": "likely missed match",
+                             "detail": f"{len(near)}/{len(rem)} removed rows have an added row with a near-identical label "
+                                       f"(e.g. '{o.path[-1][:60]}' p{o.page} vs p{n.page}); the row was left over after table matching and its "
+                                       f"score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+                             "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"})
+        bad =[l for l in d["rows"] if l["old"] and l["new"] and l["kind"] == "matched"
                and any(_gibberish(v) for v in list(olds[l["old"]].values.values()) + list(news[l["new"]].values.values()))]
         if bad:
             errs.append({"stage": "E3", "owner": OWNER, "status": "observed", "item": f"{p['id']} {bad[0]['old']}",

@@ -1,60 +1,123 @@
 {
- "owner": "Ali Mazhar (23i-0796)",
- "updated": "2026-11-28T14:44:30+00:00",
- "errors": [
-  {
-   "stage": "E2",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "nbp_2026h1__2026h2 / nbp_2026h1",
-   "cause": "no tables extracted",
-   "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling finds 64",
-   "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
-  },
-  {
-   "stage": "E2",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "nbp_2026h1__2026h2 / nbp_2026h2",
-   "cause": "no tables extracted",
-   "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling finds 59",
-   "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
-  },
-  {
-   "stage": "E3",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "meezan_2026h2__2027h1",
-   "cause": "change not found",
-   "detail": "2/26 changes in Meezan's published list have no structural record; e.g. 'A-Import Letter of Credit (Minimum charges) Minimum charges 1,875/- Minimum charges 2,325/'. Before the text-line row builder (pages with no ruled table) 16/26 were missed; the rest still need checking against the PDF.",
-   "planned_fix": "add a text-line row builder (label ... amount on one line) for pages with no tables; ask Flow A for layout-based table detection"
-  },
-  {
-   "stage": "E3",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "alfalah_2025h1__2025h2 alfalah_2025h1:p33:t0:r6.3",
-   "cause": "garbled cell text",
-   "detail": "1 matched rows contain rotated/garbled text (e.g. 'R t eecep i rr sp'); any edit in them becomes a spurious cell change",
-   "planned_fix": "drop tokens from rotated text spans before building rows; prefer Docling cells"
-  },
-  {
-   "stage": "E2",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "alfalah_2025h2__2026h1",
-   "cause": "table split differs",
-   "detail": "only 32/60 old tables matched; the extractor cuts the two versions into different tables (60 vs 44), so rows fall to the global 'moved' pass",
-   "planned_fix": "match rows across all tables of a section, not only inside matched tables"
-  },
-  {
-   "stage": "E2",
-   "owner": "Ali Mazhar (23i-0796)",
-   "status": "observed",
-   "item": "nbp_2026h1__2026h2",
-   "cause": "table split differs",
-   "detail": "only 15/53 old tables matched; the extractor cuts the two versions into different tables (53 vs 55), so rows fall to the global 'moved' pass",
-   "planned_fix": "match rows across all tables of a section, not only inside matched tables"
-  }
- ]
+  "owner": "Ali Mazhar (23i-0796)",
+  "updated": "2026-11-28T19:18:07+00:00",
+  "errors": [
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "nbp_2026h1__2026h2 / nbp_2026h1",
+      "cause": "no tables extracted",
+      "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling finds 64",
+      "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "nbp_2026h1__2026h2 / nbp_2026h2",
+      "cause": "no tables extracted",
+      "detail": "PyMuPDF finds 0 tables on 35 pages, so the pair cannot be aligned from PyMuPDF output; Docling finds 59",
+      "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"
+    },
+    {
+      "stage": "E3",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "meezan_2026h2__2027h1",
+      "cause": "change not found",
+      "detail": "2/26 changes in Meezan's published list have no structural record; e.g. 'A-Import Letter of Credit (Minimum charges) Minimum charges 1,875/- Minimum charges 2,325/'. Before the text-line row builder (pages with no ruled table) 16/26 were missed; the rest still need checking against the PDF.",
+      "planned_fix": "add a text-line row builder (label ... amount on one line) for pages with no tables; ask Flow A for layout-based table detection"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "alfalah_2025h1__2025h2 alfalah_2025h1:p9:t0:r8",
+      "cause": "likely missed match",
+      "detail": "61/211 removed rows have an added row with a near-identical label (e.g. 'J ii) Processing Fee*' p9 vs p31); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E3",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "alfalah_2025h1__2025h2 alfalah_2025h1:p33:t0:r6.3",
+      "cause": "garbled cell text",
+      "detail": "1 matched rows contain rotated/garbled text (e.g. 'R t eecep i rr sp'); any edit in them becomes a spurious cell change",
+      "planned_fix": "drop tokens from rotated text spans before building rows; prefer Docling cells"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "alfalah_2025h2__2026h1",
+      "cause": "table split differs",
+      "detail": "only 32/60 old tables matched; the extractor cuts the two versions into different tables (60 vs 44), so rows fall to the global 'moved' pass",
+      "planned_fix": "match rows across all tables of a section, not only inside matched tables"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "alfalah_2025h2__2026h1 alfalah_2025h2:p22:t0:r0",
+      "cause": "likely missed match",
+      "detail": "83/446 removed rows have an added row with a near-identical label (e.g. '1.a) Project Examination/Term Loan Due Diligence Fee' p22 vs p25); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "alfalah_2026h1__2026h2 alfalah_2026h1:p41:t0:r20",
+      "cause": "likely missed match",
+      "detail": "41/182 removed rows have an added row with a near-identical label (e.g. 'v) Debit Card Replacement Fee on' p41 vs p12); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "nbp_2026h1__2026h2",
+      "cause": "table split differs",
+      "detail": "only 15/53 old tables matched; the extractor cuts the two versions into different tables (53 vs 55), so rows fall to the global 'moved' pass",
+      "planned_fix": "match rows across all tables of a section, not only inside matched tables"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "nbp_2026h1__2026h2 nbp_2026h1:p16:t0:r6",
+      "cause": "likely missed match",
+      "detail": "51/599 removed rows have an added row with a near-identical label (e.g. 'NBP Saibaan Housing Scheme' p16 vs p4); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "bop_2021h1__2021h2 bop_2021h1:p9:t0:r5",
+      "cause": "likely missed match",
+      "detail": "22/106 removed rows have an added row with a near-identical label (e.g. 'Inland handling charges — Yes' p9 vs p8); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "meezan_2025h2__2026h1 meezan_2025h2:p19:x0:r29",
+      "cause": "likely missed match",
+      "detail": "8/58 removed rows have an added row with a near-identical label (e.g. '(i) Domestic Vehicle – Upfront Processing' p19 vs p19); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    },
+    {
+      "stage": "E2",
+      "owner": "Ali Mazhar (23i-0796)",
+      "status": "observed",
+      "item": "meezan_2026h2__2027h1 meezan_2026h2:p15:x0:r3",
+      "cause": "likely missed match",
+      "detail": "5/28 removed rows have an added row with a near-identical label (e.g. '(xx) Digital Transactions SMS / Push In-App Notifications' p15 vs p15); the row was left over after table matching and its score with heading and values fell below the moved threshold. Likely missed matches, not real removals",
+      "planned_fix": "score rows on the label's first clause as well as the full label; check on the dev pair before using it"
+    }
+  ]
 }
