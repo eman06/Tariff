@@ -19,7 +19,7 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
-from flow_b.align import load_pairs
+from flow_b.align import load_pairs, parser_of
 from flow_b.changes import ChangeRecord, save
 from flow_b.rows import SEP, Row, load_doc, logical_tables
 
@@ -42,7 +42,8 @@ def serialise(doc_id: str, parser: str = "pymupdf") -> list[tuple[str, Row]]:
     return lines
 
 
-def diff(pair: dict, parser: str = "pymupdf") -> list[ChangeRecord] | None:
+def diff(pair: dict, parser: str | None = None) -> list[ChangeRecord] | None:
+    parser = parser_of(pair, parser)
     A, B = serialise(pair["old"], parser), serialise(pair["new"], parser)
     if not A or not B:
         return None
@@ -88,7 +89,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pair", nargs="*")
     ap.add_argument("--all", action="store_true")
-    ap.add_argument("--parser", default="pymupdf")
+    ap.add_argument("--parser", default=None)
     args = ap.parse_args()
     for p in load_pairs():
         if not (args.all or p["id"] in (args.pair or [])):

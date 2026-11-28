@@ -21,7 +21,7 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
-from flow_b.align import load_pairs, rows_index
+from flow_b.align import load_pairs, pair_rows, parser_of
 from flow_b.rows import Row, norm
 
 GOLD = Path(__file__).resolve().parent
@@ -63,7 +63,7 @@ def cmd_sample(a) -> None:
     f = _f(p["id"], "align")
     if f.exists() and not a.force:
         raise SystemExit(f"{f} exists (use --force to resample; this discards labels)")
-    old, new = rows_index(p["old"]), rows_index(p["new"])
+    old, new = pair_rows(p)
     if not old or not new:
         raise SystemExit("canonical tables missing; run flow_a.run_extraction first")
     rng = random.Random(a.seed)
@@ -78,7 +78,7 @@ def cmd_sample(a) -> None:
             items.append({"side": side, "id": rid, "page": r.page, "text": r.text()[:600],
                           "candidates": [_brief(c) for c in cands],
                           "label": None, "partners": [], "unsure": False, "bad_extraction": False, "comment": ""})
-    _save(f, {"pair": p["id"], "split": p["split"], "old_doc": p["old"], "new_doc": p["new"], "labeller": None,
+    _save(f, {"pair": p["id"], "split": p["split"], "old_doc": p["old"], "new_doc": p["new"], "parser": parser_of(p), "labeller": None,
               "guideline": "flow_b/gold/GUIDELINES.md", "seed": a.seed, "created": date.today().isoformat(), "items": items})
     print(f"wrote {f} with {len(items)} items")
 
@@ -164,7 +164,7 @@ def _gold_units(pid: str) -> list[dict]:
 def cmd_changes(a) -> None:
     p = _pair(a.pair)
     f = _f(p["id"], "change", a.second)
-    old, new = rows_index(p["old"]), rows_index(p["new"])
+    old, new = pair_rows(p)
     g = _load(f) if f.exists() else {"pair": p["id"], "split": p["split"], "labeller": a.who, "items": []}
     have = {(i["old"], i["new"]) for i in g["items"]}
     for u in _gold_units(p["id"]):

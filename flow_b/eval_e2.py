@@ -64,8 +64,8 @@ def main() -> None:
                 continue
             d = asdict(al)
             # row ids -> logical table id (stitched tables have several physical ids)
-            lt_old = {part: t.tid for t in logical_tables(load_doc(p["old"])) for part in t.parts}
-            lt_new = {part: t.tid for t in logical_tables(load_doc(p["new"])) for part in t.parts}
+            lt_old = {part: t.tid for t in logical_tables(load_doc(p["old"], align.parser_of(p))) for part in t.parts}
+            lt_new = {part: t.tid for t in logical_tables(load_doc(p["new"], align.parser_of(p))) for part in t.parts}
             pl = pred_links(d["rows"], olds, news)
             tp = len(pl & glinks)
             a = acc[(m, "row")]; a[0] += tp; a[1] += len(pl); a[2] += len(glinks)

@@ -29,7 +29,7 @@ from rapidfuzz import fuzz
 
 from common.schema import ParsedValue
 from flow_a.value_parser import annualised, parse_value
-from flow_b.align import Alignment, Link, align_pair, load_pairs, rows_index
+from flow_b.align import Alignment, align_pair, load_pairs, pair_rows
 from flow_b.rows import Row, norm
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -260,7 +260,7 @@ def main() -> None:
     ap.add_argument("--align", default="hungarian", choices=["hungarian", "hungarian+llm"])
     ap.add_argument("--backend", default="local", choices=["api", "local"], help="for the alignment tie-break")
     ap.add_argument("--impact", default="rules", choices=["rules", "api_fewshot", "local_fewshot"])
-    ap.add_argument("--parser", default="pymupdf")
+    ap.add_argument("--parser", default=None)
     args = ap.parse_args()
     for p in load_pairs():
         if not (args.all or p["id"] in (args.pair or [])):
@@ -269,7 +269,7 @@ def main() -> None:
         if al is None:
             print(f"SKIP {p['id']}: canonical tables missing")
             continue
-        recs = type_impacts(records(al, rows_index(p["old"], args.parser), rows_index(p["new"], args.parser)), args.impact)
+        recs = type_impacts(records(al, *pair_rows(p, args.parser)), args.impact)
         f = save(p["id"], f"structural.{args.impact}", recs)
         by: dict[str, int] = {}
         for r in recs:

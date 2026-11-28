@@ -270,8 +270,19 @@ def _split_merge(left_a: list[Row], left_b: list[Row]) -> tuple[list[Link], set[
     return links, used_a, used_b
 
 
+def parser_of(pair: dict, parser: Optional[str] = None) -> str:
+    """Rows of a pair come from one extractor; NBP has no PyMuPDF tables, so pairs.json can say "docling"."""
+    return parser or pair.get("parser", "pymupdf")
+
+
+def pair_rows(pair: dict, parser: Optional[str] = None) -> tuple[dict[str, Row], dict[str, Row]]:
+    par = parser_of(pair, parser)
+    return rows_index(pair["old"], par), rows_index(pair["new"], par)
+
+
 def align_pair(pair: dict, method: Method = "hungarian", backend: Optional[str] = None,
-               parser: str = "pymupdf") -> Optional[Alignment]:
+               parser: Optional[str] = None) -> Optional[Alignment]:
+    parser = parser_of(pair, parser)
     od, nd = load_doc(pair["old"], parser), load_doc(pair["new"], parser)
     if od is None or nd is None or not od.tables or not nd.tables:
         return None
@@ -348,18 +359,18 @@ def main() -> None:
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--method", default="hungarian", choices=["exact", "hungarian", "hungarian+llm"])
     ap.add_argument("--backend", default="api", choices=["api", "local"])
-    ap.add_argument("--parser", default="pymupdf")
+    ap.add_argument("--parser", default=None, help="override the pair's parser from pairs.json")
     args = ap.parse_args()
     pairs = [p for p in load_pairs() if args.all or p["id"] in (args.pair or [])]
     for p in pairs:
         al = align_pair(p, args.method, args.backend, args.parser)
         if al is None:
-            print(f"SKIP {p['id']}: canonical tables missing for {args.parser}")
+            print(f"SKIP {p['id']}: canonical tables missing for {parser_of(p, args.parser)}")
             continue
         kinds: dict[str, int] = {}
         for l in al.rows:
             kinds[l.kind] = kinds.get(l.kind, 0) + 1
-        f = save(al, args.parser)
+        f = save(al, parser_of(p, args.parser))
         print(f"{p['id']:28s} {args.method:14s} tables={sum(l.kind == 'matched' for l in al.tables)}/{len(al.tables)} "
               f"rows={kinds} grey={len(al.grey)} -> {f.relative_to(ROOT)}")
 

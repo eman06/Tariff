@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import argparse
 
-from flow_b.align import align_pair, rows_index
+from flow_b.align import align_pair, pair_rows
 from flow_b.changes import RULES_DEFAULT, llm_impact, records, rule_impact
 from flow_b.evalcommon import OWNER, gold_changes, now, prf, test_pairs, write
 from flow_b.models import BACKENDS, available
@@ -70,7 +70,7 @@ def main() -> None:
     valid: dict[str, list[bool]] = {m: [] for m in methods}
     n_changes = 0
     for p, g in data:
-        old_rows, new_rows = rows_index(p["old"]), rows_index(p["new"])
+        old_rows, new_rows = pair_rows(p)
         units = g["items"]
         gold_changed = {(u["old"], u["new"]) for u in units if u["changes"]}
         olds = {u["old"] for u in units if u["old"]}

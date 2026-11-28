@@ -64,7 +64,7 @@ def errors() -> dict:
                              "cause": "no tables extracted",
                              "detail": f"PyMuPDF finds 0 tables on {d.n_pages} pages, so the pair cannot be aligned from PyMuPDF output"
                                        + (f"; Docling finds {len(dl.tables)}" if dl else "; Docling output not available yet"),
-                             "planned_fix": "align this pair on Docling output (and the VLM fallback for scanned pages, Flow A)"})
+                             "planned_fix": "pair is aligned on Docling rows (pairs.json parser=docling); scanned pages need the VLM fallback from Flow A"})
     # 2. Meezan's own list vs our records (recall check, not labels)
     mc = ROOT / "data" / "flow_b" / "meezan_check.json"
     if mc.exists():
@@ -89,8 +89,7 @@ def errors() -> dict:
                          "detail": f"only {tm}/{n_old} old tables matched; the extractor cuts the two versions into different tables "
                                    f"({n_old} vs {sum(1 for l in d['tables'] if l['new'])}), so rows fall to the global 'moved' pass",
                          "planned_fix": "match rows across all tables of a section, not only inside matched tables"})
-        olds = align.rows_index(p["old"])
-        news = align.rows_index(p["new"])
+        olds, news = align.pair_rows(p)
         bad = [l for l in d["rows"] if l["old"] and l["new"] and l["kind"] == "matched"
                and any(_gibberish(v) for v in list(olds[l["old"]].values.values()) + list(news[l["new"]].values.values()))]
         if bad:

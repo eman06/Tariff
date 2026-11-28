@@ -20,7 +20,7 @@ import re
 
 from rapidfuzz import fuzz
 
-from flow_b.align import align_pair, load_pairs, rows_index
+from flow_b.align import align_pair, load_pairs, pair_rows
 from flow_b.changes import records
 from flow_b.evalcommon import OWNER, ROOT, gold_changes, now, test_pairs, wilson, write
 from flow_b.rows import load_doc, norm
@@ -80,7 +80,7 @@ def meezan_check() -> None:
     if lst is None or al is None:
         print("need canonical meezan_2027h1_changes, meezan_2026h2, meezan_2027h1")
         return
-    recs = records(al, rows_index(pair["old"]), rows_index(pair["new"]))
+    recs = records(al, *pair_rows(pair))
     texts = [norm(" ".join(filter(None, [r.service, r.old_text, r.new_text]))) for r in recs]
     entries = []
     for t in lst.tables:

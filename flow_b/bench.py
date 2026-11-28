@@ -14,7 +14,7 @@ import random
 import numpy as np
 
 from flow_b import align
-from flow_b.align import load_pairs, row_scores, rows_index, tiebreak
+from flow_b.align import load_pairs, pair_rows, row_scores, tiebreak
 from flow_b.changes import llm_impact, records
 from flow_b.models import available
 
@@ -29,7 +29,7 @@ def main() -> None:
         raise SystemExit(f"backend {a.backend} not available")
     dev = next(p for p in load_pairs() if p["split"] == "dev")
     rng = random.Random(a.seed)
-    old, new = rows_index(dev["old"]), rows_index(dev["new"])
+    old, new = pair_rows(dev)
     al = align.align_pair(dev, "hungarian")
     lo, hi = align.CONFIG["grey"]
     grey = [l for l in al.rows if l.old and l.new and lo <= l.score < hi]
