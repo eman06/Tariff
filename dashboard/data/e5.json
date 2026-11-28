@@ -1,0 +1,143 @@
+{
+ "component": "E5 · Answers per condition and question type",
+ "owner": "Umaima",
+ "flow": "C",
+ "updated": "2026-11-28T16:18:28+00:00",
+ "status": "partial",
+ "n_questions": 96,
+ "rows": [
+  {
+   "condition": "B1",
+   "qtype": "structure_only",
+   "answer_acc": 0.5,
+   "correct_version": 0.75,
+   "date_correct": 0.75,
+   "citation_correct": 0.75,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.25
+  },
+  {
+   "condition": "B1",
+   "qtype": "text_visible",
+   "answer_acc": 0.5397,
+   "correct_version": 0.6429,
+   "date_correct": 0.6429,
+   "citation_correct": 0.6349,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.254
+  },
+  {
+   "condition": "B1",
+   "qtype": "control",
+   "answer_acc": 0.7933,
+   "correct_version": 0.7933,
+   "date_correct": 0.7933,
+   "citation_correct": 0.7133,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.1667,
+   "false_change_rate": 0.0
+  },
+  {
+   "condition": "B1",
+   "qtype": "all",
+   "answer_acc": 0.6701,
+   "correct_version": 0.7257,
+   "date_correct": 0.7257,
+   "citation_correct": 0.6806,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.2083,
+   "false_change_rate": 0.0
+  },
+  {
+   "condition": "B2",
+   "qtype": "structure_only",
+   "answer_acc": 0.5,
+   "correct_version": 0.75,
+   "date_correct": 0.75,
+   "citation_correct": 0.75,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.25
+  },
+  {
+   "condition": "B2",
+   "qtype": "text_visible",
+   "answer_acc": 0.5238,
+   "correct_version": 0.6508,
+   "date_correct": 0.6508,
+   "citation_correct": 0.6508,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.2302
+  },
+  {
+   "condition": "B2",
+   "qtype": "control",
+   "answer_acc": 0.78,
+   "correct_version": 0.78,
+   "date_correct": 0.78,
+   "citation_correct": 0.7,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.18,
+   "false_change_rate": 0.0
+  },
+  {
+   "condition": "B2",
+   "qtype": "all",
+   "answer_acc": 0.6562,
+   "correct_version": 0.7222,
+   "date_correct": 0.7222,
+   "citation_correct": 0.6806,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.2049,
+   "false_change_rate": 0.0
+  },
+  {
+   "condition": "P",
+   "qtype": "structure_only",
+   "answer_acc": 0.5,
+   "correct_version": 0.75,
+   "date_correct": 0.75,
+   "citation_correct": 0.75,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.25
+  },
+  {
+   "condition": "P",
+   "qtype": "text_visible",
+   "answer_acc": 0.5317,
+   "correct_version": 0.6429,
+   "date_correct": 0.6429,
+   "citation_correct": 0.6349,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.246
+  },
+  {
+   "condition": "P",
+   "qtype": "control",
+   "answer_acc": 0.78,
+   "correct_version": 0.78,
+   "date_correct": 0.78,
+   "citation_correct": 0.7,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.18,
+   "false_change_rate": 0.0
+  },
+  {
+   "condition": "P",
+   "qtype": "all",
+   "answer_acc": 0.6597,
+   "correct_version": 0.7188,
+   "date_correct": 0.7188,
+   "citation_correct": 0.6736,
+   "unsupported_rate": 0.0,
+   "abstain_rate": 0.2118,
+   "false_change_rate": 0.0
+  }
+ ],
+ "draft_labels": true,
+ "mode": "pipeline",
+ "seeds": [
+  0,
+  1,
+  2
+ ]
+}

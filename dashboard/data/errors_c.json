@@ -1,0 +1,186 @@
+{
+ "owner": "Umaima",
+ "updated": "2026-11-28T16:18:28+00:00",
+ "errors": [
+  {
+   "stage": "E4",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:002 [B1, seed 0]",
+   "cause": "gold cell not retrieved",
+   "detail": "Did Meezan Bank introduce a separate charge for Premium Infinite Metal Card (Meezan VISA Debit Card), Issuance Fee between Jul–Dec 2026 and Jan–Jun 2027? Gold: '100,000' (meezan_2027h1); got abstained (generator failed (schema: Input should be a valid string)). 63 wrong answers with this cause.",
+   "planned_fix": "Index the column header and the parent label with the cell, and widen k for change questions."
+  },
+  {
+   "stage": "E4",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h1__add_feb:016 [B1, seed 0]",
+   "cause": "gold cell not retrieved",
+   "detail": "Is Cash Deposit Machine Charges, Amount 100,001 to 250,000 at Bank Alfalah more expensive from 1 February 2025 than before 1 February 2025? Gold: 'Amount 100,001 to 250,000 - Fee: Rs. 350 + FED' (alfalah_2025h1_add_feb); got 'BAFL deposits during off-banking hours* Up to Rs. 10,000 - Fee: Rs. 25 + FED Rs. 10,001 to 100,000 - Fee: Rs. 50 + FED Rs. 100,001 to 250,000 - Fee: Rs. 100 + FED Rs. 250,001 to 500,000 - Fee: Rs. 125 + FED Rs. 500,001 Above -150+ FED Other Bank Account Deposits Up to Rs. 10,000 - Fee: Rs. 144 + FED Rs. 10,001 to 100,000 - Fee: Rs. 210 + FED Rs. 100,001 to 250,000 - Fee: Rs. 420 + FED Rs. 250,001 to 500,000 - Fee: Rs. 720 + FED Rs. 500,001 Above - Fee: Rs. 1000 or 0.1% whichever is higher + FED * Off-banking hours refer to 6:00 PM to 9:00 AM (Monday to Saturday) and the full day on Sundays and public/gazetted holidays. All charges for CDM Digital Cash Management will be decided on a case- to-case basis through an agreement between the customer and the Bank.' from alfalah_2026h2. 63 wrong answers with this cause.",
+   "planned_fix": "Index the column header and the parent label with the cell, and widen k for change questions."
+  },
+  {
+   "stage": "E4",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h2__2026h1:019 [B1, seed 0]",
+   "cause": "gold cell not retrieved",
+   "detail": "What is the charge for Balance Enquiry at Bank Alfalah? Gold: 'printed (On-Us ATMs) PKR 4.67/- Per transaction when receipt is printed (Off-Us ATMs)' (alfalah_2026h1); got 'NIL PKR 9.34/- per enquiry (including receipt charges)' from alfalah_2026h1. 63 wrong answers with this cause.",
+   "planned_fix": "Index the column header and the parent label with the cell, and widen k for change questions."
+  },
+  {
+   "stage": "E4",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h1__add_feb:039 [B1, seed 0]",
+   "cause": "gold cell not retrieved",
+   "detail": "Is Other Bank Accounts (Cash Deposit Machine Charges), Up to Amount 10,000 at Bank Alfalah more expensive from 1 February 2025 than before 1 February 2025? Gold: 'Up to Amount 10,000 - Fee: Rs. 120 + FED' (alfalah_2025h1_add_feb); got 'Other Bank Account Deposits Up to Rs. 10,000 - Fee: Rs. 144 + FED Rs. 10,001 to 100,000 - Fee: Rs. 210 + FED Rs. 100,001 to 250,000 - Fee: Rs. 420 + FED Rs. 250,001 to 500,000 - Fee: Rs. 720 + FED Rs. 500,001 Above - Fee: Rs. 1000 or 0.1% whichever is higher + FED' from alfalah_2026h2. 63 wrong answers with this cause.",
+   "planned_fix": "Index the column header and the parent label with the cell, and widen k for change questions."
+  },
+  {
+   "stage": "E4",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h2__2026h1:040 [B1, seed 0]",
+   "cause": "gold cell not retrieved",
+   "detail": "What was the charge for Balance Enquiry at Bank Alfalah on 15 February 2026? Gold: 'printed (On-Us ATMs) PKR 4.67/- Per transaction when receipt is printed (Off-Us ATMs)' (alfalah_2026h1); got 'NIL PKR 9.34/- per enquiry (including receipt charges)' from alfalah_2026h1. 63 wrong answers with this cause.",
+   "planned_fix": "Index the column header and the parent label with the cell, and widen k for change questions."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h2__2026h1:006 [B1, seed 0]",
+   "cause": "abstained although the gold cell was retrieved",
+   "detail": "Has Bank Alfalah changed what it charges for From 1-Link member bank ATM since Jul–Dec 2025? Gold: 'Rs. 4.67/- per enquiry' (alfalah_2026h1); got abstained (generator failed (schema: Input should be a valid string)). 161 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:007 [B1, seed 0]",
+   "cause": "abstained although the gold cell was retrieved",
+   "detail": "Did the charge for Postal Charges/ International Courier Charges, Roshan Digital Account - PKR at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026? Gold: 'Flat PKR 10,000/' (alfalah_2026h2); got abstained (generator failed (schema: Input should be a valid string)). 161 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:017 [B1, seed 0]",
+   "cause": "abstained although the gold cell was retrieved",
+   "detail": "Did the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - FCY at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026? Gold: 'Flat PKR 10,000/-' (alfalah_2026h2); got abstained (No matching cell found for the period Jan-Jun 2026.). 161 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h1__add_feb:018 [B1, seed 0]",
+   "cause": "abstained although the gold cell was retrieved",
+   "detail": "If I had used Other Bank Accounts (Cash Deposit Machine Charges), Up to Amount 10,000 at Bank Alfalah on 20 January 2025, what would it have cost? Gold: 'Up to Amount 10,000 - Fee: Rs. 100' (alfalah_2025h1); got abstained (answer failed the citation check: value 'PKR 100' does not match the cited cell (alfalah_2025h1:p61:t0:r11:c1 = 'Free PKR 100 PKR 150 PKR 300 PKR 500 PKR 1,000 or 0.1%, whichever is higher')). 161 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:021 [B1, seed 0]",
+   "cause": "abstained although the gold cell was retrieved",
+   "detail": "Did the charge for Cheque Book Delivery Fee (Only Cheque Book Delivery), Roshan Digital Account - PKR at Bank Alfalah go up from Jan–Jun 2026 to Jul–Dec 2026? Gold: 'Flat PKR 10,000' (alfalah_2026h2); got abstained (generator failed (schema: Input should be a valid string)). 161 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:011 [B1, seed 0]",
+   "cause": "answered from the wrong version",
+   "detail": "Is World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank more expensive in Jan–Jun 2027 than in Jul–Dec 2026? Gold: '30,000' (meezan_2027h1); got '27,500' from meezan_2026h2. 25 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:012 [B1, seed 0]",
+   "cause": "answered from the wrong version",
+   "detail": "Has Bank Alfalah changed what it charges for Debit Card Delivery Fee, Roshan Digital Account - PKR since Jan–Jun 2026? Gold: 'Flat PKR 10,000' (alfalah_2026h2); got 'As per actual (Capped at PKR5,000/-)' from alfalah_2026h1. 25 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:014 [B1, seed 0]",
+   "cause": "answered from the wrong version",
+   "detail": "Has Meezan Bank changed what it charges for Infinite Card (Meezan VISA Debit Card), Annual Fee since Jul–Dec 2026? Gold: '50,000' (meezan_2027h1); got 'Rs. 45,000' from meezan_2026h2. 25 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:011 [B1, seed 1]",
+   "cause": "answered from the wrong version",
+   "detail": "Is World Card (Meezan MasterCard Debit Card), Annual Fee at Meezan Bank more expensive in Jan–Jun 2027 than in Jul–Dec 2026? Gold: '30,000' (meezan_2027h1); got '27,500' from meezan_2026h2. 25 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:012 [B1, seed 1]",
+   "cause": "answered from the wrong version",
+   "detail": "Has Bank Alfalah changed what it charges for Debit Card Delivery Fee, Roshan Digital Account - PKR since Jan–Jun 2026? Gold: 'Flat PKR 10,000' (alfalah_2026h2); got 'As per actual (Capped at PKR5,000/-)' from alfalah_2026h1. 25 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:003 [B1, seed 0]",
+   "cause": "wrong value from a retrieved cell",
+   "detail": "Did Meezan Bank introduce a separate charge for Premium Infinite Metal Card (Meezan VISA Debit Card), Annual Fee between Jul–Dec 2026 and Jan–Jun 2027? Gold: '100,000' (meezan_2027h1); got '100,000' from meezan_2027h1. 43 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2025h2__2026h1:027 [B1, seed 0]",
+   "cause": "wrong value from a retrieved cell",
+   "detail": "What was the charge for From 1-Link member bank ATM at Bank Alfalah on 15 February 2026? Gold: 'Rs. 4.67/- per enquiry' (alfalah_2026h1); got 'PKR 35/-' from alfalah_2026h1. 43 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:alfalah_2026h1__2026h2:033 [B1, seed 0]",
+   "cause": "wrong value from a retrieved cell",
+   "detail": "Is Debit Card Delivery Fee, Roshan Digital Account - PKR at Bank Alfalah more expensive in Jul–Dec 2026 than in Jan–Jun 2026? Gold: 'Flat PKR 10,000' (alfalah_2026h2); got 'Flat PKR 10,000' from alfalah_2026h2. 43 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h1__2026h2:063 [B1, seed 0]",
+   "cause": "wrong value from a retrieved cell",
+   "detail": "What is the charge for Roshan Apna Ghar (Disbursed Amount) (Membership Criteria) at Meezan Bank? Gold: 'Not Applicable' (meezan_2026h2); got 'Equivalent to PKR 8 Million or more' from meezan_2026h2. 43 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  },
+  {
+   "stage": "E5",
+   "owner": "Umaima",
+   "status": "observed",
+   "item": "test:meezan_2026h2__2027h1:003 [B1, seed 1]",
+   "cause": "wrong value from a retrieved cell",
+   "detail": "Did Meezan Bank introduce a separate charge for Premium Infinite Metal Card (Meezan VISA Debit Card), Annual Fee between Jul–Dec 2026 and Jan–Jun 2027? Gold: '100,000' (meezan_2027h1); got '100,000' from meezan_2027h1. 43 wrong answers with this cause.",
+   "planned_fix": "Tighten the answer prompt (quote the cited cell verbatim, state the change only when a V/C/A/S record says so)."
+  }
+ ]
+}
