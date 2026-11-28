@@ -52,6 +52,8 @@ def main_census() -> None:
     for p, g in data:
         text_keys = {(r.old_rid, r.new_rid) for r in (diff(p) or [])}
         for u in g["items"]:
+            if u.get("sample") == "changed_rows":   # chosen because they changed: would bias prevalence
+                continue
             for c in u["changes"]:
                 if c["impact"] not in "VCAS":
                     continue

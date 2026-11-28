@@ -97,3 +97,9 @@ At least 300 gold row pairs over the pairs, and at least 150 gold changes. Sprea
   (found by searching the whole other document where the right row was not among the candidates). These were not checked
   against the PDF; they carry `ai_best_guess: true` and should be reported separately or excluded in a robustness check.
   7 unreadable NBP fragments stay unsure and are excluded from scoring.
+- 2026-11-29: extra changed-rows sample, to reach 150 changes. Old rows outside the gold sample whose closest new row
+  (plain string similarity, not the aligner) has near-identical text but different values; 91 row pairs with 99 changes,
+  labelled by Claude only (not checked by the labeller). Stored in the change files with `sample: changed_rows` and
+  `ai_only: true`. Used only for impact typing (E3 impact macro-F1, confusion matrix); excluded from E3 detection and
+  from the census, because rows chosen for having changed would inflate recall and prevalence. NBP gave none: its
+  candidates were OCR noise. The sample leans towards V changes.

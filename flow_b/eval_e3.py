@@ -72,9 +72,11 @@ def main() -> None:
     for p, g in data:
         old_rows, new_rows = pair_rows(p)
         units = g["items"]
-        gold_changed = {(u["old"], u["new"]) for u in units if u["changes"]}
-        olds = {u["old"] for u in units if u["old"]}
-        news = {u["new"] for u in units if u["new"]}
+        # detection uses the random sample only; the changed-rows sample was picked because rows changed
+        rnd = [u for u in units if u.get("sample") != "changed_rows"]
+        gold_changed = {(u["old"], u["new"]) for u in rnd if u["changes"]}
+        olds = {u["old"] for u in rnd if u["old"]}
+        news = {u["new"] for u in rnd if u["new"]}
         al = align_pair(p, "hungarian")
         struct = records(al, old_rows, new_rows) if al else []
         text = diff(p) or []

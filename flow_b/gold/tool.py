@@ -332,8 +332,10 @@ def cmd_apply_review(a) -> None:
                     c["new"] = rn.values.get(col) if rn and col else None
                 units.append({"old": o, "new": n, "align_label": lab["label"], "changes": chs,
                               "from_item": k, "edited": it["edited"], "ai_best_guess": r["ai_guess"]})
-        writes.append((fa, g, _f(pid, "change"), {"pair": pid, "split": p["split"], "labeller": a.who,
-                                                   "method": g["method"], "items": units}))
+        fc = _f(pid, "change")
+        extra = [u for u in _load(fc)["items"] if u.get("sample") == "changed_rows"] if fc.exists() else []
+        writes.append((fa, g, fc, {"pair": pid, "split": p["split"], "labeller": a.who,
+                                   "method": g["method"], "items": units + extra}))
     if errors:
         print("nothing written; fix these lines in", REVIEW)
         print("\n".join(errors))

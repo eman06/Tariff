@@ -560,6 +560,415 @@
    "from_item": 50,
    "edited": false,
    "ai_best_guess": false
+  },
+  {
+   "old": "bop_2021h1:p7:t1:r6",
+   "new": "bop_2021h2:p6:t0:r10",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r22",
+   "new": "bop_2021h2:p20:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r5",
+   "new": "bop_2021h2:p19:t0:r9",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Issuance & Renewal PKR 750 per annum Supplementary @ PKR 450 per annum",
+     "new": "Issuance & Renewal/Replacement PKR 900 per annum Supplementary @ PKR 550 per annum"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Issuance & Renewal PKR 750 per annum Supplementary @ PKR 450 per annum",
+     "new": "Issuance & Renewal/Replacement PKR 900 per annum Supplementary @ PKR 550 per annum"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "S",
+     "secondary": [],
+     "column": "c3",
+     "old": "Issuance & Renewal PKR 750 per annum Supplementary @ PKR 450 per annum",
+     "new": "Issuance & Renewal/Replacement PKR 900 per annum Supplementary @ PKR 550 per annum"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r11",
+   "new": "bop_2021h2:p19:t0:r14",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r9",
+   "new": "bop_2021h2:p19:t0:r12",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r23",
+   "new": "bop_2021h2:p20:t0:r7",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "PKR 40/- per month",
+     "new": "PKR 45/- per month"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p4:t0:r12",
+   "new": "bop_2021h2:p3:t0:r13",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p23:t0:r6",
+   "new": "bop_2021h2:p22:t0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "S",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r7",
+   "new": "bop_2021h2:p19:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Issuance & Renewal PKR 1500/- per annum Supplementary @ PKR 1500 per annum",
+     "new": "Issuance & Renewal/Replacement PKR 1700/- per annum Supplementary @ PKR 1500 per annum"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "S",
+     "secondary": [],
+     "column": "c3",
+     "old": "Issuance & Renewal PKR 1500/- per annum Supplementary @ PKR 1500 per annum",
+     "new": "Issuance & Renewal/Replacement PKR 1700/- per annum Supplementary @ PKR 1500 per annum"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r15",
+   "new": "bop_2021h2:p19:t0:r18",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r21",
+   "new": "bop_2021h2:p20:t0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r19",
+   "new": "bop_2021h2:p20:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r18",
+   "new": "bop_2021h2:p20:t0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r17",
+   "new": "bop_2021h2:p20:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r27",
+   "new": "bop_2021h2:p20:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p20:t0:r10",
+   "new": "bop_2021h2:p19:t0:r13",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p24:t0:r0",
+   "new": "bop_2021h2:p15:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "N",
+     "secondary": [],
+     "column": "c3",
+     "old": "3% of Principal Amount",
+     "new": "3 % of Principal Payment"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p13:t0:r0",
+   "new": "bop_2021h2:p12:t0:r0",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Rs.100/- Flat",
+     "new": "Rs.120/- Flat"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p24:t0:r22",
+   "new": "bop_2021h2:p25:t0:r28",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p17:t0:r5",
+   "new": "bop_2021h2:p16:t0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c3",
+     "old": "Rs. 200/- per transaction Nil for Bancassurance Standing Instructions",
+     "new": "Rs. 232/- per transaction (inclusive of FED/PST) Nil for Bancassurance Standing Instructions"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "bop_2021h1:p12:t0:r3",
+   "new": "bop_2021h2:p11:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c3",
+     "old": "PKR 1000 or 0.25% of TT amount, whichever is higher",
+     "new": "PKR 1160 or 0.29% of TT amount (Inclusive of FED/PST), whichever is higher"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
   }
  ]
 }

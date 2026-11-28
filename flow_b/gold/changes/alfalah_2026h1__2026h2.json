@@ -589,6 +589,423 @@
    "from_item": 50,
    "edited": false,
    "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2026h1:p66:t0:r3",
+   "new": "alfalah_2026h2:p57:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "N",
+     "secondary": [],
+     "column": "note fees will be applicable on all branchless banking carded wallet products#1",
+     "old": "Rs. 25/-",
+     "new": "PKR 25/-"
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p65:t0:r20",
+   "new": "alfalah_2026h2:p56:t0:r19",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "N",
+     "secondary": [],
+     "column": "note fees will be applicable on all branchless banking carded wallet products#1",
+     "old": "NIL PKR 9.34/- per enquiry (including receipt charges) Rs. 100/- per enquiry",
+     "new": "NIL PKR 9.34/- per enquiry (including receipt charges) PKR 100/- per enquiry"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p56:t0:r7",
+   "new": "alfalah_2026h2:p53:t0:r13",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p56:t0:r8",
+   "new": "alfalah_2026h2:p53:t0:r14",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p67:t0:r14",
+   "new": "alfalah_2026h2:p62:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p56:t0:r6",
+   "new": "alfalah_2026h2:p53:t0:r12",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r7",
+   "new": "alfalah_2026h2:p12:t0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Rs. 22,000/-",
+     "new": "Rs. 23,000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r6",
+   "new": "alfalah_2026h2:p12:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p65:t0:r18",
+   "new": "alfalah_2026h2:p56:t0:r17",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "note fees will be applicable on all branchless banking carded wallet products#1",
+     "old": "Up to Rs. 500/-",
+     "new": "PKR 500/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r12",
+   "new": "alfalah_2026h2:p12:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c3",
+     "old": "As per actual",
+     "new": "Rs. 3,000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p65:t0:r15",
+   "new": "alfalah_2026h2:p56:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "C"
+     ],
+     "column": "note fees will be applicable on all branchless banking carded wallet products#1",
+     "old": "Up to Rs. 1,000/-",
+     "new": "PKR 1,500/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p29:t0:r16",
+   "new": "alfalah_2026h2:p27:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p65:t0:r2",
+   "new": "alfalah_2026h2:p56:t0:r15",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "C"
+     ],
+     "column": "note fees will be applicable on all branchless banking carded wallet products#1",
+     "old": "Up to Rs. 2,000/-",
+     "new": "PKR 1,500/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r10",
+   "new": "alfalah_2026h2:p12:t0:r4",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c3",
+     "old": "As per actual (Capped at PKR5,000/-)",
+     "new": "Flat PKR 10,000"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p67:t0:r11",
+   "new": "alfalah_2026h2:p62:t0:r0",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 150/- per transaction",
+     "new": "Rs. 180/- per transaction"
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p71:t0:r3",
+   "new": "alfalah_2026h2:p67:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "minimum threshold",
+     "old": "PKR 1 Million Bancassurance, or PKR 10 Million AUM* including at least",
+     "new": "150 Million AUM"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r9",
+   "new": "alfalah_2026h2:p12:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Rs. 6,600/-",
+     "new": "Rs. 3,000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r14",
+   "new": "alfalah_2026h2:p12:t0:r7",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "c2",
+     "old": "Free",
+     "new": "Free, however correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/-"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "c3",
+     "old": "Free",
+     "new": "Free, however correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p74:t0:r20",
+   "new": "alfalah_2026h2:p12:t0:r8",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c2",
+     "old": "As per actual + FED/Sales Tax (capped at Rs. 5,000/-)",
+     "new": "Flat PKR 10,000/"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "S"
+     ],
+     "column": "c3",
+     "old": "As per actual + FED/Sales Tax (capped at Rs. 5,000/-)",
+     "new": "Flat PKR 10,000/"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p29:t0:r12",
+   "new": "alfalah_2026h2:p27:t0:r12",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "c2",
+     "old": "Rs. 800/- per application",
+     "new": "Rs. 800/- per application Processing fee shall also be applicable on annual basis for cases approved for 03 years validity of charge documents but with annual review condition at existing level."
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2026h1:p67:t0:r10",
+   "new": "alfalah_2026h2:p61:t0:r26",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 1000/- per transaction",
+     "new": "Rs. 1,200/- per transaction"
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
   }
  ]
 }

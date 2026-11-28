@@ -541,6 +541,217 @@
    "from_item": 50,
    "edited": false,
    "ai_best_guess": false
+  },
+  {
+   "old": "meezan_2026h2:p9:x0:r2",
+   "new": "meezan_2027h1:p9:x0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.1,800/- for customers",
+     "new": "Rs.2,200/- for customers"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p14:t0:r10",
+   "new": "meezan_2027h1:p14:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p14:t0:r4",
+   "new": "meezan_2027h1:p14:t0:r7",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p14:t0:r3",
+   "new": "meezan_2027h1:p14:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p16:x0:r19",
+   "new": "meezan_2027h1:p16:x0:r19",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 25/- for each subsequent 50",
+     "new": "Rs. 50/- for each subsequent 50"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p6:x0:r5",
+   "new": "meezan_2027h1:p6:x0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.1,200/- (Flat)",
+     "new": "Rs.1,500/- (Flat)"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p6:x0:r2",
+   "new": "meezan_2027h1:p6:x0:r0",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 1,800/- (Flat)",
+     "new": "Rs. 2,000/- (Flat)"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p18:x0:r19",
+   "new": "meezan_2027h1:p18:x0:r28",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 2,200 on Meezan MasterCard World Card will be levied if Premium Customer not maintaining eligibility criteria of",
+     "new": "Rs. 2,500 on Meezan MasterCard World Card will be levied if Premium Customer not maintaining"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p18:x0:r18",
+   "new": "meezan_2027h1:p18:x0:r27",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 800 on Meezan MasterCard Platinum Card will be levied if the relationship status of the customer is no longer",
+     "new": "Rs. 1,000 on Meezan MasterCard Platinum Card will be levied if the relationship status of the customer"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p6:x0:r6",
+   "new": "meezan_2027h1:p6:x0:r4",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_rename",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2026h2:p15:x0:r24",
+   "new": "meezan_2027h1:p15:t0:r15",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
   }
  ]
 }

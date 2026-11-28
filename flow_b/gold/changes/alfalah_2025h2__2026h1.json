@@ -614,6 +614,212 @@
    "from_item": 49,
    "edited": false,
    "ai_best_guess": false
+  },
+  {
+   "old": "alfalah_2025h2:p61:t0:r12",
+   "new": "alfalah_2026h1:p10:t0:r18",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "NIL PKR 6.26/- per enquiry (including receipt charges)",
+     "new": "Rs. 35/- per transaction NIL PKR 9.34/- per enquiry (including receipt charges)"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p70:t0:r17",
+   "new": "alfalah_2026h1:p74:t0:r17",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Free on BAFL ATM. Other Local ATMs Rs. 23.44/-",
+     "new": "On BAFL ATM, no Charges. On other bank ATM, PKR 35 per transaction"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p60:t0:r11",
+   "new": "alfalah_2026h1:p63:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p70:t0:r8",
+   "new": "alfalah_2026h1:p74:t0:r8",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Rs. 20,500/-",
+     "new": "Rs. 22,000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p37:t0:r23",
+   "new": "alfalah_2026h1:p40:t0:r23",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 50/- per",
+     "new": "Rs. 60/- per month"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p70:t0:r19",
+   "new": "alfalah_2026h1:p74:t0:r19",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Free on BAFL ATM. Other Local ATMs Rs. 3.13/-",
+     "new": "On BAFL ATM, no charges. On other bank ATM, PKR 4.67"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p70:t0:r6",
+   "new": "alfalah_2026h1:p74:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c3",
+     "old": "Rs. 4,400/-",
+     "new": "Rs. 5,000/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p26:t0:r22",
+   "new": "alfalah_2026h1:p29:t0:r21",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "C"
+     ],
+     "column": "c2",
+     "old": "New facility/enhancement/renewal with enhancement Up to Rs. 4.999M - Up to 0.2% or a minimum of PKR 5,500/- From Rs. 5M to Rs. 9.999M – Up to 0.2% or a minimum of PKR 11,500/- From Rs. 10M to Rs. 15M - Up to 0.2% or a minimum of PKR 17,000/- Or as per arrangement approved by the Bank's Competent Authority.",
+     "new": "New facility/enhancement/renewal with enhancement Up to Rs. 4.999M - PKR 5500/- From Rs. 5M to Rs. 9.999M – PKR 11500/- From Rs. 10M to Rs. 15M - PKR 17000/"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p31:t0:r3",
+   "new": "alfalah_2026h1:p33:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p37:t0:r18",
+   "new": "alfalah_2026h1:p40:t0:r18",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 3.13/- per enquiry",
+     "new": "Rs. 4.67/- per enquiry"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p37:t0:r11",
+   "new": "alfalah_2026h1:p40:t0:r11",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 23.44 per transaction",
+     "new": "Rs. 35/- per transaction"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "alfalah_2025h2:p26:t0:r3",
+   "new": "alfalah_2026h1:p29:t0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "S",
+     "secondary": [],
+     "column": "c2",
+     "old": "Up to Rs. 500,000 Rs. 200/- B/w Rs. 500,001 and Rs. 1,000,000 Rs. 450/- B/w Rs. 1,000,001 and Rs. 2,000,000 Rs. 1,000/- B/w Rs. 2,000,001 and Rs. 4,000,000 Rs. 1,800/- B/w Rs. 4,000,001 and Rs. 5,000,000 Rs. 2,750/- Above Rs. 5,000,000/- Rs. 5,000/-",
+     "new": "Existing applicable rate on Loan will be applied on overdue principal installment"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
   }
  ]
 }

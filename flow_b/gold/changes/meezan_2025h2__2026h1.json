@@ -534,6 +534,302 @@
    "from_item": 50,
    "edited": false,
    "ai_best_guess": false
+  },
+  {
+   "old": "meezan_2025h2:p21:x0:r1",
+   "new": "meezan_2026h1:p20:x0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 1,800/- (+FED)",
+     "new": "Rs. 2,200/- (+FED)"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p7:x0:r16",
+   "new": "meezan_2026h1:p6:x0:r16",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "USD 65/- (or equivalent) to be recovered from Rs.1,000/- in case of inland letter of credit",
+     "new": "USD 80/- (or equivalent) to be recovered from Rs.1,000/- in case of inland letter of credit"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p15:x0:r10",
+   "new": "meezan_2026h1:p14:t0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p20:t0:r1",
+   "new": "meezan_2026h1:p19:x0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p10:x0:r5",
+   "new": "meezan_2026h1:p9:x0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.1,500/- for non-customer",
+     "new": "Rs.1,800/- for non-customer"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p10:x0:r10",
+   "new": "meezan_2026h1:p9:x0:r10",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.25% Min Rs. 1,000/-",
+     "new": "0.3% Min Rs. 1,250/-"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.25% Min Rs. 1,000/-",
+     "new": "0.3% Min Rs. 1,250/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p7:x0:r4",
+   "new": "meezan_2026h1:p6:x0:r4",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.15%, minimum Rs. 500/-",
+     "new": "0.15%, minimum Rs. 625/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p10:x0:r4",
+   "new": "meezan_2026h1:p9:x0:r4",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.1,200/- for customers",
+     "new": "Rs.1,500/- for customers"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p13:t0:r2",
+   "new": "meezan_2026h1:p12:t0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "non premium free",
+     "old": "Rs.20 per leaf",
+     "new": "Rs.25 per leaf"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p10:x0:r2",
+   "new": "meezan_2026h1:p9:x0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.1,500/- for customers",
+     "new": "Rs.1,800/- for customers"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p7:x0:r1",
+   "new": "meezan_2026h1:p6:x0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.15%, minimum Rs. 1500/-",
+     "new": "0.18%, minimum Rs. 1,875/-"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.15%, minimum Rs. 1500/-",
+     "new": "0.18%, minimum Rs. 1,875/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p14:t0:r15",
+   "new": "meezan_2026h1:p13:t0:r15",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c2",
+     "old": "Rs.250/- (Flat) per instrument",
+     "new": "Rs.300/- (Flat) per instrument"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p14:t0:r14",
+   "new": "meezan_2026h1:p13:t0:r14",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c2",
+     "old": "Rs.300/- (Flat) per instrument Rs.300/- per instrument Plus Courier charges",
+     "new": "Rs.375/- (Flat) per instrument Rs.375/- per instrument Plus Courier charges"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c2",
+     "old": "Rs.300/- (Flat) per instrument Rs.300/- per instrument Plus Courier charges",
+     "new": "Rs.375/- (Flat) per instrument Rs.375/- per instrument Plus Courier charges"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p10:x0:r3",
+   "new": "meezan_2026h1:p9:x0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.2,500/- for non-customer",
+     "new": "Rs.3,000/- for non-customer"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p20:t2:r0",
+   "new": "meezan_2026h1:p20:x0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
+  },
+  {
+   "old": "meezan_2025h2:p7:x0:r24",
+   "new": "meezan_2026h1:p6:x0:r24",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 2,000/-",
+     "new": "Rs. 2,200/-"
+    }
+   ],
+   "sample": "changed_rows",
+   "ai_only": true
   }
  ]
 }
