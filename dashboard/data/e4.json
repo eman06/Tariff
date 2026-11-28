@@ -1,0 +1,32 @@
+{
+ "component": "E4 · Retrieval",
+ "owner": "Umaima (23i-0790)",
+ "flow": "C",
+ "updated": "2026-11-28T16:05:14+00:00",
+ "status": "partial",
+ "n_questions": 96,
+ "methods": [
+  {
+   "name": "no_date_filter",
+   "recall_at_5": 0.875,
+   "mrr": 0.5292,
+   "correct_version_at_5": 0.3437
+  },
+  {
+   "name": "date_filter",
+   "recall_at_5": 0.9375,
+   "mrr": 0.8554,
+   "correct_version_at_5": 0.7875
+  }
+ ],
+ "retriever": {
+  "mode": "hybrid",
+  "bm25": "rank_bm25",
+  "dense": "char3-tfidf",
+  "rrf_k": 60,
+  "source": "canonical:pymupdf",
+  "n_cells": 5536
+ },
+ "n_draft_questions": 96,
+ "gold_cells_not_in_index": 0
+}
