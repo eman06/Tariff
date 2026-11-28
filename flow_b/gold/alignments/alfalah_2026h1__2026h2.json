@@ -2591,39 +2591,39 @@
   },
   {
    "side": "new",
-   "id": "alfalah_2026h2:p68:t0:r21",
+   "id": "alfalah_2026h2:p68:t0:r2",
    "page": 68,
-   "text": "Roshan Digital Account › Bill Payment | c2: 0 - 1,000 1,001 - 2,500 2,501 - 4,000 4,001 - 6,000 6,001 - 8,000 8,001 - 10,000 10,001 - 13,000 13,001-15,000 15,001 - 20,000 20,001 - 25,000 25,001 - 30,000 30,001 - 40,000 40,001 - 50,000 | c3: Rs. 39.66 Rs. 80.17 Rs. 119.83 Rs. 160.34 Rs. 200 Rs. 239.66 Rs. 280.17 Rs. 310.34 Rs. 379.31 Rs. 439.66 Rs. 500 Rs. 560.34 Rs. 620.69",
+   "text": "Roshan Digital Account › Account Maintenance/ Minimum Balance Service Charges | c0: 2 | c2: Free | c3: Free",
    "candidates": [
-    {
-     "id": "alfalah_2026h1:p75:t0:r7",
-     "page": 75,
-     "text": "Roshan Digital Account › E Statements | c0: 31. | c2: Free | c3: Free"
-    },
-    {
-     "id": "alfalah_2026h1:p67:t0:r12",
-     "page": 67,
-     "text": "Digital Banking › 10. Alfa Cash Withdrawal (via IB, Alfa, ATM and CDM) 0 - 1,000 1,001 - 2,500 2,501 - 4,000 4,001 - 6,000 6,001 - 8,000 8,001 - 10,000 10,001 - 13,000 13,001 - 15,000 15,001 - 20,000 20,001 - 25,000 25,001 - 30,000 30,001 - 40,000 40,001 - 50,000 | c1: Received via Partner (+FED) Rs. 39.66 Rs. 80.17 Rs. 119.83 Rs. 160.34 Rs. 200/- Rs. 239.66 Rs. 280.17 Rs. 310.34 Rs. 379.31 Rs. 439.66 Rs. 500/- Rs. 560.34 Rs. 620.69 | c2: Received via Bank Alfalah (+FED) Rs. 20/- Rs. 40/- Rs. 60/- Rs. 80/- Rs. 100/- Rs. 120/- Rs. 140/- Rs. 160/- Rs. 200/- Rs. 220/- Rs. 250/- Rs. 280/- Rs. 310/"
-    },
-    {
-     "id": "alfalah_2026h1:p74:t0:r24",
-     "page": 74,
-     "text": "Roshan Digital Account › Bill Payment | c2: 0 - 1,000 1,001 - 2,500 2,501 - 4,000 4,001 - 6,000 6,001 - 8,000 8,001 - 10,000 10,001 - 13,000 13,001-15,000 15,001 - 20,000 20,001 - 25,000 25,001 - 30,000 30,001 - 40,000 40,001 - 50,000 | c3: Rs. 39.66 Rs. 80.17 Rs. 119.83 Rs. 160.34 Rs. 200 Rs. 239.66 Rs. 280.17 Rs. 310.34 Rs. 379.31 Rs. 439.66 Rs. 500 Rs. 560.34 Rs. 620.69"
-    },
     {
      "id": "alfalah_2026h1:p75:t0:r4",
      "page": 75,
      "text": "Roshan Digital Account › SMS Alerts | c0: 28. | c2: Free | c3: Free"
     },
     {
-     "id": "alfalah_2026h1:p74:t0:r1",
-     "page": 74,
-     "text": "Roshan Digital Account › Account Opening | c0: 1 | c2: Free | c3: Free"
-    },
-    {
      "id": "alfalah_2026h1:p75:t0:r5",
      "page": 75,
      "text": "Roshan Digital Account › Alfa | c0: 29. | c2: Free | c3: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r2",
+     "page": 74,
+     "text": "Roshan Digital Account › Account Maintenance/ Minimum Balance Service Charges | c0: 2 | c2: Free | c3: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p75:t0:r7",
+     "page": 75,
+     "text": "Roshan Digital Account › E Statements | c0: 31. | c2: Free | c3: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r3",
+     "page": 74,
+     "text": "Roshan Digital Account › Account Balance Inquiry | c0: 3 | c2: Free | c3: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r1",
+     "page": 74,
+     "text": "Roshan Digital Account › Account Opening | c0: 1 | c2: Free | c3: Free"
     }
    ],
    "label": null,
@@ -3623,39 +3623,39 @@
   },
   {
    "side": "new",
-   "id": "alfalah_2026h2:p64:t0:r7",
+   "id": "alfalah_2026h2:p64:t0:r5",
    "page": 64,
-   "text": "Digital Banking › M - Over Draft › APR | c1: 35% Annually",
+   "text": "Digital Banking › M - Over Draft › Debit Card Charges | c1: As per SOBC, Consumer Banking: Sec A Pt 5 \"Debit Card\". Only this sections will only be followed for any account type & branch type.",
    "candidates": [
     {
-     "id": "alfalah_2026h1:p69:t0:r5",
+     "id": "alfalah_2026h1:p69:t0:r9",
      "page": 69,
-     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Annual Fee | c2: Rs 0/-"
+     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Cheque Book Issuance | c2: As per SOBC, General Banking: Miscellaneous Charges Sec D Pt 3 \"Cheques/Cheque Books\". Only this sections will only be followed for any account type & branch type."
     },
     {
-     "id": "alfalah_2026h1:p69:t0:r7",
-     "page": 69,
-     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Cancellation Fee | c2: Rs 0/-"
+     "id": "alfalah_2026h1:p41:t0:r16",
+     "page": 41,
+     "text": "Consumer Banking › g) Foreign Currency Account Debit Card - | c1: USD 5"
+    },
+    {
+     "id": "alfalah_2026h1:p40:t0:r7",
+     "page": 40,
+     "text": "Consumer Banking › i) Card Issuance Fee | c1: NIL"
+    },
+    {
+     "id": "alfalah_2026h1:p44:t0:r5",
+     "page": 44,
+     "text": "Visa/MasterCard/AMEX Card › i) Processing Fee + Tax / Duties ii) Annual Fee iii) Late Payment Charges iv) Enhancement Fee + Tax / Duties v) Debit Card Charges | c1: Loan amount up to 1 million: Rs. 4,300/- Loan amount greater than 1 million: Rs. 6,500/- Loan amount up to 1 million: Rs. 3,500/- Loan amount greater than 1 million: Rs. 5,500/- Rs. 1,500/- for every missed Rs. 3,500/- As per SOBC, Consumer Banking: Sec A Pt 5 \"Debit Card\". Only this sections will only be followed for any account type & branch type. | c2: 29"
+    },
+    {
+     "id": "alfalah_2026h1:p45:t0:r0",
+     "page": 45,
+     "text": "Visa/MasterCard/AMEX Card › D. Revolving Loan › vi) Cheque Book Issuance vii) APR | c1: As per SOBC, General Banking: Miscellaneous Charges Sec D Pt 3 \"Cheques/Cheque Books\". Only this sections will only be followed for any account type & branch type."
     },
     {
      "id": "alfalah_2026h1:p69:t0:r8",
      "page": 69,
      "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Debit Card Charges | c2: As per SOBC, Consumer Banking: Sec A Pt 5 \"Debit Card\". Only this sections will only be followed for any account type & branch type."
-    },
-    {
-     "id": "alfalah_2026h1:p69:t0:r4",
-     "page": 69,
-     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Processing Charges | c2: Rs. 1200/-"
-    },
-    {
-     "id": "alfalah_2026h1:p69:t0:r6",
-     "page": 69,
-     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Enhancement Fee | c2: Rs 0/-"
-    },
-    {
-     "id": "alfalah_2026h1:p69:t0:r10",
-     "page": 69,
-     "text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › APR | c2: 35% Annually"
     }
    ],
    "label": null,
@@ -3838,39 +3838,39 @@
   },
   {
    "side": "new",
-   "id": "alfalah_2026h2:p68:t0:r14",
+   "id": "alfalah_2026h2:p68:t0:r12",
    "page": 68,
-   "text": "Roshan Digital Account › Cash Withdrawal through Card (within Pakistan) without paper receipt | c0: 14 | c2: Not applicable | c3: On BAFL ATM, no Charges. On other bank ATM, PKR 35 per transaction",
+   "text": "Roshan Digital Account › Outward Remittance (from Pakistan) | c0: 12 | c2: Free, however correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/- | c3: Free, however correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/-",
    "candidates": [
-    {
-     "id": "alfalah_2026h1:p74:t0:r19",
-     "page": 74,
-     "text": "Roshan Digital Account › Balance Enquiry Charges (within Pakistan) without paper receipt | c0: 16 | c2: Not applicable | c3: On BAFL ATM, no charges. On other bank ATM, PKR 4.67"
-    },
-    {
-     "id": "alfalah_2026h1:p74:t0:r0",
-     "page": 74,
-     "text": "Roshan Digital Account › Description | c0: S.No. | c2: Roshan Digital Account - FCY | c3: Roshan Digital Account - PKR"
-    },
-    {
-     "id": "alfalah_2026h1:p14:t0:r6",
-     "page": 14,
-     "text": "Roshan Digital Account › Balance Enquiry Charges Not applicable (within Pakistan) without paper receipt | c0: 16 | c2: On BAFL ATM, no charges. On other bank ATM, PKR 4.67"
-    },
-    {
-     "id": "alfalah_2026h1:p74:t0:r17",
-     "page": 74,
-     "text": "Roshan Digital Account › Cash Withdrawal through Card (within Pakistan) without paper receipt | c0: 14 | c2: Not applicable | c3: On BAFL ATM, no Charges. On other bank ATM, PKR 35 per transaction"
-    },
-    {
-     "id": "alfalah_2026h1:p75:t0:r5",
-     "page": 75,
-     "text": "Roshan Digital Account › Alfa | c0: 29. | c2: Free | c3: Free"
-    },
     {
      "id": "alfalah_2026h1:p14:t0:r4",
      "page": 14,
      "text": "Roshan Digital Account › Inward Remittance Bank does not charge for inward (from abroad) Remittance maintaining account with us. Correspondent bank charges range in between $30 /- to $50/- depending upon the slabs i.e <$5000/- and >$5000/- Cash Withdrawal through Not applicable Card (within Pakistan) without paper receipt | c0: 11 14 | c2: BAFL does not charge for incoming remittance maintaining account with us. Correspondent bank charges range in between $30/- to $50/- depending upon the slabs i.e., <$5,000/- and >$5,000/- Remittance received in NRVA Rupee Value Account (NRVA) under 'Free Sen"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r13",
+     "page": 74,
+     "text": "Roshan Digital Account › Inward Remittance (from abroad) | c0: 11 | c2: Bank does not charge for inward Remittance maintaining account with us. Correspondent bank charges range in between $30 /- to $50/- depending upon the slabs i.e <$5000/- and >$5000/- | c3: BAFL does not charge for incoming remittance maintaining account with us. Correspondent bank charges range in between $30/- to $50/- depending upon the slabs i.e., <$5,000/- and >$5,000/- Remittance received in NRVA Rupee Value Account (NRVA) under 'Free Send Model' through International Money Transfer Operators/Exchange Companies, an am"
+    },
+    {
+     "id": "alfalah_2026h1:p75:t0:r8",
+     "page": 75,
+     "text": "Roshan Digital Account › Wire Transfer | c0: 32. | c2: Free, However, correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e.< $5,000/- and > $5,000/- | c3: BAFL does not charge for incoming remittance maintaining account with us.Correspondent bank charges range in between $30/- to $50/- depending upon the slabs i.e., <$5,000/- and >$5,000/- . Remittance received in NRVA Rupee Value Account (NRVA) under \"Free Send Model\" through International Money Transfer Operators/Exchange Companies, an amount of SAR 20 will be charged (equivalent amount in PKR as per Weighted Ave"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r14",
+     "page": 74,
+     "text": "Roshan Digital Account › Outward Remittance (from Pakistan) | c0: 12 | c2: Free | c3: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p14:t0:r11",
+     "page": 14,
+     "text": "Roshan Digital Account › Wire Transfer Free, However, correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e.< $5,000/- and > $5,000/- | c0: 32. | c2: BAFL does not charge for incoming remittance maintaining account with us.Correspondent bank charges range in between $30/- to $50/- depending upon the slabs i.e., <$5,000/- and >$5,000/- . Remittance received in NRVA Rupee Value Account (NRVA) under \"Free Send Model\" through International Money Transfer Operators/Exchange Companies, an amount of SAR 20 will be charged (equivalent amount in PKR as per Weighted Average C"
+    },
+    {
+     "id": "alfalah_2026h1:p74:t0:r15",
+     "page": 74,
+     "text": "Roshan Digital Account › Outward Remittance (from Pakistan) | c2: However correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/- | c3: However correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e, <$5000/ - & >$5000/-"
     }
    ],
    "label": null,

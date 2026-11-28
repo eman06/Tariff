@@ -72,10 +72,10 @@ def errors() -> dict:
         missed = [e["entry"] for e in m["entries"] if not e["found"]]
         if missed:
             errs.append({"stage": "E3", "owner": OWNER, "status": "observed", "item": m["pair"],
-                         "cause": "borderless layout not extracted",
+                         "cause": "change not found",
                          "detail": f"{len(missed)}/{m['list_entries']} changes in Meezan's published list have no structural record; "
-                                   f"e.g. '{missed[0][:90]}'. These charges sit on pages laid out without ruled tables "
-                                   f"(e.g. p6 Import charges): neither PyMuPDF nor Docling returns a table there.",
+                                   f"e.g. '{missed[0][:90]}'. Before the text-line row builder (pages with no ruled table) 16/26 were missed; "
+                                   f"the rest still need checking against the PDF.",
                          "planned_fix": "add a text-line row builder (label ... amount on one line) for pages with no tables; ask Flow A for layout-based table detection"})
     # 3. alignment output: table match rate and garbled cells
     for p in pairs:
