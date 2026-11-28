@@ -1,0 +1,2593 @@
+{
+ "pair": "nbp_2026h1__2026h2",
+ "split": "test",
+ "old_doc": "nbp_2026h1",
+ "new_doc": "nbp_2026h2",
+ "parser": "docling",
+ "labeller": null,
+ "guideline": "flow_b/gold/GUIDELINES.md",
+ "seed": 7,
+ "created": "2026-11-28",
+ "items": [
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p20:t1:r5",
+   "page": 20,
+   "text": "January to June 2026 › Mailing charges for Cheque Book Actual. › A number of Commercial Organizations (other than Govt.and Semi Govt. and Autonomous Bodies) disburse salary to their employees through our branches. Where such organizations do not maintain sufficient funds or route sufficient business through our bank to justify workload ofsalary disbursement, bank is justified to claim charges from them for the additional workload.We can not charge individual accounts under Prudential Regulations.We can however, charge the employers\\ where they do not maintain sufficient funds nor route ancilla",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p20:t1:r1",
+     "page": 20,
+     "text": "July te December 2026 › Mailing charges for Cheque Book | c2: Actual."
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r3",
+     "page": 13,
+     "text": "July to December 2026 › The above charges is in addition to brokerage. | c0: Note"
+    },
+    {
+     "id": "nbp_2026h2:p5:t0:r13",
+     "page": 5,
+     "text": "Sogn : › Charges from employer on Salary Disbursement Services | c0: 17.16 | c2: | 14"
+    },
+    {
+     "id": "nbp_2026h2:p18:t1:r2",
+     "page": 18,
+     "text": "Jarl: (S174 › BANK CHARGES FOR GOVERNMENT BUSINESS. | c0: 16"
+    },
+    {
+     "id": "nbp_2026h2:p20:t1:r5",
+     "page": 20,
+     "text": "July te December 2026 › A number of Commercial Organizations (other than Govt.and Semi-Govt. and Autonomous Bodies) disburse salary to their employees through our branches. Where such organizations do not maintain sufficient funds or route sufficient business through our bank to justify workload ofsalary disbursement, bank is justified to claim charges from them for the additional workload. We can not charge individual accounts under Prudential Regulations.We can however, charge the employers\\ where they do not maintain sufficient funds nor route ancillary business through our bank. We must ch"
+    },
+    {
+     "id": "nbp_2026h2:p4:t1:r29",
+     "page": 4,
+     "text": "DOMESTIC BANKING › BANK CHARGES FOR GOVERNMENT BUSINESS. — | 12 | c0: 16"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p15:t1:r38",
+   "page": 15,
+   "text": "January to June 2026 › Fees on diffident stages may vary rom region to region › Services Charges | ii: 12.4",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p16:t0:r24",
+     "page": 16,
+     "text": "July to December 2026 › note | note: Fees on different stages may vary from region to region. All stamp duties, legal charges, documentation, government duties, levies and other applicable charges"
+    },
+    {
+     "id": "nbp_2026h2:p20:t1:r4",
+     "page": 20,
+     "text": "July te December 2026 › Charges from employer on Salary Disbursement Services. | c0: 17.16 | c2: as per arrangements"
+    },
+    {
+     "id": "nbp_2026h2:p4:t1:r12",
+     "page": 4,
+     "text": "DOMESTIC BANKING › Services Charges — 10 | c0: 12.4"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r5",
+     "page": 16,
+     "text": "July to December 2026 › Fees on diffrent stages may vary from region to region All Stamp Duties, Legal Charges, Documentation, Govt. Duties, Levies and other applicable charges and duties shall be borne by the customer. | c0: Note"
+    },
+    {
+     "id": "nbp_2026h2:p5:t0:r13",
+     "page": 5,
+     "text": "Sogn : › Charges from employer on Salary Disbursement Services | c0: 17.16 | c2: | 14"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r7",
+     "page": 16,
+     "text": "July to December 2026 › Services Charges | c0: | 12.4"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p23:t1:r25",
+   "page": 23,
+   "text": "January to June 2026 › To 19.1.2 › 15,000,001 — 30,000,000 9,000 | rati: or 0.055o0",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p15:t0:r14",
+     "page": 15,
+     "text": "rey › 11.4 | c0: (O)NBP Rs. 20,000/2% ふ-15# -10,000 -/10 -/20,000/10,001 心-/20 253-120.000 点"
+    },
+    {
+     "id": "nbp_2026h2:p21:t1:r24",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › | n | c0: 30 | c1: 13,00010,001"
+    },
+    {
+     "id": "nbp_2026h2:p21:t1:r25",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › | | 0 p | c0: [ #352 #418 | c1: 16,00013,001 20,00016,001"
+    },
+    {
+     "id": "nbp_2026h2:p21:t0:r23",
+     "page": 21,
+     "text": "July to December 2026 › 1 — From 6,001 To 8,000 | c2: Rs. 220"
+    },
+    {
+     "id": "nbp_2026h2:p23:t0:r13",
+     "page": 23,
+     "text": "rary › 19 19.1 \"Commercial & SME\" Processing Charges Fresh, Renewals, Enhancements Proposals › 19.1.2 — From To Min. Rate 1 15,000,000 2,500 or 0.060% 15,000,001 30,000,000 9,000 or 0.055% 30,000,001 45,000,000 16,500 or 0.050% 45,000,001 60,000,000 22,500 or 0.045% 60,000,001 75,000,000 75,000,001 100,000,000 100,000,001 150,000,000 above 150,000,000 Note: a · If a borrower is availing package of both funded & non funded credit exposure, then processing charges of fund based facility should be applied on his aggregate credit exposure. · In case of enhancement in credit exposure then processin"
+    },
+    {
+     "id": "nbp_2026h2:p21:t1:r28",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › | | r | c0: [ | #552 | c1: 30,00025,001"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p3:t1:r20",
+   "page": 3,
+   "text": "DOMESTIC BANKING › J\"~¢¢'lr | 3: 3 | id: 5.4",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p3:t1:r0",
+     "page": 3,
+     "text": "DOMESTIC BANKING | c0: 3"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r19",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Sight Bills | c0: 5.4 | c2: | 3"
+    },
+    {
+     "id": "nbp_2026h2:p3:t1:r20",
+     "page": 3,
+     "text": "DOMESTIC BANKING › I | c0: 3 | c2: 5.4"
+    },
+    {
+     "id": "nbp_2026h2:p3:t1:r1",
+     "page": 3,
+     "text": "DOMESTIC BANKING | c0: 1 | c2: 1"
+    },
+    {
+     "id": "nbp_2026h2:p3:t1:r21",
+     "page": 3,
+     "text": "DOMESTIC BANKING › 13 | c0: 4 | c2: 5.5"
+    },
+    {
+     "id": "nbp_2026h2:p3:t1:r16",
+     "page": 3,
+     "text": "DOMESTIC BANKING › 次 | c0: 2 | c2: 5"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t1:r0",
+   "page": 12,
+   "text": "January to June 2026 › To arrange lien on securities issued by other Institutions | c0: (d) | c2: Rs.500/- per trip.",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t0:r8",
+     "page": 13,
+     "text": "July to December 2026 › Withdrawal fee on Government Securities. | c0: 9.4 | c2: Rs.10/- per scrip"
+    },
+    {
+     "id": "nbp_2026h2:p12:t0:r0",
+     "page": 12,
+     "text": "rer › Rs.500/- per trip. — To arrange lien on securities issued by other Institutions | c2: (d)"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r1",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › (d) — To arrange lien on securities issued by other Institutions | july to december 2026#2: Rs.500/- per trip."
+    },
+    {
+     "id": "nbp_2026h2:p12:t0:r1",
+     "page": 12,
+     "text": "rer › Rs.500/- per trip. — To arrange lien on securities issued by other Institutions ngini 3 bi wg inp ew | EC er a cfd fend\" | | c2: 7 (i) (ii)"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r14",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.5 — | Marking of lien on Securities issued by NBP for other banks | july to december 2026#2: Rs.550/- (Flat) per customer"
+    },
+    {
+     "id": "nbp_2026h2:p19:t0:r6",
+     "page": 19,
+     "text": "July to December 2026 › Local Currency (LCY) | c0: 1] | c2: LCY A/c Rs. 500/- + FED Per Instructions"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p13:t0:r7",
+   "page": 13,
+   "text": "January to June 2026 › Withdrawal fee on shares and securities held in Safe custody (to be recovered at the time of withdrawal.) | c0: 9.3 | c2: a. 0.2500 upto Rs.10,000/ of the paid up or face value, Minlmum Rs.50/ b. 0. 125% on amount exceeding Rs.10,000/",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t0:r8",
+     "page": 13,
+     "text": "July to December 2026 › Withdrawal fee on Government Securities. | c0: 9.4 | c2: Rs.10/- per scrip"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r1",
+     "page": 13,
+     "text": "July to December 2026 › | Sale and purchase of shares and Securities | c0: 9.1 | c2: a. Rs.0.50% upto Rs.10,000/- of purchase price or cost thereof Minimum Rs.50/- b. Rs.0.10% on amount exceeding Rs.10,000/- - Minimum Rs.75/"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r35",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Shares & Securities held in safe custody | c0: 9.2 | c2: 7"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r7",
+     "page": 13,
+     "text": "July to December 2026 › | Withdrawal fee on shares and securities held in Safe custody (to be recovered at the time of withdrawal.) | c0: | 9.3 | c2: a. 0.25% upto Rs.10,000/- of the paid up or face value, Minimum Rs.50/- b. 0.125% on amount exceeding Rs.10,000/-"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r2",
+     "page": 13,
+     "text": "July to December 2026 › Shares & Securities held in safe custody as a result of order of purchase executed through the bank (To be recovered up front) | c0: 9.2 | c2: Rs.0.50% (Flat) per annum or part thereof of the face value with the minimum of Rs.300/-"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r36",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Withdrawal fee on shares and securities. | c0: 9.3 | c2: 7"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p30:t0:r2",
+   "page": 30,
+   "text": "January to June 2026 › (RCH/RGH)-W££LUfJ,Y=Z,1,£ '»l.}v./1¢~;l¢_l6s\\l./¢=.>.,§,,,,1li/1+¢~.LLI€°IJI/1. FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS J; P.A 25 A=L}>>u;l12.'1J ' , IJJ§j.wsl L 3 V +KIBOR»L1 I3w;»#;6»P | c3: 23.6.4",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p30:t0:r2",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › 23.6.4 | c0: bal FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS P.A25% 3%+KIBOR1/3.∠ (RCH/RH)-スとレE6"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r2",
+     "page": 30,
+     "text": "July to December 2026 › note | note: 23.6.4 FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS Overdue Loans Overdue Rate of 25% P.A. Or As Per Sanction Advice / 1 Month KIBOR + 3% Or"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r16",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › (#FCY)p.a25% 3%+.KBOR (RCH/RH)OEAEE — ein S12 ERT EUAGTEU NOSTRO | c2: 23.6.1"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r1",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 | c0: (FE-25)23.6.3 FE-2513 (RCH/RGH)"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r2",
+     "page": 9,
+     "text": "July to December 2026 › 6 S35 | c3: | (b)"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r7",
+     "page": 9,
+     "text": "July to December 2026 › E | c3: | 5.2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p14:t0:r3",
+   "page": 14,
+   "text": "January to June 2026 › ¢..»300/ .QéW:l25Ln3/ .»=>\\6JI — Lev gJI,IJs45@/¢J»5 _J»l,IJG4»*u.=uv&Um}' | c3: (ii) 10.1",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p9:t1:r13",
+     "page": 9,
+     "text": "July to December 2026 › 3.6..40693 (1) #501=0>3=5421=(1) E210是SM › R ZldE om 0=100 | c3: 5.4.1"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r13",
+     "page": 19,
+     "text": "July to December 2026 › Te rd £ Gite Lily s FELL bf iog › GAIL ag us$ 21=300/- — NE lf fe Fe wll 2} i | c2: 17.12"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r14",
+     "page": 9,
+     "text": "July to December 2026 › 3.6..40693 (1) #501=0>3=5421=(1) E210是SM › . Sel ie fE Pr 12001 (U5)= | c3: 5.4.2"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r7",
+     "page": 9,
+     "text": "July to December 2026 › E | c3: | 5.2"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r15",
+     "page": 9,
+     "text": "July to December 2026 › 3.6..40693 (1) #501=0>3=5421=(1) E210是SM › LL ghrp L LL LE Safi #7001 — N | c3: 5.4.3"
+    },
+    {
+     "id": "nbp_2026h2:p10:t0:r3",
+     "page": 10,
+     "text": "July to December 2026 › 5.5 | c0: 光生"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p22:t0:r31",
+   "page": 22,
+   "text": "January to June 2026 › :sxfl.l,.»5s V I); — -*>Lt?¢fZ | c2: j",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t1:r0",
+     "page": 13,
+     "text": "July to December 2026 | c0: LL , \" EN YS TES EE | c2: 9"
+    },
+    {
+     "id": "nbp_2026h2:p31:t1:r8",
+     "page": 31,
+     "text": "July to December 2026 › (y)z) — pRJess | c2: 24.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p31:t1:r3",
+     "page": 31,
+     "text": "July to December 2026 › 3501= — . SF Hes | c2: | (f)"
+    },
+    {
+     "id": "nbp_2026h2:p13:t1:r11",
+     "page": 13,
+     "text": "July to December 2026 › Le A za 26 | c0: #201= | c2: 9.6"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r0",
+     "page": 19,
+     "text": "July to December 2026 | c2: 17"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "July to December 2026 › | — . C | c2: 4.5 i"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p32:t0:r0",
+   "page": 32,
+   "text": "January to June 2026 › US$ 5/ 4Ji\"'.Cus$ 1000/ US$ 15/ 4J9;;us$ 1000/ — S*9'v1~»~@6l3 we | c2: 24.2.5",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p20:t0:r15",
+     "page": 20,
+     "text": "July te December 2026 › (63-5)1001- — - a - SEF 55 CCOSE | 17 15 a: 17.24"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r14",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › AEs EEA Tr FAAS — 24.1.2 | c0: us$ 1000/=us$ 1%@ us $ 5/=265"
+    },
+    {
+     "id": "nbp_2026h2:p32:t0:r0",
+     "page": 32,
+     "text": "[RAL [8] [1E:4 › US$ 5/=FUS$ 1000/= USS 15/=US$ 1000/= — . oo Heenan | c2: 24.2.5"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r0",
+     "page": 8,
+     "text": "July to December 2026 | c2: 3.2"
+    },
+    {
+     "id": "nbp_2026h2:p13:t1:r10",
+     "page": 13,
+     "text": "July to December 2026 › RK , 2p TL pte | c0: 0.30% #201=156 | c2: 9.5"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r8",
+     "page": 8,
+     "text": "July to December 2026 › 1000- — . | c2: N rd"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t1:r3",
+   "page": 12,
+   "text": "January to June 2026 › Salaries of Godown Keepers / Chowkidars | c0: (ii) | c2: Actual",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p12:t1:r3",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › (i) — Godown Rent. | july to december 2026#2: Actual"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r3",
+     "page": 16,
+     "text": "July to December 2026 › Valuator's Fee | c0: (iii) | c3: At actual"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r4",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › | (ii) — Salaries of Godown Keepers / Chowkidars | july to december 2026#2: Actual"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r2",
+     "page": 16,
+     "text": "July to December 2026 › Lawyer's Fee (including all stages) | c0: (ii) | c3: At actual"
+    },
+    {
+     "id": "nbp_2026h2:p10:t0:r3",
+     "page": 10,
+     "text": "July to December 2026 › 5.5 | c0: 光生"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r5",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › EMV Debit Card | c0: 14.5 | c2: (Exclusive of FED)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p29:t0:r17",
+   "page": 29,
+   "text": "January to June 2026 › 23.6 Export Proceeds Realizations under Foreign Bills purchased & Negotiated (FBPN) Account. › 23.6.1 — For Sight l Usance exports bills negotiation after 12 days till date of realization in NOSTRO ACCOUNT | c2: overdue rate of2500 p.a (For FCY Financing) Or as per sanction advice / Matching KIBOR + 3% Whichever is higher Or charges negotiable as per arrangement with customer & business. (RH/RCH)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p30:t1:r3",
+     "page": 30,
+     "text": "July to December 2026 › 23.6.5 — charges negotiable as per arrangment with customer & business. (RH/RCH) Charges for Export to Afghanistan against Deposit / Surrender of FCY Notes | for usance export bills negotiation after maturity date till the date of realization in#3: customer & business (RCH/RGH) or as per arrangment withe the UPTO 0.3% Min UPTO Rs. 1000/-"
+    },
+    {
+     "id": "nbp_2026h2:p29:t0:r18",
+     "page": 29,
+     "text": "ational Bank of Pakistan › 23.5 Local US Dollar Instruments Collection. › 23.6.1 — For Sight / Usance exports bills negotiation after 12 days till date of realization in NOSTRO ACCOUNT | july to december 2026#2: overdue rate of 25% p.a (For FCY Financing) 10 as per sanction advice / Matching KIBOR + 3% Whichever is higher ¹O charges negotiable as per arrangment with customer & business. (RH/RCH)"
+    },
+    {
+     "id": "nbp_2026h2:p26:t0:r6",
+     "page": 26,
+     "text": "® Mean Bank of Pakistan › 22.2.4 — Mark-up in case of Import Bill under Import Letter of Credit (Overdue) | july to december 2026#2: | Overdue Rate of 25% p.a.(Sight / Usance-FPAD, FATR, Overdue Acceptance, Transitory FATR) 1 month KIBOR + 3% Whichever is higher or as per Sanction Advice / Charges Negotiable as Per Arrangement with Customer & Business. (RH / RCH)"
+    },
+    {
+     "id": "nbp_2026h2:p9:t0:r17",
+     "page": 9,
+     "text": "July to December 2026 › (a) — Inland Overdue | c2: Overdue Rate of 25% p.a.(Sight / Usance-FPAD, FATR, Overdue Acceptance) or as per Sanction Advice / Matching KIBOR + 3% Whichever is higher OR Charges Negotiable as Per Arrangement with Customer & Business. (RH / RCH)"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r1",
+     "page": 30,
+     "text": "July to December 2026 › note | note: 23.6.3 NOSTRO ACCOUNT Foreign Currency Loan (FE-25)Exports Overdue FE-25 Exports / Imports Loan: Reference / Bench Mark Rate + Spread / overdue rate or as per BCA Charges Negotiable as per arrangement with customer & Business (RCH/RGH)"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r4",
+     "page": 30,
+     "text": "July to December 2026 › 23.6.6 — Transfer of Export Proceeds to other Banks | for usance export bills negotiation after maturity date till the date of realization in#3: UPTO Rs. 1500/- (Flat) or as per DCA/Charges Negotiable as per arrangement with customer & business. (RCH/RGH)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p17:t0:r19",
+   "page": 17,
+   "text": "January to June 2026 › Jr?\" (»/»»id/.e»,¢7) 7/pUb ,TLC =/we /f£Qd»l%4' ,'T. › 4-U750/- — 05; | c4: 2",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p9:t1:r7",
+     "page": 9,
+     "text": "July to December 2026 › E | c3: | 5.2"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r5",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › I U — 23.6.6 | c0: I UL1500"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r6",
+     "page": 8,
+     "text": "July to December 2026 › CCL · ULE15001-3レC 15001-みい — 6271490 z Er . | c2: 4.2 4.3"
+    },
+    {
+     "id": "nbp_2026h2:p13:t1:r8",
+     "page": 13,
+     "text": "July to December 2026 › EAR Pd : | c0: 3#101= 9 mb29.3= | c2: 9.4 I ; ="
+    },
+    {
+     "id": "nbp_2026h2:p32:t1:r8",
+     "page": 32,
+     "text": "July to December 2026 › 25 MISCELLANEOUS CHARGES › 25.3 (b) — Telephonic Charges For T.Ts | c2: Rs. 0/- (Zero)"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r5",
+     "page": 9,
+     "text": "July to December 2026 › E ive vip ost We pie hited £md bp 21 | c3: (e)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p11:t1:r7",
+   "page": 11,
+   "text": "January to June 2026 › Z.1.u10001 Actual + Rs.1000/- per case. Actual + Rs. 1000/ per case. — I' Jml,il/Lqmffuiv %61»@ivLQ66W v:J1L5?~» Jfz/J6/? | c2: (8) (b) (C)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p8:t0:r4",
+     "page": 8,
+     "text": "July to December 2026 › 8 | c2: 4"
+    },
+    {
+     "id": "nbp_2026h2:p22:t0:r5",
+     "page": 22,
+     "text": "rary › IN — Ea il | c2: b"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r8",
+     "page": 8,
+     "text": "July to December 2026 › 1000- — . | c2: N rd"
+    },
+    {
+     "id": "nbp_2026h2:p22:t0:r6",
+     "page": 22,
+     "text": "rary › - 1 | c2: c"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "July to December 2026 › | — . C | c2: 4.5 i"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r0",
+     "page": 19,
+     "text": "July to December 2026 | c2: 17"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p14:t0:r10",
+   "page": 14,
+   "text": "January to June 2026 › ¢Jg$(&!)J | c3: 10.2",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p8:t0:r8",
+     "page": 8,
+     "text": "July to December 2026 › 1000- — . | c2: N rd"
+    },
+    {
+     "id": "nbp_2026h2:p13:t1:r1",
+     "page": 13,
+     "text": "July to December 2026 › [EN Ar ed rE I R24 LLL Nad SUL Gaiety (5(一79) | c0: 10,000/=0.50% a. 501= 10.000/=10.10% b. #751=21 0.50% #3001= El Een Ce os al Cag RN TE We pA Lape (Ae Ry - ey me FASE a, brbne sd Fess Aas J ALA Bro fons Ay FLAS AEE 5 st Ee dre J ALGAE drip | c2: 9.1 9.2 ·"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r0",
+     "page": 16,
+     "text": "July to December 2026 › Other Costs | c0: 12.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r1",
+     "page": 8,
+     "text": "July to December 2026 › #7001 — UE | c2: 3.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p10:t0:r10",
+     "page": 10,
+     "text": "July to December 2026 › .Usance — | (c) | c0: 1000/=44@ 60.20%@"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r7",
+     "page": 9,
+     "text": "July to December 2026 › E | c3: | 5.2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p26:t0:r2",
+   "page": 26,
+   "text": "@NBP › LJ1ss_hL6J_1-?»&»f1 »1».5l¢,§v221L_u5¢3 6l~éL¢WU -J;'4:.l}.:lJlr — 22.2.2 to; | j k2: a 6Ji_L}-u1/5,/5001 _!@J£5L:.3»$} b LwU.t6;5J*,J~¢.»;I*;\"ls£ o.1o%»¢{ _66 (19.1.1.2d':\"3§.Q4ygy°l}¢34_u1200/ LuU:¢t0/iJ.w»L(19.2) saw; -,¢¢',£Luv\".=-/,£",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p31:t1:r11",
+     "page": 31,
+     "text": "July to December 2026 › 2501=6 US$51=61 hls iti! ERA CN vo Lobe Spe aie 2g Earp $e) N = 行 › Ender 210 3.21.2.256 — Tht 63 LEENS | c2: 24.2.4"
+    },
+    {
+     "id": "nbp_2026h2:p27:t1:r7",
+     "page": 27,
+     "text": "rery Abd 1T:4 › | 10001 — 5001() | c2: 22.2.8"
+    },
+    {
+     "id": "nbp_2026h2:p31:t1:r9",
+     "page": 31,
+     "text": "July to December 2026 › 2501=6 US$51=61 hls iti! ERA CN vo Lobe Spe aie 2g Earp $e) N = 行 › I 1d te id ad ES ga 1 r= ce LE LOU ESTA — rhs | c2: 24.2.2"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r17",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › Ee [1] Hts g a Fotis fala) st be us$ 31=26 us$ 6/= — 24.1.4 dalled Bs = - t R 24.1.5 | c0: us$ 3/= us $ 1000/= 15@"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r15",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › - dL Lthen As esk = sp N er 2A iL wah 3 210 — 24.1.3 | c0: nga us$25/= 1%21.1.2 us5000/="
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r12",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › #300/= — _ \" SF 3 Ele] Sl id LL Ale el | c2: 23.5.2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p25:t0:r5",
+   "page": 25,
+   "text": "6/dlI › note | note: Note to be ascertained and got approved by The competent authority commitment letter from customer for paying difference in commission arising out of short fall in business commitment. L/C commission for the increased liability should also be recovered for · un expired L/C period. In case, liability increases (due to exchange rate fluctuation) by virtue of providing forward cover to the customer after opening of L/C.",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p26:t0:r1",
+     "page": 26,
+     "text": "® Mean Bank of Pakistan | july to december 2026#2: In case forward cover is provided against L / C under. Suppliers/Buyers Credit, L/C commission should be recovered at booking rate for which liability voucher is to be passed. This is due to the fact that exchange fee is being recovered in advance"
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r6",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.1.3 — Revalidation Commission. | c2: On expiry of L/C when the same is Commission. revalidated, revalidation commission should be recovered as is applicable for opening of Fresh Letter of Credit, as in (19.1.1) UPTO Rs. 1800/- Flat L/C commission will be calculated on the amount of liability as per exchange rate prevailing on the date of revalidation."
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r5",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › note | note: Note ● Projected annual volume is to be ascertained and got approved by The competent authority commitment letter from customer for paying difference in commission arising out of short fall in business commitment. ● L/C commission for the increased liability should also be recovered for un-expired L/C period. In case, liability increases (due to exchange rate fluctuation) by virtue of providing forward cover to the customer after opening of L/C."
+    },
+    {
+     "id": "nbp_2026h2:p34:t1:r0",
+     "page": 34,
+     "text": "July to December 2026 › | 26.6 — | | | In case of L/G under taking to be issued favoring any bank for providing forward cover exchange risk under Suppliers/Buyers credit on behalf of applicant. | c2: L/G commission to be charged @ 1.6% per annum to reducing liability on booked rate Minimum Rs.1,000/-"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r15",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › note | note: Note While recovering the miscellaneous charges like godown rent, godown staff salary, inspection charges the amount recovered from the borrowers shall not exceed the total rent of godown, salary of the godown staff etc. In other words miscellaneous charges should be levied as per actual and not become a source of profit to the bank. However, reimbursement of actual conveyance charges to be made to concerned staff to the debit of Expenses Account after proper approval of the competent authority."
+    },
+    {
+     "id": "nbp_2026h2:p9:t0:r11",
+     "page": 9,
+     "text": "July to December 2026 › note | note: | Note * Credit Committe would be the authority to approve all proposals for Customers having aggregate exposure of over Rs. 500/- Million (Both funded and non funded) and in case of all MNCs' L/C Opening, guarantee issuance and remittances charges. Commision on Overseas Bills / inland Bills for collection business\" shall be charged as per negotiation with the customer."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p13:t0:r2",
+   "page": 13,
+   "text": "January to June 2026 › Shares & Securities held in safe custody as a result of order of purchase executed through the bank (To be recovered up front) | c0: 9.2 | c2: Rs.0.50% (Flat) per annum or part thereof of the face value with the minimum of Rs.300/",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t0:r1",
+     "page": 13,
+     "text": "July to December 2026 › | Sale and purchase of shares and Securities | c0: 9.1 | c2: a. Rs.0.50% upto Rs.10,000/- of purchase price or cost thereof Minimum Rs.50/- b. Rs.0.10% on amount exceeding Rs.10,000/- - Minimum Rs.75/"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r35",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Shares & Securities held in safe custody | c0: 9.2 | c2: 7"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r2",
+     "page": 13,
+     "text": "July to December 2026 › Shares & Securities held in safe custody as a result of order of purchase executed through the bank (To be recovered up front) | c0: 9.2 | c2: Rs.0.50% (Flat) per annum or part thereof of the face value with the minimum of Rs.300/-"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r7",
+     "page": 13,
+     "text": "July to December 2026 › | Withdrawal fee on shares and securities held in Safe custody (to be recovered at the time of withdrawal.) | c0: | 9.3 | c2: a. 0.25% upto Rs.10,000/- of the paid up or face value, Minimum Rs.50/- b. 0.125% on amount exceeding Rs.10,000/-"
+    },
+    {
+     "id": "nbp_2026h2:p14:t1:r3",
+     "page": 14,
+     "text": "rey › 10 SAFE CUSTODY ARTICLES IN SAFE-DEPOSIT › Safe Deposit fee (to be recovered in advance at the time of deposit or at the commencement of each Quarter) › | (ii) — For Envelopes. (Contents unknown) | c2: Rs.3/- per 25 square inches or any part thereof with a minimum of Rs.300/-"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r34",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Sale and purchase of shares and Securities | c0: 9.1 | c2: 7"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p17:t1:r24",
+   "page": 17,
+   "text": "January to June 2026 › General Terms & Condition llllllllll › Title Fetch - IBFT | c3: Free",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p17:t1:r25",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › Title Fetch - IBFT | c3: Free"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r18",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › Voucher Retrieval Request Fee. (per Transaction) | c0: e"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r24",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › I IBFT Title Fetch on ADC Channels | c0: 14.8 | c4: ||"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r0",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › ATM FACILITY | c0: 14"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r20",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › International | c0: 2 | c3: Rs.750/-"
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r19",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › Domestic | c0: 1 | c3: Rs. 300/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p14:t0:r14",
+   "page": 14,
+   "text": "January to June 2026 › An 8000/ — L5D)LJ | c3: (iv)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p21:t1:r8",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › =b c | c0: Nil IN Nil | c1: wh I LATED"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r21",
+     "page": 30,
+     "text": "July to December 2026 › (a) › # | c0: ス2001="
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r12",
+     "page": 30,
+     "text": "July to December 2026 › 31 — 24.1 | c0: 000"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r8",
+     "page": 8,
+     "text": "July to December 2026 › 1000- — . | c2: N rd"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r2",
+     "page": 9,
+     "text": "July to December 2026 › 6 S35 | c3: | (b)"
+    },
+    {
+     "id": "nbp_2026h2:p10:t0:r5",
+     "page": 10,
+     "text": "July to December 2026 › : Zap iy il — (a) | c0: 00=0.40%"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p30:t1:r19",
+   "page": 30,
+   "text": "January to June 2026 › 24 REMITTANCES › 24.1 OUTWARD › 24.1.5 — Inward cheques expressed in foreign currency drawn on foreign currency A/cs received from local /upcountry bank's branches for payment in Pak Rupees after conversion at authorized dealers buying T.T clean rates. | c2: Commission @ Paisas 15 per Rs. 100/ Minimum Rs.200/",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p31:t0:r13",
+     "page": 31,
+     "text": "July to December 2026 › 24.2 INWARD › 24.2.3 — Service Charges on payment of Inward Foreign Drafts/Foreign Mail Transfers where payment is made to beneficiaries after payment cover is received to our Foreign Currency Account. These charges are to be recovered only when T.T buying rate is applied. | remittances abroad other than through foreign currency account#2: @ Paisas 15 per Rs.100 /- Minimum Rs.200/-"
+    },
+    {
+     "id": "nbp_2026h2:p19:t0:r6",
+     "page": 19,
+     "text": "July to December 2026 › Local Currency (LCY) | c0: 1] | c2: LCY A/c Rs. 500/- + FED Per Instructions"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r1",
+     "page": 3,
+     "text": "DOMESTIC BANKING › REMITTANCES | c0: 1 | c2: 1"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r18",
+     "page": 30,
+     "text": "July to December 2026 › 24 REMITTANCES › 24.1.5 — Inward cheques expressed in foreign currency drawn on foreign currency A/cs received from local /upcountry bank's branches for payment in Pak Rupees after conversion at authorized dealers buying T.T clean rates. | for usance export bills negotiation after maturity date till the date of realization in#2: Commission @ Paisas 15 per Rs. 100/- Minimum Rs.200/-."
+    },
+    {
+     "id": "nbp_2026h2:p5:t0:r39",
+     "page": 5,
+     "text": "Sogn : › Stop payment of Cheques | c0: 18.4 | c2: | 16"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r17",
+     "page": 30,
+     "text": "July to December 2026 › 24 REMITTANCES › 24.1.4 — Inward Collection received (relating to F.C Account) from abroad or local banks/ branches and where the payment is demanded in Foreign Currency. | for usance export bills negotiation after maturity date till the date of realization in#2: US$ 3.00 per US$ 1,000/- or part thereof Minimum US$ 3.00 Maximum USS 6.00"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p25:t1:r1",
+   "page": 25,
+   "text": "6/dlI › . 5 of \" b , II 5-/ 00 a b c d e 0.20% 0.30% O.20% 0.20% O.10% 0.40% *Qno,/d§'20 0.40% ~.»€d:-)JLj\"+50 0.30% .69-g§'100 0.30% ~..5A.,:/J~'2L2OO 0.20% .»@._:/gJ~'il'5OO o of mu; ..s¢», f g 0.05% 0.05% 0.10%..5%'/4.j 1000 0.10% ,.'u@1\"1000 ,j/ Rs.2000/ .s .' J I .I | c2: 22.1 22.1.1 22.1.2",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p25:t1:r3",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 0.20%0.40%20 a 0.30%0.40%50 b 0.20%—0.30%100 c 0.20%—0.30%200 0.10%—0.20%500 e 0.05%—0.10%1000 f — wae STH | c2: 22.1.1"
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r3",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.1.1 — Opening of cash Letters of Credit. | c2: a Upto Rs.20 (M) 0.40% 0.20% b Upto Rs.50 (M) 0.40% c Upto Rs.100 (M) 0.30% p Upto Rs.200 (M) 0.30% e Upto Rs.500 (M) 0.20% f Upto Rs.1,000 (M) 0.10% g Above Rs.1,000 (M) 0.10% | c4: 0.30% 0.20% 0.20% 0.10% 0.05% 0.05%"
+    },
+    {
+     "id": "nbp_2026h2:p8:t1:r5",
+     "page": 8,
+     "text": "July to December 2026 › Opening of L/C | c0: 4.1 | c2: Upto Rs.50 (M) 0.40% Upto Rs.75(M) 0.35% Upto Rs.100(M) Upto 0.4 % SUB Qtr 0.30 % Above 100 (M) UPTO 0.20% Sub Qtr 0.10 % Upto Minimum Pkr 1800/-"
+    },
+    {
+     "id": "nbp_2026h2:p22:t0:r6",
+     "page": 22,
+     "text": "rary › - 1 | c2: c"
+    },
+    {
+     "id": "nbp_2026h2:p25:t1:r4",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 0.05%—0.10%1000g #Rs.2000/- — oi | c2: 22.1.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r5",
+     "page": 8,
+     "text": "July to December 2026 › Fi Fri nl tS 2 Sl as 0.40% 50 0.35% C75 03040% 100 0.10%0.20%100 #18001-215 — AKG AROL | c2: 4.1"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t1:r4",
+   "page": 12,
+   "text": "January to June 2026 › Godown Inspection Charges. | c0: 7.1 | c2: Actual Treatment",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p3:t0:r27",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Godown Inspection Charges. | c0: 7.1 | c2: 6"
+    },
+    {
+     "id": "nbp_2026h2:p19:t0:r17",
+     "page": 19,
+     "text": "July to December 2026 › Account closing charges | c0: - 17.14 | c2: i Nil"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r5",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.1 — Godown Inspection Charges. a Without any municipal limit. b Inspection by PBA's approved outsourced surveyors / evaluators | july to december 2026#2: Actual Treatment · Debit to party account if Godown Inspection Charges are up to. Rs 500/- for payment to staff. · Debit to party and credit to bank Income Account if Inspection charges are more than Rs.500/- and reimbursement of TA/DA charges (as per Bank's Travel Policy) through debit to \"Expenditure Account\" with the approval of Competent Authority. upto Rs.3000/- Per customer"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r3",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › (i) — Godown Rent. | july to december 2026#2: Actual"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r15",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › note | note: Note While recovering the miscellaneous charges like godown rent, godown staff salary, inspection charges the amount recovered from the borrowers shall not exceed the total rent of godown, salary of the godown staff etc. In other words miscellaneous charges should be levied as per actual and not become a source of profit to the bank. However, reimbursement of actual conveyance charges to be made to concerned staff to the debit of Expenses Account after proper approval of the competent authority."
+    },
+    {
+     "id": "nbp_2026h2:p17:t1:r22",
+     "page": 17,
+     "text": "July to December 2026 › At actual General Terms & Conditions: › Bill Inquiry on ADC Channels | c0: 14.7"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p31:t0:r4",
+   "page": 31,
+   "text": "January to June 2026 › (d) — FDD/FTT/ Cancellation Charges for foreign culTency account | remittances abroad other than through foreign currency account#2: Rs.300/ per item plus SWIFT/ postage charges.",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p31:t0:r4",
+     "page": 31,
+     "text": "July to December 2026 › | (d) — | FDD/FTT/ Cancellation Charges for foreign currency account | remittances abroad other than through foreign currency account#2: Rs.300/- per item plus SWIFT/ postage charges."
+    },
+    {
+     "id": "nbp_2026h2:p31:t0:r1",
+     "page": 31,
+     "text": "July to December 2026 › (a) — Students (for education purposes) | remittances abroad other than through foreign currency account#2: Rs.200/- plus SWIFT charges"
+    },
+    {
+     "id": "nbp_2026h2:p31:t0:r5",
+     "page": 31,
+     "text": "July to December 2026 › | (e) — | Issuance of Duplicate FDD. | remittances abroad other than through foreign currency account#2: Rs.500/- plus usual SWIFT/ postage charges."
+    },
+    {
+     "id": "nbp_2026h2:p31:t0:r7",
+     "page": 31,
+     "text": "July to December 2026 › | (g) — Standing Instruction Charges in Foreign Currency Accounts. | remittances abroad other than through foreign currency account#2: USS 6.00 per instruction"
+    },
+    {
+     "id": "nbp_2026h2:p31:t0:r2",
+     "page": 31,
+     "text": "July to December 2026 › (b) — Other than students. | remittances abroad other than through foreign currency account#2: Rs.50/- per USS 1,000/- Min. Rs.200/- and Max. Rs.500/- plus SWIFT charges for telegraphic transfer or usual postal charges as prescribed."
+    },
+    {
+     "id": "nbp_2026h2:p31:t0:r6",
+     "page": 31,
+     "text": "July to December 2026 › (f) — | Foreign Bills sent for collections returned unpaid | remittances abroad other than through foreign currency account#2: Rs.350/- (Flat) plus SWIFT charges plus corrospondent Bank's charges if any."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p15:t0:r33",
+   "page": 15,
+   "text": "January to June 2026 › 3 aL&lm-J}é T ,»0»»»J»-/,.~#2»>/¢ I5/=-ll£.sl.'}':¢Z7) la › ~=,!/:'2-l/<f-5L€.¢ €MB;§M1s|- .lv1-£J:l,,| › §:¢-§iI:1..!¢l;£.!5,1,l.>'U:'¢_.§,*'6 L ml,/»,I7£.;,=é/.511/.l?,1>»2/\\GfG&y_5.,»!wV17 — J\" \"day l:IJG§9 °ZJl_qJ5/f | c2: 12.3 12.4",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p8:t0:r1",
+     "page": 8,
+     "text": "July to December 2026 › #7001 — UE | c2: 3.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r2",
+     "page": 8,
+     "text": "July to December 2026 › #600/ | c2: 3.2.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "July to December 2026 › | — . C | c2: 4.5 i"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r14",
+     "page": 8,
+     "text": "July to December 2026 › 不6001-0.40% | c2: 5.1.1"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r0",
+     "page": 8,
+     "text": "July to December 2026 | c2: 3.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r4",
+     "page": 8,
+     "text": "July to December 2026 › 8 | c2: 4"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p17:t0:r9",
+   "page": 17,
+   "text": "January to June 2026 › Jr?\" (»/»»id/.e»,¢7) 7/pUb ,TLC =/we /f£Qd»l%4' ,'T. › 1500/- — 3000/- — 600/- — 6/6=¢l6\\;!i in E{t~:l l,¢,»4.$j'1. n :,»l}'*l | c4: 3",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p19:t1:r13",
+     "page": 19,
+     "text": "July to December 2026 › Te rd £ Gite Lily s FELL bf iog › GAIL ag us$ 21=300/- — NE lf fe Fe wll 2} i | c2: 17.12"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r15",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › - N SEA EE Fides e123 AEE | c2: 23.6"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r19",
+     "page": 8,
+     "text": "July to December 2026 › (1997)1980 SULE › 130100/=0.15% 5000= え4001=0.40% — Hifi LLG ER AR aida a Hal pokey PEO | c2: | 5.1.3 5.1.4 (i)"
+    },
+    {
+     "id": "nbp_2026h2:p31:t1:r11",
+     "page": 31,
+     "text": "July to December 2026 › 2501=6 US$51=61 hls iti! ERA CN vo Lobe Spe aie 2g Earp $e) N = 行 › Ender 210 3.21.2.256 — Tht 63 LEENS | c2: 24.2.4"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r12",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › #300/= — _ \" SF 3 Ele] Sl id LL Ale el | c2: 23.5.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r2",
+     "page": 8,
+     "text": "July to December 2026 › #600/ | c2: 3.2.2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p34:t0:r8",
+   "page": 34,
+   "text": "January to June 2026 › U3%%:/5/\\g;.J}L,(~€~ _€,¢;,/l.N=Q:l1 — ..:J (i) (ii) | 26: So' fri/Ga...:.->L2:@.l,1»dC°31/:I&J / I -€~JJ»GJv,Jv4uu ~'» ?€'~JJ;5€",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p30:t0:r19",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › Ee [1] Hts g a Fotis fala) st be us$ 31=26 us$ 6/= — 24.1.6 | c0: _| 3 ; H Le \" Rel nF Aunl aston 200=100= 3U"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r6",
+     "page": 9,
+     "text": "July to December 2026 › 上636方17≤=3701= え±1601= — nD - GbE ie oT ius ea 3422 | c3: (f)"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r12",
+     "page": 30,
+     "text": "July to December 2026 › 31 — 24.1 | c0: 000"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r13",
+     "page": 19,
+     "text": "July to December 2026 › Te rd £ Gite Lily s FELL bf iog › GAIL ag us$ 21=300/- — NE lf fe Fe wll 2} i | c2: 17.12"
+    },
+    {
+     "id": "nbp_2026h2:p10:t0:r3",
+     "page": 10,
+     "text": "July to December 2026 › 5.5 | c0: 光生"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "July to December 2026 › | — . C | c2: 4.5 i"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p34:t0:r5",
+   "page": 34,
+   "text": "January to June 2026 › ;,,»;,n,,@@¢»L .~.,»~;>»iL»L.C,L,.>}9%5u.1? c YEI,§Jlg2.L-ui/'».J — (ii) | 26: 9u15001 l{@L&0.125% .>lJl/0.5°/o ¢¢/.lg US$ 500,000/ .,6us$ 5000 000/ c",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p29:t1:r12",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › #300/= — _ \" SF 3 Ele] Sl id LL Ale el | c2: 23.5.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r19",
+     "page": 8,
+     "text": "July to December 2026 › (1997)1980 SULE › 130100/=0.15% 5000= え4001=0.40% — Hifi LLG ER AR aida a Hal pokey PEO | c2: | 5.1.3 5.1.4 (i)"
+    },
+    {
+     "id": "nbp_2026h2:p9:t1:r15",
+     "page": 9,
+     "text": "July to December 2026 › 3.6..40693 (1) #501=0>3=5421=(1) E210是SM › LL ghrp L LL LE Safi #7001 — N | c3: 5.4.3"
+    },
+    {
+     "id": "nbp_2026h2:p34:t0:r7",
+     "page": 34,
+     "text": "Bl Soc › (iii) | rer 0 ed uz: US$5000 000/="
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r12",
+     "page": 30,
+     "text": "July to December 2026 › 31 — 24.1 | c0: 000"
+    },
+    {
+     "id": "nbp_2026h2:p34:t0:r6",
+     "page": 34,
+     "text": "Bl Soc › (ii) | rer 0 ed uz: #15001=0.125% US$ 500,000/= %% US$ 5000 000/="
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t1:r7",
+   "page": 12,
+   "text": "January to June 2026 › No such charges will be recovered from the parties if Inspection of Godown by Regional Head Office Auditors / External Auditors and occasional surprise checking by Regional Headquarters etc. as it is a part of normal bank duty. Delivery Charges | c0: Note 7.2",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p3:t0:r27",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Godown Inspection Charges. | c0: 7.1 | c2: 6"
+    },
+    {
+     "id": "nbp_2026h2:p13:t0:r3",
+     "page": 13,
+     "text": "July to December 2026 › The above charges is in addition to brokerage. | c0: Note"
+    },
+    {
+     "id": "nbp_2026h2:p3:t0:r28",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Delivery Charges:- | c0: 7.2 | c2: 6"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r8",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › note | note: Note No such charges will be recovered from the parties if Inspection of Godown by Regional/ Head Office Auditors/ External Auditors and occasional surprise checking by Regional Headquarters etc. as it is a part of normal bank duty."
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r17",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.3 Other incidental expenses: › | | 8 STANDING INSTRUCTIONS FEE › | Standing Instructions fee will be recovered in addition to the usual charges on remittances, if any. | july to december 2026#2: Rs.200/- per transaction."
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r10",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.2 | Delivery Charges › If a godown keeper is not posted Conveyance Charges will be recovered. | july to december 2026#2: Actual."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p31:t1:r4",
+   "page": 31,
+   "text": "January to June 2026 › O \";»&us$ 6/ — a:.~¢J é/1 `11l£L~>l.1J:.?'/ | c2: (g)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p19:t1:r5",
+     "page": 19,
+     "text": "July to December 2026 › 21005001- US$ 7= — Llp or | c2: 17.5"
+    },
+    {
+     "id": "nbp_2026h2:p20:t0:r3",
+     "page": 20,
+     "text": "July te December 2026 › - wg — Tes AEN = 2 | 17 15 a: 17.16"
+    },
+    {
+     "id": "nbp_2026h2:p13:t1:r11",
+     "page": 13,
+     "text": "July to December 2026 › Le A za 26 | c0: #201= | c2: 9.6"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r3",
+     "page": 19,
+     "text": "July to December 2026 › 351 — 5 a flan | c2: 17.3"
+    },
+    {
+     "id": "nbp_2026h2:p21:t0:r23",
+     "page": 21,
+     "text": "July to December 2026 › 1 — From 6,001 To 8,000 | c2: Rs. 220"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r15",
+     "page": 19,
+     "text": "July to December 2026 › ) Nil — or | c2: BN 17.14"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p32:t0:r11",
+   "page": 32,
+   "text": "January to June 2026 › ¢,»=',~I/i,! l,fli§; › Q/ 0/ — -5>,3/ii/-5>,)F\"~l1»'§/£»Q»111£ | c2: 25.5 (b)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t1:r10",
+     "page": 13,
+     "text": "July to December 2026 › RK , 2p TL pte | c0: 0.30% #201=156 | c2: 9.5"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "July to December 2026 › | — . C | c2: 4.5 i"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r0",
+     "page": 8,
+     "text": "July to December 2026 | c2: 3.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r3",
+     "page": 8,
+     "text": "July to December 2026 › 400/- — is Las (For A/c Holder Only) | c2: 3.3"
+    },
+    {
+     "id": "nbp_2026h2:p20:t0:r7",
+     "page": 20,
+     "text": "July te December 2026 › - - . FEA ah Edn 0.80%@元 え3C≤=251= — - To IFTs UGO | 17 15 a: 17.19 (i)"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r3",
+     "page": 19,
+     "text": "July to December 2026 › 351 — 5 a flan | c2: 17.3"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p23:t1:r27",
+   "page": 23,
+   "text": "January to June 2026 › To 19.1.2 › 45,000,001 — 60,000,000 22,500 | rati: OI' 0.045%",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p21:t1:r27",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › | | q | c0: #484 | c1: 25,00020.001"
+    },
+    {
+     "id": "nbp_2026h2:p21:t1:r25",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › | | 0 p | c0: [ #352 #418 | c1: 16,00013,001 20,00016,001"
+    },
+    {
+     "id": "nbp_2026h2:p23:t0:r12",
+     "page": 23,
+     "text": "rary › note | note: | __ | | | | 1 15,000,000 5,000 or 0.070% 15,000,001 30,000,000 10,500 or 0.065% 30,000,001 45,000,000 19,500 or 0.060% 45,000,001 60,000,000 27,000 or 0.055% 60,000,001 75,000,000 33,000 or 0.050% 75,000,001 100,000,000 37,500 or 0.045% 100,000,001 125,000,000 45,000 or 0.040% 125,000,001 150,000,000 50,000 or 0.035% above 1500000000 0.035 or minimum Rs. 55000 (Non Fund Based) (wichever is higher)"
+    },
+    {
+     "id": "nbp_2026h2:p15:t0:r14",
+     "page": 15,
+     "text": "rey › 11.4 | c0: (O)NBP Rs. 20,000/2% ふ-15# -10,000 -/10 -/20,000/10,001 心-/20 253-120.000 点"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r16",
+     "page": 8,
+     "text": "July to December 2026 › 4 › 1501-0.25% 10,000たえ — Btaast £4 ET Lo = phen | c2: 5.1.2"
+    },
+    {
+     "id": "nbp_2026h2:p23:t0:r13",
+     "page": 23,
+     "text": "rary › 19 19.1 \"Commercial & SME\" Processing Charges Fresh, Renewals, Enhancements Proposals › 19.1.2 — From To Min. Rate 1 15,000,000 2,500 or 0.060% 15,000,001 30,000,000 9,000 or 0.055% 30,000,001 45,000,000 16,500 or 0.050% 45,000,001 60,000,000 22,500 or 0.045% 60,000,001 75,000,000 75,000,001 100,000,000 100,000,001 150,000,000 above 150,000,000 Note: a · If a borrower is availing package of both funded & non funded credit exposure, then processing charges of fund based facility should be applied on his aggregate credit exposure. · In case of enhancement in credit exposure then processin"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t1:r1",
+   "page": 12,
+   "text": "January to June 2026 › GODOWN CHARGES | c0: 7",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p12:t1:r14",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.5 — | Marking of lien on Securities issued by NBP for other banks | july to december 2026#2: Rs.550/- (Flat) per customer"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r12",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.3 Other incidental expenses: › Insurance premia. Legal Charges. | july to december 2026#2: Actual Actual"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r13",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.4 — | Handling charges on marking of lien on Govt. Securities | july to december 2026#2: Rs.600/- (Flat) per customer (to be recovered by the Branch where the loan is applied)"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r5",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.1 — Godown Inspection Charges. a Without any municipal limit. b Inspection by PBA's approved outsourced surveyors / evaluators | july to december 2026#2: Actual Treatment · Debit to party account if Godown Inspection Charges are up to. Rs 500/- for payment to staff. · Debit to party and credit to bank Income Account if Inspection charges are more than Rs.500/- and reimbursement of TA/DA charges (as per Bank's Travel Policy) through debit to \"Expenditure Account\" with the approval of Competent Authority. upto Rs.3000/- Per customer"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r4",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › | (ii) — Salaries of Godown Keepers / Chowkidars | july to december 2026#2: Actual"
+    },
+    {
+     "id": "nbp_2026h2:p12:t1:r10",
+     "page": 12,
+     "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.2 | Delivery Charges › If a godown keeper is not posted Conveyance Charges will be recovered. | july to december 2026#2: Actual."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p17:t0:r7",
+   "page": 17,
+   "text": "January to June 2026 › Jr?\" (»/»»id/.e»,¢7) 7/pUb ,TLC =/we /f£Qd»l%4' ,'T. › 900/ — 1800/ — 760/ — u'~L~;~»6/6=é'6».cv< A/l¢l(3l.L»»:.5L.§\"1~°' M | c4: 1",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p9:t1:r14",
+     "page": 9,
+     "text": "July to December 2026 › 3.6..40693 (1) #501=0>3=5421=(1) E210是SM › . Sel ie fE Pr 12001 (U5)= | c3: 5.4.2"
+    },
+    {
+     "id": "nbp_2026h2:p21:t1:r1",
+     "page": 21,
+     "text": "July to December 2026 › 17.28 › 17.29 | c0: I 6132.5% | c1: ef Ed raat 6ST UE mized EE a Sa ey Soe Lei I Fa)"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r15",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › - N SEA EE Fides e123 AEE | c2: 23.6"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r12",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › #300/= — _ \" SF 3 Ele] Sl id LL Ale el | c2: 23.5.2"
+    },
+    {
+     "id": "nbp_2026h2:p29:t1:r13",
+     "page": 29,
+     "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › | unghie | c2: 23.5.3"
+    },
+    {
+     "id": "nbp_2026h2:p30:t0:r14",
+     "page": 30,
+     "text": "July to December 2026 › 623.6.2 › AEs EEA Tr FAAS — 24.1.2 | c0: us$ 1000/=us$ 1%@ us $ 5/=265"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p12:t0:r6",
+   "page": 12,
+   "text": "January to June 2026 › 2L%,mf¢/6s1W M ~£ letu2'~Jw==3/L¢¢lglf'l£.l.)'l;' | c2: . .Li",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p13:t1:r11",
+     "page": 13,
+     "text": "July to December 2026 › Le A za 26 | c0: #201= | c2: 9.6"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r4",
+     "page": 8,
+     "text": "July to December 2026 › 8 | c2: 4"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r0",
+     "page": 19,
+     "text": "July to December 2026 | c2: 17"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r2",
+     "page": 8,
+     "text": "July to December 2026 › #600/ | c2: 3.2.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r0",
+     "page": 8,
+     "text": "July to December 2026 | c2: 3.2"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r1",
+     "page": 8,
+     "text": "July to December 2026 › #7001 — UE | c2: 3.2.1"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p30:t1:r8",
+   "page": 30,
+   "text": "January to June 2026 › 23.6.9 — Issuance of EE NOC to other Bank | c3: UPTO Rs. 10001- Per NOC",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p30:t1:r4",
+     "page": 30,
+     "text": "July to December 2026 › 23.6.6 — Transfer of Export Proceeds to other Banks | for usance export bills negotiation after maturity date till the date of realization in#3: UPTO Rs. 1500/- (Flat) or as per DCA/Charges Negotiable as per arrangement with customer & business. (RCH/RGH)"
+    },
+    {
+     "id": "nbp_2026h2:p32:t1:r11",
+     "page": 32,
+     "text": "July to December 2026 › 25 MISCELLANEOUS CHARGES › 25.5 (b) — Courier Charges on Issuance of Bankers Cheques / Travelers Cheques | c2: Rs. 0/- (Zero)"
+    },
+    {
+     "id": "nbp_2026h2:p19:t0:r4",
+     "page": 19,
+     "text": "July to December 2026 › Issuance of SBP/NBP Cheques. | c0: 17.4 | c2: Rs.400/- per cheque"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r7",
+     "page": 30,
+     "text": "July to December 2026 › 23.6.9 — Issuance of EE NOC to other Bank | for usance export bills negotiation after maturity date till the date of realization in#3: UPTO Rs. 1000/- Per NOC"
+    },
+    {
+     "id": "nbp_2026h2:p32:t1:r5",
+     "page": 32,
+     "text": "July to December 2026 › 25 MISCELLANEOUS CHARGES › | 25.1 (b) — Postage Charges on Issuance of Bankers Cheques / Travelers Cheques | c2: Rs. 0/- (Zero)"
+    },
+    {
+     "id": "nbp_2026h2:p28:t1:r11",
+     "page": 28,
+     "text": "July to December 2026 › 23.1.2 — Transfer of Form \"E\" to other Bank / NOC Issuance to other Bank | c2: Rs. 1000/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p15:t1:r10",
+   "page": 15,
+   "text": "January to June 2026 › Quick Cash | ii: 11.3",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p15:t0:r9",
+     "page": 15,
+     "text": "rey › 11.2.1 › (Cash and Gold) — 11.3 | c0: (つか)"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r12",
+     "page": 8,
+     "text": "July to December 2026 › I #1200/- — hl rim | c2: 5 5.1"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r15",
+     "page": 19,
+     "text": "July to December 2026 › ) Nil — or | c2: BN 17.14"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r7",
+     "page": 16,
+     "text": "July to December 2026 › Services Charges | c0: | 12.4"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r1",
+     "page": 8,
+     "text": "July to December 2026 › #7001 — UE | c2: 3.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p30:t1:r15",
+     "page": 30,
+     "text": "July to December 2026 › 24 REMITTANCES › 24.1.3 — | | | Remittance against surrender of F.C. Notes or cash deposited in F.C. Account within 10 days from the date of such deposits. | for usance export bills negotiation after maturity date till the date of realization in#2: In addition to charges mentioned under 21.1.2. Service charges at 1.0% to be recovered in case the remittance amount exceeds US$ 5,000/- or its equivalent in other foreign currencies."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p19:t1:r7",
+   "page": 19,
+   "text": "January to June 2026 › (Be -w<£~§2»\";~?£-@»2 — f.~¢MJ@':.,C7}50L€. Jo@! | c2: 17.6",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p19:t1:r0",
+     "page": 19,
+     "text": "July to December 2026 | c2: 17"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r12",
+     "page": 8,
+     "text": "July to December 2026 › I #1200/- — hl rim | c2: 5 5.1"
+    },
+    {
+     "id": "nbp_2026h2:p19:t1:r3",
+     "page": 19,
+     "text": "July to December 2026 › 351 — 5 a flan | c2: 17.3"
+    },
+    {
+     "id": "nbp_2026h2:p31:t1:r8",
+     "page": 31,
+     "text": "July to December 2026 › (y)z) — pRJess | c2: 24.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r1",
+     "page": 8,
+     "text": "July to December 2026 › #7001 — UE | c2: 3.2.1"
+    },
+    {
+     "id": "nbp_2026h2:p8:t0:r0",
+     "page": 8,
+     "text": "July to December 2026 | c2: 3.2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p25:t0:r6",
+   "page": 25,
+   "text": "6/dlI › 22.1 LETTER OF CREDIT › 22.1.3 — Revalidation Commlsslon. | c2: On expiry of L/C when the same IS Commission. revalidated, revalidation commission should be recovered as is applicable for opening of Fresh Letter of Credit, as in (l9.l.1) UPTO Rs. 1800/ Flat L/C commission will be calculated on the amount of liability as per exchange rate prevailing on the date of revalidation.",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p25:t0:r7",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.1.4 — Transfer Commission. | c2: as per 22.1.1"
+    },
+    {
+     "id": "nbp_2026h2:p33:t0:r6",
+     "page": 33,
+     "text": "very, Abdus › L/G under Suppliers/ Buyers Credit \"Pay as You Earn Scheme\" | c0: 26.5 | c2: | Commission @ 0.40% per quarter 1o part thereof (at the time of issuance of L/G it is to be charged on full amount of L/G liability plus interest payable thereon for the period from the date of issuance of LG/ till the expiry of L/G thereafter commission is to be recovered on six monthly basis on outstanding/reducing liability as per revised Schedule of charges applicable on that date.) In case forward cover is provided against L/G under Suppliers/Buyers Credit, L/G commission should be recovered at boo"
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r6",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.1.3 — Revalidation Commission. | c2: On expiry of L/C when the same is Commission. revalidated, revalidation commission should be recovered as is applicable for opening of Fresh Letter of Credit, as in (19.1.1) UPTO Rs. 1800/- Flat L/C commission will be calculated on the amount of liability as per exchange rate prevailing on the date of revalidation."
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r12",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.2.1 — L/C under Suppliers/Buyers Credit, \"Pay as you Earn Scheme\" and Deferred payment L/Cs for period one year. | c2: | | Commission @ 0.40% per quarter or part thereof (at the time of opening of L/C, it is to be charged on full amount of L/C liability plus interest payable thereon for the period from the date of opening of L/C till the expiry of L/C,thereafter commission is to be recovered on six monthly basis on outstanding/reducing líability as per revised Schedule of Charges applicable on that date)."
+    },
+    {
+     "id": "nbp_2026h2:p22:t0:r6",
+     "page": 22,
+     "text": "rary › - 1 | c2: c"
+    },
+    {
+     "id": "nbp_2026h2:p25:t0:r4",
+     "page": 25,
+     "text": "INTERNATIONAL BANKING › 22 IMPORTS › 22.1 | | LETTER OF CREDIT › 22.1.2 — Minimum Amount Per LC | c2: UPTO Rs. 2000/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "nbp_2026h1:p15:t1:r27",
+   "page": 15,
+   "text": "January to June 2026 › NBP \"SAIBAAN\" HOUSING SCHEME LOW COST HOUSING SCHEME › Processing Fee Tier 1 : Rs.l500/ Tier 2 : Rs. 2000/ Tier 3 : Rs. 3000/ Up to Rs.3,000,000/ Rs.5000/ Above Rs.3,000,000/ and up to Rs. 5,000,000/ Rs. 10000/ Above Rs. 5,000,000/ Rs. 12500/ Other Costs | ii: (i)",
+   "candidates": [
+    {
+     "id": "nbp_2026h2:p15:t1:r47",
+     "page": 15,
+     "text": "rey › 4 ECIB Charges › 12.1 (i) — Processing Fee Up to Rs.3,000,000/- | c2: Rs.5000/- | c3: Processing Fee"
+    },
+    {
+     "id": "nbp_2026h2:p15:t1:r48",
+     "page": 15,
+     "text": "rey › 4 ECIB Charges › 11.5 Ebike Scheme in collaboration of Government of Balochistan (GoB) (Fees and Charges) › (ii) — up to Rs. 5,000,000/- | c2: Above Rs.3,000,000/-and Rs.10000/- | c3: Tier 2 : Rs. 2000/- Tier 1 : Rs. 1500/-"
+    },
+    {
+     "id": "nbp_2026h2:p15:t0:r39",
+     "page": 15,
+     "text": "rey › (i) › (ii) (iii) | c0: 3000"
+    },
+    {
+     "id": "nbp_2026h2:p15:t1:r43",
+     "page": 15,
+     "text": "rey › 4 ECIB Charges › 11.5 Ebike Scheme in collaboration of Government of Balochistan (GoB) (Fees and Charges) › a › 11.7 a Physical & Income estimation charges b 12 Loan Processing charges NBP \"SAIBAAN\" HOUSING SCHEME | c2: PMYBL&AS Tier 4 Financing for Laptop and Prospective Overseas workers At actual in line with other similar schemes Rs.100/- (as per policy for PMYB & ALS Scheme) LOW COST HOUSING SCHEME"
+    },
+    {
+     "id": "nbp_2026h2:p16:t0:r0",
+     "page": 16,
+     "text": "July to December 2026 › Other Costs | c0: 12.2"
+    },
+    {
+     "id": "nbp_2026h2:p15:t1:r49",
+     "page": 15,
+     "text": "rey › 4 ECIB Charges › 11.5 Ebike Scheme in collaboration of Government of Balochistan (GoB) (Fees and Charges) › (iii) — Above Rs. 5,000,000/- | c2: Rs.12500/- | c3: Tier 3 : Rs. 3000/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p23:t0:r18",
+   "page": 23,
+   "text": "rary › 19 19.1 \"Commercial & SME\" Processing Charges Fresh, Renewals, Enhancements Proposals › 19.2 Non Utilization /Commitment Charges for Borrowers not Availing / Under Availing Sanctioned Limit. › 19.2.1 — Unutilized limit up to 100% 0.10% per month Unutilized limit up to 50% | c2: 0.06% per month",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p23:t0:r19",
+     "page": 23,
+     "text": "January to June 2026 › 19 1* › 19.2 Availing / Under Availing Sanctioned Limit. › 19.2.1 — ( Fund Limit Amount Charges | c2: Based)"
+    },
+    {
+     "id": "nbp_2026h1:p23:t0:r20",
+     "page": 23,
+     "text": "January to June 2026 › 19 1* › 19.2 Availing / Under Availing Sanctioned Limit. › 19.2.1 — Unutilized limit up to 100% Unutilized limit up to 50% | c2: 0.10% per month 0.06% per month"
+    },
+    {
+     "id": "nbp_2026h1:p6:t0:r3",
+     "page": 6,
+     "text": "DOMESTIC BANKING › Charges for ME Commercial Borrowers exceeding | c0: 19.4 | c2: 18"
+    },
+    {
+     "id": "nbp_2026h1:p24:t1:r3",
+     "page": 24,
+     "text": "January to June 2026 › Unutilized limit up to 500 0 0.030 0 per month › The Non Utilization / Commitment Charges will be recovered once a year along with last quarter's markup / at the time of renewal of existing limit and will be calculated on the average monthly limit outstanding of the The above charges not applicable on SE, ME and Commercial Borrowers. ne Time Transaction Amendment Minor Charges Temporary ahancem Based \"Finance ased and init\" | 19 2 2: (i) (ii) 19.3"
+    },
+    {
+     "id": "nbp_2026h1:p23:t0:r13",
+     "page": 23,
+     "text": "January to June 2026 › 19 1* › 19.1 Processing Charges Fresh , Renewals, Enhancements Proposals ( Fund Based) › 19.1.2 — 75,000,001 100,000,000 100,000,001 125,000,000 125,000,001 150,000,000 above 1 00000000 1 (whichever is higher) 2,500 or 0.060% 15,000,000 15,000,001 30,000,000 or 0.05500 9,000 30,000,001 45,000,000 16,500 or 0.05000 45,000,001 60,000,000 22,500 or 0.04500 60,000,001 75,000,000 27,000 or 0.040% 75,000,001 1 00,000,000 30,000 or 0.03500 100,000,001 150,000,000 35,000 or 0.030°0 above 150,000,000 0.035 or minimum Rs. 55000 (wick is higher) If a borrower is availing package of"
+    },
+    {
+     "id": "nbp_2026h1:p6:t0:r1",
+     "page": 6,
+     "text": "DOMESTIC BANKING › Non Utilization /Commitment Charges for Borrowers not Availing | c0: 19.2 | c2: 17"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p4:t1:r32",
+   "page": 4,
+   "text": "DOMESTIC BANKING › Service Charges on Current Accounts — | 13 | c0: 17.1",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p4:t0:r16",
+     "page": 4,
+     "text": "DOMESTIC BANKING › J., | 2: 10 | iii: 13.1"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r2",
+     "page": 3,
+     "text": "DOMESTIC BANKING › -Q)/Q | 3: 1 | id: 1(2)"
+    },
+    {
+     "id": "nbp_2026h1:p6:t0:r4",
+     "page": 6,
+     "text": "DOMESTIC BANKING › BLA Charges | c0: 21 | c2: 18"
+    },
+    {
+     "id": "nbp_2026h1:p19:t0:r1",
+     "page": 19,
+     "text": "January to June 2026 › Service Charges on Current Accounts (excluding Accounts that have been classified/ marked/ flagged as 'dormant', 'inoperative' or 'unclaimed') with monthly average balance below Rs.5000/- | c0: 17.1 | c2: Rs.50/ per month"
+    },
+    {
+     "id": "nbp_2026h1:p5:t1:r2",
+     "page": 5,
+     "text": "DOMESTIC BANKING › -éwdf | 3: 13 | hj: 17.6"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r6",
+     "page": 3,
+     "text": "DOMESTIC BANKING › ..§;P | 3: 1 | id: 2"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p11:t0:r5",
+   "page": 11,
+   "text": "rer Adis › | (b) — Cross Border Credit Reports, Search Reports from Dub and Bradstreet, ICIL / BCIL etc. | c3: The cost will be recovered as per directives contained in .Instruction & 54/2011 dated 13/6/2011 or on Circular No.111/2003 dated 13-12 2003 revision made by respective Group.",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p12:t1:r7",
+     "page": 12,
+     "text": "January to June 2026 › No such charges will be recovered from the parties if Inspection of Godown by Regional Head Office Auditors / External Auditors and occasional surprise checking by Regional Headquarters etc. as it is a part of normal bank duty. Delivery Charges | c0: Note 7.2"
+    },
+    {
+     "id": "nbp_2026h1:p9:t0:r6",
+     "page": 9,
+     "text": "January to June 2026 › (d) (Like dividend Collecting agent's charges if the Collecting bank is other than the Bank will be extra. › (0 — Returning Charges for Documentary & Clean Collections,In case the instruments are returned | c3: Rs.370/ +Courier Charges as above (Documentary) Rs. 160/ +Courier Charges as above (Clean)."
+    },
+    {
+     "id": "nbp_2026h1:p25:t0:r6",
+     "page": 25,
+     "text": "6/dlI › 22.1 LETTER OF CREDIT › 22.1.3 — Revalidation Commlsslon. | c2: On expiry of L/C when the same IS Commission. revalidated, revalidation commission should be recovered as is applicable for opening of Fresh Letter of Credit, as in (l9.l.1) UPTO Rs. 1800/ Flat L/C commission will be calculated on the amount of liability as per exchange rate prevailing on the date of revalidation."
+    },
+    {
+     "id": "nbp_2026h1:p31:t0:r8",
+     "page": 31,
+     "text": "January to June 2026 › (g) — Charges for Cheques returned unpaid (when fault lies with the customer) to be recovered from the client on Whose behalf the instrument IS being collected and collecting bank will apply these charges. In case bearer cheque returned on the counter no such charges will be applicable. | remittances abroad other than through foreign currency account#2: Rupee Account 250/ per cheque. F.C. Account US$ 5/ per cheque"
+    },
+    {
+     "id": "nbp_2026h1:p11:t0:r3",
+     "page": 11,
+     "text": "January to June 2026 › (b) — Cross Border Credit Reports, Search Reports from Dub and Bradstreet, ICIL / BCIL etc. | c3: The cost will be recovered as per directives contained in .Instruction Circular No.1 l 1/2003 dated 13 12 2003 & 54/2011 dated 13/6/2011 or on revision made by respective Group."
+    },
+    {
+     "id": "nbp_2026h1:p30:t1:r17",
+     "page": 30,
+     "text": "January to June 2026 › note | note: Note Service Charges @ 1.00 0 to be recovered from the customers in case cash deposited in FC Account is encashed /converted into Pak Rupees within 10 days from the date of such deposit. currencies."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p11:t0:r4",
+   "page": 11,
+   "text": "rer Adis › | 6.2 (a) — Directors search / Charge search / Local Credit Report / Independent stocks verification / independent credit report / Assets valuation. | c3: At actual, Minimum Rs.400/-",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p11:t0:r2",
+     "page": 11,
+     "text": "January to June 2026 › (3) — Independent stocks verification / independent credit report / Assets valuation. | c3: At actual, Minlmum Rs.400/"
+    },
+    {
+     "id": "nbp_2026h1:p16:t0:r15",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Conditions: _ › Valuation | c0: C | c3: At Actual"
+    },
+    {
+     "id": "nbp_2026h1:p19:t0:r12",
+     "page": 19,
+     "text": "January to June 2026 › Credit information report including credit report on foreign suppliers/ buyers. | c0: 17.9 | c2: Foreign correspondent/reporting agencies charges at actual + SWIFT Charges."
+    },
+    {
+     "id": "nbp_2026h1:p32:t1:r3",
+     "page": 32,
+     "text": "January to June 2026 › 25 MISCELLANEOUS CHARGES › Postage/Fax/Courier/Swift | c2: At actual subject to Minimum, as under :-"
+    },
+    {
+     "id": "nbp_2026h1:p11:t0:r1",
+     "page": 11,
+     "text": "January to June 2026 › 6.2 — Directors search / Charge search / Local Credit Report | c3: basis with the approval of Head Office **"
+    },
+    {
+     "id": "nbp_2026h1:p16:t0:r30",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Condition lllllllllllll › Verification Charges | c0: 13.2 | c2: at actual to verification agency"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p5:t1:r14",
+   "page": 5,
+   "text": "Sogn : › SUn | c0: 14 | c2: 17.17",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p17:t1:r1",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Cash Withdrawal (Transaction cost for NBP customer using another bank ATM under l-LINK ATM/MNET ATM SWITCH Service ) | c0: 14.1 | c2: Rs.35 on 1 Link ATMs Free on NBP ATMs"
+    },
+    {
+     "id": "nbp_2026h1:p17:t1:r4",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Receipt on OFF US ATM Cash Withdrawal/Balance Inquiry | c0: 14.4 | c2: Rs.4.67/"
+    },
+    {
+     "id": "nbp_2026h1:p6:t0:r1",
+     "page": 6,
+     "text": "DOMESTIC BANKING › Non Utilization /Commitment Charges for Borrowers not Availing | c0: 19.2 | c2: 17"
+    },
+    {
+     "id": "nbp_2026h1:p17:t1:r3",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Mini Statement | c0: 14.3 | c2: Rs. 5.00 (NBP ATMs)"
+    },
+    {
+     "id": "nbp_2026h1:p17:t1:r2",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Balance Inquiry ATM | c0: 14.2 | c2: Free on NBP ATMs Rs. 4.67/011 1 Link ATMs"
+    },
+    {
+     "id": "nbp_2026h1:p19:t0:r17",
+     "page": 19,
+     "text": "January to June 2026 › Account closing charges | c0: 17.14 | c2: Nil"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p20:t1:r20",
+   "page": 20,
+   "text": "July te December 2026 › | out of total Rs. 10/- per bill, Rs.5/- is NBP share and Rs.5/- is 1link share. purpose of Visa/Income-Tax,etc Bank Certificate for the Rs. 400/- + FED Flat per Certificate | c0: 17.27",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p19:t0:r15",
+     "page": 19,
+     "text": "January to June 2026 › Balance Confirmation Certificate (required by customers other than auditors) | c0: 17.12 | c2: Rs.300/ per certificate USD $2/ or equivalent in other currencies."
+    },
+    {
+     "id": "nbp_2026h1:p12:t1:r13",
+     "page": 12,
+     "text": "January to June 2026 › Marking of lien on Securities issued by NBP for other banks | c0: 7.5 | c2: Rs.550/- (Flat) per customer"
+    },
+    {
+     "id": "nbp_2026h1:p20:t1:r20",
+     "page": 20,
+     "text": "January to June 2026 › Mailing charges for Cheque Book Actual. › Utility Bills Commision (Gas/Phone/Electricity) Note: These charges are part of the Utility bill amount, therefore customer will not be required to pay any additional charges on bank's counter. — Rs.l0/ Per Bill out of total Rs.l0/ per bill, Rs.5/ is NBP and Rs.5/- is link share. Bank Certificate for the purpose of Visa/Income-Tax,etc Rs. 400/- + FED Flat per Certificate | c0: 17.26 17.27"
+    },
+    {
+     "id": "nbp_2026h1:p32:t1:r13",
+     "page": 32,
+     "text": "January to June 2026 › 25 MISCELLANEOUS CHARGES › 25.7 — Issuance of Busrness Performance certificate /with holding/Miscellaneous/certificate at customer's request | c2: Rs. 1000/ (Flat) per certificate."
+    },
+    {
+     "id": "nbp_2026h1:p14:t1:r2",
+     "page": 14,
+     "text": "January to June 2026 › (i) — For Boxes and Packages. | c2: Rs.5/ per 100 cubic inches or any part thereof with a Minimum of Rs.400/ per quarter."
+    },
+    {
+     "id": "nbp_2026h1:p32:t1:r12",
+     "page": 32,
+     "text": "January to June 2026 › 25 MISCELLANEOUS CHARGES › 25.6 — Issuance of proceeds certificate beyond one Year. | c2: Rs.500/ (Flat) per certificate."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p29:t1:r16",
+   "page": 29,
+   "text": "July to December 2026 › Fa GAGES GL por A= LEGGE E rgd (1,500)0.12% 23.4.4 › (#FCY)p.a25% 3%+.KBOR (RCH/RH)OEAEE — ein S12 ERT EUAGTEU NOSTRO | c2: 23.6.1",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p22:t0:r13",
+     "page": 22,
+     "text": "January to June 2026 › -.¢\"4:-'I | c2: 18.4"
+    },
+    {
+     "id": "nbp_2026h1:p30:t0:r6",
+     "page": 30,
+     "text": "January to June 2026 › 0L£¢,»500 | c3: 23.6.7"
+    },
+    {
+     "id": "nbp_2026h1:p10:t0:r2",
+     "page": 10,
+     "text": "January to June 2026 › >~.J'=1 | c2: 5.5"
+    },
+    {
+     "id": "nbp_2026h1:p15:t0:r3",
+     "page": 15,
+     "text": "January to June 2026 › : F '4 | c2: 11.2.1"
+    },
+    {
+     "id": "nbp_2026h1:p10:t0:r12",
+     "page": 10,
+     "text": "January to June 2026 › '1,j',.1l 'L5¢J§>:£ | c2: 6"
+    },
+    {
+     "id": "nbp_2026h1:p32:t0:r2",
+     "page": 32,
+     "text": "January to June 2026 › .. 6° | c2: 25"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p20:t0:r2",
+   "page": 20,
+   "text": "July te December 2026 › | ete BIG 2k FU 321- 010$250001= | 17 15 a: 1d",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p14:t0:r8",
+     "page": 14,
+     "text": "January to June 2026 › .:tJW.,:/12500/ L/1-l1\"..l — (is) — ;)~.f .:[2.50¢;2.01 $3.00¢2.51 | c3: (iv)"
+    },
+    {
+     "id": "nbp_2026h1:p27:t1:r6",
+     "page": 27,
+     "text": "January to June 2026 › ¢»5:@.»1000/- — 2=l-&J»*\"'~5¢»Q\" '~/¢».}7~1*eJ»/ | c2: 22.2.7"
+    },
+    {
+     "id": "nbp_2026h1:p14:t0:r7",
+     "page": 14,
+     "text": "January to June 2026 › FED -l-;0V,/10000/-(U — (W. ) — 1.75;J 1.36 2.00¢1.76 | c3: (iii)"
+    },
+    {
+     "id": "nbp_2026h1:p14:t0:r15",
+     "page": 14,
+     "text": "January to June 2026 › @/&'£°'L M 6000/ — 7.»15L;5§i u | c3: 10.3 ."
+    },
+    {
+     "id": "nbp_2026h1:p19:t1:r5",
+     "page": 19,
+     "text": "January to June 2026 › Is 0 » 0 »0 o \"<3~,§<3€-»500/ ' M 0,u&us$ 7/ — l.;.>»l:»1 | c2: 17.5"
+    },
+    {
+     "id": "nbp_2026h1:p10:t0:r4",
+     "page": 10,
+     "text": "January to June 2026 › .§I,£»/u,JJ~¢,:/6001 WJ~&0.40% — 2/5.623 | c2: (a)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p17:t1:r2",
+   "page": 17,
+   "text": "July to December 2026 › At actual General Terms & Conditions: › Balance Inquiry ATM | c0: 14.2 | c2: Free on NBP ATMs Rs. 4.67/on l-Link ATMs",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p16:t0:r17",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Conditions: _ › Property Taxes | c0: 12.6.3 | c3: At Actual"
+    },
+    {
+     "id": "nbp_2026h1:p16:t0:r13",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Conditions: _ › Income Estimation | c0: a | c3: At Actual"
+    },
+    {
+     "id": "nbp_2026h1:p17:t1:r2",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Balance Inquiry ATM | c0: 14.2 | c2: Free on NBP ATMs Rs. 4.67/011 1 Link ATMs"
+    },
+    {
+     "id": "nbp_2026h1:p16:t0:r12",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Conditions: _ › Other Charges | c0: 12.6.2"
+    },
+    {
+     "id": "nbp_2026h1:p17:t1:r4",
+     "page": 17,
+     "text": "January to June 2026 › General Terms & Condition llllllllll › Receipt on OFF US ATM Cash Withdrawal/Balance Inquiry | c0: 14.4 | c2: Rs.4.67/"
+    },
+    {
+     "id": "nbp_2026h1:p16:t0:r15",
+     "page": 16,
+     "text": "January to June 2026 › General Terms & Conditions: _ › Valuation | c0: C | c3: At Actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p4:t0:r29",
+   "page": 4,
+   "text": "DOMESTIC BANKING › 2 | c0: | 12 | yw#2: | 16",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p4:t0:r12",
+     "page": 4,
+     "text": "DOMESTIC BANKING › 1\":~.W | 2: 10 | iii: 12.4"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r9",
+     "page": 4,
+     "text": "DOMESTIC BANKING › <.f-9--6n; u='-Q4<_L5 .=.¢,l}IL | 2: 9 9 | iii: 12.1 12.2"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r7",
+     "page": 4,
+     "text": "DOMESTIC BANKING › (W) JuNBP f5~Lfl»uJI,7L/QQ I | 2: g 9 | iii: 11.3 12"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r30",
+     "page": 4,
+     "text": "DOMESTIC BANKING › H :.La Le | 2: 12 | iii: 16.1"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r29",
+     "page": 4,
+     "text": "DOMESTIC BANKING › -t,',.&4.;.,P1..~.>f,f | 2: 12 | iii: 16"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r11",
+     "page": 4,
+     "text": "DOMESTIC BANKING › ~fE'(3<'< | 2: 9 | iii: 12.3"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p3:t0:r19",
+   "page": 3,
+   "text": "DOMESTIC BANKING › Sight Bills | c0: 5.4 | c2: | 3",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p3:t1:r23",
+     "page": 3,
+     "text": "DOMESTIC BANKING › (J)'¢-< | 3: 4 | id: 6.1"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r21",
+     "page": 3,
+     "text": "DOMESTIC BANKING › Yljlsg | 3: 4 | id: 5.5"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r24",
+     "page": 3,
+     "text": "DOMESTIC BANKING › ¢~;;J? | 3: 5 | id: 6.2"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r11",
+     "page": 3,
+     "text": "DOMESTIC BANKING › £/JWf | 3: 2 | id: 4"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r16",
+     "page": 3,
+     "text": "DOMESTIC BANKING › A | 3: 2 | id: 5"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r20",
+     "page": 3,
+     "text": "DOMESTIC BANKING › J\"~¢¢'lr | 3: 3 | id: 5.4"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p22:t0:r8",
+   "page": 22,
+   "text": "rary › - 1 — 9125= | c2: 18",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p22:t0:r10",
+     "page": 22,
+     "text": "January to June 2026 › *{J*fd::l.) /g}§L§§' | c2: 18.1"
+    },
+    {
+     "id": "nbp_2026h1:p17:t0:r0",
+     "page": 17,
+     "text": "January to June 2026 › ¢J,¢1§(.1f}¢_1 | c4: 14"
+    },
+    {
+     "id": "nbp_2026h1:p15:t0:r3",
+     "page": 15,
+     "text": "January to June 2026 › : F '4 | c2: 11.2.1"
+    },
+    {
+     "id": "nbp_2026h1:p19:t1:r0",
+     "page": 19,
+     "text": "January to June 2026 › 15151 -) | c2: 17"
+    },
+    {
+     "id": "nbp_2026h1:p22:t0:r17",
+     "page": 22,
+     "text": "January to June 2026 › .;;:€1 L/71§.¢§¢4.'1 — no»ufu2tu9 ¢ <g,L@fJsJg l§=¢°1»l¢.;J,/¢.r»50.:\\,L.;,U\"*ISI61¢;)}IL»L uJI9';QLL/:1g$4»50005.»,c» 5fusmf@»wf, | c2: 18.8 ca)"
+    },
+    {
+     "id": "nbp_2026h1:p10:t0:r2",
+     "page": 10,
+     "text": "January to June 2026 › >~.J'=1 | c2: 5.5"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p28:t1:r2",
+   "page": 28,
+   "text": "July to December 2026 › 24 — Consignments. | c2: UPTO 0.20% Flat Min PKR 2000/- Irrespective of Annual Import Volumes.***",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p18:t1:r3",
+     "page": 18,
+     "text": "January to June 2026 › IMPORT | c0: 16.1"
+    },
+    {
+     "id": "nbp_2026h1:p25:t0:r8",
+     "page": 25,
+     "text": "6/dlI › 22.1 LETTER OF CREDIT › 22.1.5 — Approval from SBP from re import of consignment back to Pakistan. | c2: Rs.2,000/ (Flat) per case."
+    },
+    {
+     "id": "nbp_2026h1:p31:t1:r7",
+     "page": 31,
+     "text": "January to June 2026 › SJ; l | c2: 24.2"
+    },
+    {
+     "id": "nbp_2026h1:p28:t1:r3",
+     "page": 28,
+     "text": "January to June 2026 › 22.4.3 — Import against advance payment to suppliers. | c2: + UPTO 0.200, Min PKR 2000/ SWIFT / FDD Charges"
+    },
+    {
+     "id": "nbp_2026h1:p28:t1:r2",
+     "page": 28,
+     "text": "January to June 2026 › 22.4.2 — Consignments. | c2: UPTO 0.20% Flat Min PKR 2000/- Irrespective of Annual Import Volumes.***"
+    },
+    {
+     "id": "nbp_2026h1:p25:t0:r4",
+     "page": 25,
+     "text": "6/dlI › 22.1 LETTER OF CREDIT › 22.1.2 — Minimum Amount Per LC · Projected annual volume is | c2: UPTO Rs. 2000/"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p5:t1:r30",
+   "page": 5,
+   "text": "Sogn : › =, a EGF | c0: 15 15 | c2: 17.33 17.34",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p5:t1:r31",
+     "page": 5,
+     "text": "DOMESTIC BANKING › -iwlt | 3: 15 | hj: 17.34"
+    },
+    {
+     "id": "nbp_2026h1:p20:t1:r0",
+     "page": 20,
+     "text": "January to June 2026 › Issuance of Cheque Book (LCY/FCY) | c0: 17.15 (a) | c2: Rs. 16/- per leaf (plus excise duty if any)"
+    },
+    {
+     "id": "nbp_2026h1:p22:t0:r1",
+     "page": 22,
+     "text": "January to June 2026 › (J3¢.J¥34._»30) ww!,»Jg?»,»u»6/,z_¢/.J(9) » — A (20166u,z29éw88/2016/X/&w) gjbulg;)h;'x',,C€%;;!1§\"',»»\"** | c2: 17.37 17.38"
+    },
+    {
+     "id": "nbp_2026h1:p19:t1:r0",
+     "page": 19,
+     "text": "January to June 2026 › 15151 -) | c2: 17"
+    },
+    {
+     "id": "nbp_2026h1:p19:t0:r16",
+     "page": 19,
+     "text": "January to June 2026 › Issuance of new cheque book in lieu of lost cheque book (Rupee A/c only). These Charges are in addition to stop payment charges as prescribed above. | c0: 17.13 | c2: Rs.225/ per request plus excise duty if any.US$ 2/ in F.C Account."
+    },
+    {
+     "id": "nbp_2026h1:p5:t1:r32",
+     "page": 5,
+     "text": "DOMESTIC BANKING › __,#\"¥a4¢L7¢53é¢-.&f/,f&q | 3: 15 | hj: 17.35"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p4:t1:r25",
+   "page": 4,
+   "text": "DOMESTIC BANKING › ATM Card Lost / Replacement Charges — [ 10 | c0: 14.4",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p3:t1:r23",
+     "page": 3,
+     "text": "DOMESTIC BANKING › (J)'¢-< | 3: 4 | id: 6.1"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r21",
+     "page": 4,
+     "text": "DOMESTIC BANKING › .=»y,r¢¢3l | 2: 10 | iii: 14"
+    },
+    {
+     "id": "nbp_2026h1:p4:t0:r12",
+     "page": 4,
+     "text": "DOMESTIC BANKING › 1\":~.W | 2: 10 | iii: 12.4"
+    },
+    {
+     "id": "nbp_2026h1:p6:t0:r4",
+     "page": 6,
+     "text": "DOMESTIC BANKING › BLA Charges | c0: 21 | c2: 18"
+    },
+    {
+     "id": "nbp_2026h1:p5:t1:r14",
+     "page": 5,
+     "text": "DOMESTIC BANKING › -*§}£}LF | 3: 14 | hj: 17.17"
+    },
+    {
+     "id": "nbp_2026h1:p3:t1:r11",
+     "page": 3,
+     "text": "DOMESTIC BANKING › £/JWf | 3: 2 | id: 4"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p22:t1:r23",
+   "page": 22,
+   "text": "rary › (a) The Folowing Free Services Will Be Availabale To NBP Choice Business Current A/C Custumers. › | PO/DD/CD & Bankers Cheque Free Unlimited › b — Free 25-Leaf Cheque Book per c Free ATM / Debit Card Issuance & Renewal * Free e Free Account Statements Free on demand without restriction g h Free Inter City Cheque Clearing (upon availbality) * Allotment of one free locker Free Waiver of annual rent on medium size locker for Business Account Free i Account Maintenance Charges j Free Unlimited a Free issuance & Cancellation of PO/DD/CD & Bankers Cheque Free Unlimited b Free 25 leaf cheque B",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p20:t1:r15",
+     "page": 20,
+     "text": "January to June 2026 › Mailing charges for Cheque Book Actual. › (Govt of sindh) | c0: (H)"
+    },
+    {
+     "id": "nbp_2026h1:p7:t0:r8",
+     "page": 7,
+     "text": "applicable as per Law of Federal and Provincial Govt.) › (i) Issuance of Bankers Cheque (only for Account Holders) › (iii) Cancellation of Banker's Cheque (BC) › For Account holders only | c2: Rs. 450/"
+    },
+    {
+     "id": "nbp_2026h1:p23:t0:r0",
+     "page": 23,
+     "text": "January to June 2026 › d — Free Online Transactions (IBT/IBFT) e Free Account Statments f SMS Alert facility g Free inter city cheque clearing h Allotment of 1 free locker ( upon availability) * i Account Maintenance Charges j Same day clearing | c2: Free Free on demand without restriction Bank is already offering free SMS Alerts Free without restriction Waver of annual rent on small size locker Free Free Unlimited"
+    },
+    {
+     "id": "nbp_2026h1:p22:t1:r24",
+     "page": 22,
+     "text": "January to June 2026 › 18 WAIVER OF CHARGES › 18.9 NBP Choice Business Current A/c & NBP Choice Individual Current A/c › Facility Free Issuance & Cancellation Of Frequency › C d — Issuance & Renewal * Free Online Transactions (Inter Branch e Fund Transfer, 1.e. NBP to NBP) Free Account Statements Free on demand without restriction f SMS Alert Facility Bank is already offering free SMS alerts g Free Inter City Cheque Clearlng Free h Allotment.of o.ne free locker (upon avallballty) * Waiver of annual rent on medium size locker for Business Account i Account Maintenance Charges Free j Same day cl"
+    },
+    {
+     "id": "nbp_2026h1:p23:t0:r9",
+     "page": 23,
+     "text": "January to June 2026 › note | note: 18.10 Rs.25,000 to qualify for incentives. Waiver of PayPak Debit Card annual fee on NBP Itmenan Current Account for the first year only"
+    },
+    {
+     "id": "nbp_2026h1:p22:t1:r18",
+     "page": 22,
+     "text": "January to June 2026 › (b) — applicable on NBP Asaan Current First cheque book (25 leaves) will be issued free of cost in case ofNBP Asaan Current and NBP Asaan Savings Account ca) The Folowing Free Services Will Be Availabale To NBP Choice Business Current A/C Custumers. a PO/DD/CD & Bankers Cheque Free Unlimited b Free 25-Leaf Cheque Book per Free ATM / Debit Card Free Unlimited Free | c3: Account."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p24:t0:r6",
+   "page": 24,
+   "text": "rary ASeduz › note | note: EE 19.3 One Time Transaction /Amendment/ Minor Charges/ Temporary Enhancement Both for Fund Based and Non Fund Based \"Finance Limit\"",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p6:t0:r2",
+     "page": 6,
+     "text": "DOMESTIC BANKING › One Time Transaction /Amcndment/ Minor Charges | c0: 19.3 | c2: 18"
+    },
+    {
+     "id": "nbp_2026h1:p26:t1:r4",
+     "page": 26,
+     "text": "January to June 2026 › 22.2.3 — Amendments. | c2: USS 20/ per transaction (Flat) or if amendment involves (increase in amount or extension in period) commission as above"
+    },
+    {
+     "id": "nbp_2026h1:p24:t1:r3",
+     "page": 24,
+     "text": "January to June 2026 › Unutilized limit up to 500 0 0.030 0 per month › The Non Utilization / Commitment Charges will be recovered once a year along with last quarter's markup / at the time of renewal of existing limit and will be calculated on the average monthly limit outstanding of the The above charges not applicable on SE, ME and Commercial Borrowers. ne Time Transaction Amendment Minor Charges Temporary ahancem Based \"Finance ased and init\" | 19 2 2: (i) (ii) 19.3"
+    },
+    {
+     "id": "nbp_2026h1:p33:t0:r5",
+     "page": 33,
+     "text": "January to June 2026 › note | note: Amendments in (11.4) above. USS 20/ per transaction (flat) if amendment involves increase in amount or extension in period, in. addition to commission as above"
+    },
+    {
+     "id": "nbp_2026h1:p23:t0:r7",
+     "page": 23,
+     "text": "January to June 2026 › note | note: 18.9.1 Issuance of demand draft and interbank transaction will be free for all NBP SE & ME borrowers availing finance facilities of Rs. 5.00 Million (M) and above (on funded exposure only)"
+    },
+    {
+     "id": "nbp_2026h1:p7:t0:r16",
+     "page": 7,
+     "text": "applicable as per Law of Federal and Provincial Govt.) › (i) (ii) (iii) — Fund Transfer Via Counter Cash Transaction Via Counter Statement of Account | c2: Free For Six Months Free For Six Months Rs.35/ + Courier Charges"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p14:t0:r15",
+   "page": 14,
+   "text": "rey › 8000/= (iv) › 60001- — 10.3 | c2: 23",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p8:t0:r1",
+     "page": 8,
+     "text": "January to June 2026 › -$1 700/ — U UD:Ni U. | c2: 3.2.1"
+    },
+    {
+     "id": "nbp_2026h1:p14:t0:r13",
+     "page": 14,
+     "text": "January to June 2026 › / 6000/ — (52 | c3: (iii)"
+    },
+    {
+     "id": "nbp_2026h1:p14:t1:r8",
+     "page": 14,
+     "text": "January to June 2026 › 10 I I I SAFE CUSTODY ARTICLES IN SAF › (iv) — From 2.01 to 2.50 cft From 2.51 to 3.00 cft Extra Large | c2: Rs. 12500 perannunl"
+    },
+    {
+     "id": "nbp_2026h1:p14:t0:r15",
+     "page": 14,
+     "text": "January to June 2026 › @/&'£°'L M 6000/ — 7.»15L;5§i u | c3: 10.3 ."
+    },
+    {
+     "id": "nbp_2026h1:p14:t0:r14",
+     "page": 14,
+     "text": "January to June 2026 › An 8000/ — L5D)LJ | c3: (iv)"
+    },
+    {
+     "id": "nbp_2026h1:p19:t1:r9",
+     "page": 19,
+     "text": "January to June 2026 › / u1-§a,»300 — \"-¢,,/.2J.=,~; | c2: 17.8"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p19:t0:r10",
+   "page": 19,
+   "text": "July to December 2026 › Collection/encashment of profit coupons on Govt/ Saving Centers under lien to us | c0: | 17.7 | c2: Rs.250/- per trip.",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p12:t1:r13",
+     "page": 12,
+     "text": "January to June 2026 › Marking of lien on Securities issued by NBP for other banks | c0: 7.5 | c2: Rs.550/- (Flat) per customer"
+    },
+    {
+     "id": "nbp_2026h1:p28:t1:r1",
+     "page": 28,
+     "text": "January to June 2026 › 22.4.1 — Collection | c2: Rs.800/ (Flat) per collection provided no charges are realized from the correspondent."
+    },
+    {
+     "id": "nbp_2026h1:p21:t0:r1",
+     "page": 21,
+     "text": "January to June 2026 › 17.28 Sindh Driving License - Government of Sindh › Collection of Driving License Fee for Government of sindh | c2: 2.500 of the Driving License Fee"
+    },
+    {
+     "id": "nbp_2026h1:p19:t0:r10",
+     "page": 19,
+     "text": "January to June 2026 › Collection/encashment of profit coupons on Govt/ Saving Centers under lien to us | c0: 17.7 | c2: Rs.250/ per trip."
+    },
+    {
+     "id": "nbp_2026h1:p19:t1:r0",
+     "page": 19,
+     "text": "January to June 2026 › 15151 -) | c2: 17"
+    },
+    {
+     "id": "nbp_2026h1:p29:t0:r3",
+     "page": 29,
+     "text": "January to June 2026 › 23.3 Collection. › 23.3.1 — Clean Cheques/Drafts/FTCs. | c2: Rs. 100/ per Collection (Flat)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "nbp_2026h2:p15:t0:r18",
+   "page": 15,
+   "text": "rey › 11.4 c d c f g a b c d e f a b | c0: 63.1 2#13 CU2%15EM 36 C%5E 30.000 2#13 (∠EE04-PMYBL&ALS (.∠PMYB&ALS/100)",
+   "candidates": [
+    {
+     "id": "nbp_2026h1:p29:t1:r3",
+     "page": 29,
+     "text": "January to June 2026 › 6fé yl/¢£>1,3/-5 — 23.3.1 e LL£:J}KJ;l,»)¢.,@vlz) 23.3.2 | c0: ¢/3,-100/ .I~?9'I3(uL5%»1000/"
+    },
+    {
+     "id": "nbp_2026h1:p27:t1:r8",
+     "page": 27,
+     "text": "January to June 2026 › I ,,~,.,36c.,i.NLM/_J<~¢;y;¢,,,¢»,z lu! `i.,,1¢§.:,f/»|L5,;. ,L .,.IJ,l,5 %n100da::/11 .5005 J,lb»£19.2.4~0* .6?;L~J.;.»41;JJ~¢ | c2: . .due a"
+    },
+    {
+     "id": "nbp_2026h1:p13:t1:r7",
+     "page": 13,
+     "text": "January to June 2026 › 6&.£»'1fd6M JtJt'»J~LM\"Jw»»4&'»' | c0: a. £,~'»:J..f%:/10,000/ 0.25% %~U'l.§5' r 4,»'U¢;4:u10,000/ 0.125% b. | c2: 9.3"
+    },
+    {
+     "id": "nbp_2026h1:p17:t0:r12",
+     "page": 17,
+     "text": "January to June 2026 › (J.W»L l}JI,£_m»'D,¢1_L 2o18.¢§»J'l5J.w4J§v5l,£» F.E.D»u»)2/l,13/b'¢. 5L,Vuupl — LUnh2)§!{Ln?W> (c | c4: 14.6"
+    },
+    {
+     "id": "nbp_2026h1:p13:t1:r1",
+     "page": 13,
+     "text": "January to June 2026 › ¢.>'»},g6f5,{r»»¢' | c0: b. 10,000/ JuJ/j.=,2/70.50% a. z,»50/ fJl.Ez,» ¢a.,u10,000/ f~o.1u% d.?u75/ 6~»-\"; | c2: 9.1"
+    },
+    {
+     "id": "nbp_2026h1:p8:t1:r5",
+     "page": 8,
+     "text": "January to June 2026 › Opening of L/C | c0: 4.1 | c2: Upto Rs.50 (M) 0.40% Upto Rs.75(M) 0.35% Upto Rs.100(M) Upto 0.4 / SUB Qtr 0.30 / Above 100 (M) UPTO 0.20/ Sub Qtr 0.10 A> Upto Minimum Pkr 1800 -"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  }
+ ]
+}

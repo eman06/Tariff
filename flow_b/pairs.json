@@ -1,0 +1,15 @@
+{
+  "note": "Consecutive version pairs for Flow B. Thresholds, prompts and few-shot examples are tuned on the dev pair only; E2/E3/census report test pairs only. Doc ids refer to corpus/manifest.json.",
+  "pairs": [
+    {"id": "alfalah_2025h1__2025h2", "family": "alfalah_soc", "old": "alfalah_2025h1", "new": "alfalah_2025h2", "split": "dev"},
+    {"id": "alfalah_2025h2__2026h1", "family": "alfalah_soc", "old": "alfalah_2025h2", "new": "alfalah_2026h1", "split": "test"},
+    {"id": "alfalah_2026h1__2026h2", "family": "alfalah_soc", "old": "alfalah_2026h1", "new": "alfalah_2026h2", "split": "test"},
+    {"id": "nbp_2026h1__2026h2", "family": "nbp_soc", "old": "nbp_2026h1", "new": "nbp_2026h2", "split": "test", "parser": "docling",
+     "note": "both NBP files have no tables PyMuPDF can find (35 pages each); NBP 2026H2 is largely a scan, so this pair uses Docling rows (gold ids included) and is expected to align worse"},
+    {"id": "bop_2021h1__2021h2", "family": "bop_soc", "old": "bop_2021h1", "new": "bop_2021h2", "split": "test",
+     "note": "manual download (bot protection on bop.com.pk)"},
+    {"id": "meezan_2025h2__2026h1", "family": "meezan_soc", "old": "meezan_2025h2", "new": "meezan_2026h1", "split": "test"},
+    {"id": "meezan_2026h2__2027h1", "family": "meezan_soc", "old": "meezan_2026h2", "new": "meezan_2027h1", "split": "test",
+     "note": "Meezan published its own old/new list for this step (meezan_2027h1_changes); used only as a recall check on the census, never as test labels"}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "owner": "Ali Mazhar (23i-0796)",
+ "updated": "2026-11-28T14:37:57+00:00",
+ "rows": [
+  {
+   "component": "E3 impact classifier (N/V/C/A/S)",
+   "owner": "Ali Mazhar (23i-0796)",
+   "unit": "seconds per call",
+   "n": 30,
+   "median": 23.254,
+   "p95": 45.968,
+   "cost_usd_per_request": 0.0,
+   "where": "local Qwen3-8B (Ollama)",
+   "note": "n = LLM calls; 30/30 returned schema-valid JSON; mean tokens in/out 708/23; local CPU, no GPU"
+  },
+  {
+   "component": "E2 grey-zone tie-break (1 of top-3 or none)",
+   "owner": "Ali Mazhar (23i-0796)",
+   "unit": "seconds per call",
+   "n": 30,
+   "median": 53.99,
+   "p95": 98.925,
+   "cost_usd_per_request": 0.0,
+   "where": "local Qwen3-8B (Ollama)",
+   "note": "n = LLM calls; 30/30 returned schema-valid JSON; mean tokens in/out 339/17; local CPU, no GPU"
+  }
+ ]
+}

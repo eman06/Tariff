@@ -1,0 +1,40 @@
+{
+  "note": "Few-shot examples for the impact classifier. Real strings from the DEV pair only (alfalah_2025h1 -> alfalah_2025h2), trimmed to the part that changed. Never add test-pair examples here.",
+  "examples": [
+    {
+      "operation": "cell_edit",
+      "service": "Roshan Digital Account › Cheque Book",
+      "old": "First cheque book of 25 leaves free, subsqeuent cheque books to be issued at Rs. 22.5/- per leaf",
+      "new": "First Cheque Book-free (25 leaves) Subsequent Cheque Book - Rs. 22.5/- per leaf",
+      "impact": "N", "secondary": [], "reason": "same charge, reworded"
+    },
+    {
+      "operation": "cell_edit",
+      "service": "General Banking › Bank Alfalah Pehchaan Account › E-Statements",
+      "old": "Free on average balances above PKR",
+      "new": "Free on average balances above PKR 50,000/- for PKR accounts only",
+      "impact": "C", "secondary": ["A"], "reason": "balance threshold stated; limited to PKR accounts"
+    },
+    {
+      "operation": "row_add",
+      "service": "Visa/MasterCard/AMEX Card › 1. Credit Card Operations › xi) Annual Fee for AMEX Gold Card",
+      "old": null,
+      "new": "Basic Card: Rs. 13,000/- Supplementary Card: Rs. 6,500/-",
+      "impact": "A", "secondary": [], "reason": "new card type now has a charge"
+    },
+    {
+      "operation": "cell_edit",
+      "service": "Advances/Finances › Late payment Charges",
+      "old": "Rs. 100/- per day after 15 days of becoming due",
+      "new": "Term Loan: Penal mark-up to be charged as per existing applicable rate.",
+      "impact": "S", "secondary": [], "reason": "flat daily fee replaced by rate-based basis"
+    },
+    {
+      "operation": "row_rename",
+      "service": "Advances/Finances › ii) Other Charges Late payment charges",
+      "old": "Advances/Finances › a) Late Payment Charges",
+      "new": "Advances/Finances › ii) Other Charges Late payment charges",
+      "impact": "N", "secondary": [], "reason": "renumbered and regrouped, same service"
+    }
+  ]
+}
