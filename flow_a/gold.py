@@ -28,7 +28,12 @@ ROOT = Path(__file__).resolve().parents[1]
 CANON = ROOT / "data" / "canonical"
 RAW = ROOT / "data" / "raw"
 GOLD = ROOT / "gold"
-PARSERS = ("pymupdf", "docling")
+PARSERS = ("pymupdf", "docling")              # always run
+ALL_PARSERS = ("pymupdf", "docling", "docling_vlm")   # docling_vlm = T3, only for docs where it was run
+
+
+def available_parsers() -> list[str]:
+    return [p for p in ALL_PARSERS if any(CANON.glob(f"*.{p}.json"))]
 
 
 def norm(s: str) -> str:
@@ -151,7 +156,10 @@ def score(parser: str, pages: list[dict]) -> dict | None:
     per_page = []
     for g in pages:
         gold_t = [t["rows"] for t in g["tables"]]
-        pred_t = page_tables(load_canon(g["doc_id"], parser), g["page"])
+        canon = load_canon(g["doc_id"], parser)
+        if canon is None and parser == "docling_vlm":      # T3 not run on this doc: it equals T2 there
+            canon = load_canon(g["doc_id"], "docling")
+        pred_t = page_tables(canon, g["page"])
         p, r, f, tp, np_, ng = bag_prf(cell_bag(pred_t), cell_bag(gold_t))
         TP, NP, NG = TP + tp, NP + np_, NG + ng
         count_ok += len(pred_t) == len(gold_t)

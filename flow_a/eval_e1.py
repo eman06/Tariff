@@ -14,7 +14,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from flow_a.gold import PARSERS, bag_prf, cell_bag, load_canon, page_tables, score, verified_pages
+from flow_a.gold import PARSERS, available_parsers, bag_prf, cell_bag, load_canon, page_tables, score, verified_pages
 from flow_a.text_quality import THRESHOLDS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +52,7 @@ def main() -> None:
                for d in MANIFEST["documents"] if d["id"] not in docs]
 
     parsers, perf = [], []
-    for p in PARSERS:
+    for p in available_parsers() or list(PARSERS):
         rows = []
         for d in docs:
             c = load_canon(d, p)
@@ -75,6 +75,17 @@ def main() -> None:
                      "n": len(spp), "median": round(statistics.median(spp), 3), "p95": round(pct(spp, 0.95), 3),
                      "cost_usd_per_page": 0.0, "where": "local CPU, per-document average",
                      "note": "Local parser, no API cost. n = documents, not pages."})
+
+    # T3 vision fallback: measured per API call from the call log
+    calls = [json.loads(l) for f in CANON.glob("*.docling_vlm.calls.jsonl") for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+    ok_calls = [c for c in calls if "seconds" in c]
+    if ok_calls:
+        secs = [c["seconds"] for c in ok_calls]
+        costs = [c["cost_usd"] for c in ok_calls]
+        perf.append({"component": f"E1 vision fallback · {ok_calls[0]['model']}", "owner": "Eman", "unit": "seconds per page (API call)",
+                     "n": len(ok_calls), "median": round(statistics.median(secs), 3), "p95": round(pct(secs, 0.95), 3),
+                     "cost_usd_per_page": round(statistics.mean(costs), 6), "where": "Gemini API",
+                     "note": f"{len(calls) - len(ok_calls)} failed calls; cost from logged tokens at list price"})
 
     # inter-parser agreement (not accuracy): only where both parsers ran
     agree, worst = [], []
@@ -102,7 +113,7 @@ def main() -> None:
     gold = {"target_pages": GOLD_TARGET, "sampled_test": sum(1 for s in sampled if s["split"] == "test"),
             "sampled_dev": sum(1 for s in sampled if s["split"] == "dev"),
             "verified_test": len(test_pages), "verified_dev": len(verified_pages("dev")),
-            "metrics": [m for m in (score(p, test_pages) for p in PARSERS) if m] if test_pages else [],
+            "metrics": [m for m in (score(p, test_pages) for p in available_parsers()) if m] if test_pages else [],
             "protocol": "Templates pre-filled from a randomly chosen parser per page; annotator corrects against the page image and sets verified=true. Only verified test pages are scored."}
 
     status = "complete" if len(test_pages) >= GOLD_TARGET else "partial"
