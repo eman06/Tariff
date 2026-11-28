@@ -1,0 +1,4 @@
+pymupdf>=1.26
+docling>=2.30
+pydantic>=2.7
+pytest>=8

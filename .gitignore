@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# data: PDFs are fetched from the manifest, canonical JSON is regenerated
+data/raw/*.pdf
+data/canonical/
+gold/img/
+# dashboard
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/next-env.d.ts
+dashboard/tsconfig.tsbuildinfo
+.vercel
+# secrets
+.env
+.env.*
+!.env.example
