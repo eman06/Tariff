@@ -24,8 +24,10 @@ Error attribution (applied by report_c.py to every wrong pipeline answer, first 
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -44,6 +46,7 @@ CONDITIONS = ("B1", "B2", "P")
 SEEDS = (0, 1, 2)
 MODES = ("pipeline", "oracle")
 TEMPERATURE = 0.2
+WORKERS = 16                                   # questions answered concurrently (API calls are I/O bound)
 VALUE_TEMPLATES = ("fee_on_date", "fee_no_date")
 CHANGE_TEMPLATES = ("what_changed", "went_up", "condition_applies")
 _COMPARE = ("amount", "rate_pct", "minimum", "maximum", "rule", "unit_note")
@@ -164,19 +167,21 @@ def _ask(pipeline, q: QAQuestion, condition: str, backend: str, seed: int, sourc
 
 
 def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out: Path = RUNS) -> list[Path]:
-    from flow_c import pipeline
+    from flow_c import pipeline, query
+    # The three conditions must share the parser output: parse each question once (temperature 0) and reuse it.
+    query.parse_llm = functools.lru_cache(maxsize=None)(query.parse_llm)
     eff = effective_dates()
     out.mkdir(parents=True, exist_ok=True)
     cells = _cell_index() if "pipeline" in modes else {}
     written = []
     for mode in modes:
         source = "canonical" if mode == "pipeline" else "gold"
+        pipeline._index(source)                      # build the retriever once before the worker threads start
         for condition in conditions:
             change_src = {"B2": "text_diff", "P": "structural"}.get(condition)
-            changes_by_pair = {}
+            changes_by_pair = {p: _change_records(p, change_src) if change_src else [] for p in {pair_of(q) for q in questions}}
             for seed in seeds:
-                items = []
-                for q in questions:
+                def one(q: QAQuestion) -> dict:
                     t0 = time.perf_counter()
                     a, retrieved = _ask(pipeline, q, condition, backend, seed, source)
                     item = {"qid": q.qid, "qtype": q.qtype, "template": q.template,
@@ -184,11 +189,10 @@ def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out
                             "answer": a.model_dump(mode="json"), "score": score(q, a, eff),
                             "retrieved": retrieved}
                     if mode == "pipeline":
-                        pair = pair_of(q)
-                        if change_src and pair not in changes_by_pair:
-                            changes_by_pair[pair] = _change_records(pair, change_src)
-                        item["diag"] = diagnose(q, condition, cells, changes_by_pair.get(pair, []), retrieved)
-                    items.append(item)
+                        item["diag"] = diagnose(q, condition, cells, changes_by_pair[pair_of(q)], retrieved)
+                    return item
+                with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+                    items = list(pool.map(one, questions))
                 f = out / f"{mode}__{condition}__s{seed}.json"
                 f.write_text(json.dumps({
                     "mode": mode, "condition": condition, "seed": seed, "backend": backend,
