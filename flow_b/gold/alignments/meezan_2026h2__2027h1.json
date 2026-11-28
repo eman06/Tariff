@@ -1,0 +1,2593 @@
+{
+ "pair": "meezan_2026h2__2027h1",
+ "split": "test",
+ "old_doc": "meezan_2026h2",
+ "new_doc": "meezan_2027h1",
+ "parser": "pymupdf",
+ "labeller": null,
+ "guideline": "flow_b/gold/GUIDELINES.md",
+ "seed": 7,
+ "created": "2026-11-28",
+ "items": [
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r31",
+   "page": 4,
+   "text": "Amount in PKR › 30,000,001 — 32,500,000 | 1st quarter or part thereof: 156,250 | subsequent quarters or part thereof: 78,125",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r21",
+     "page": 4,
+     "text": "Amount in PKR › 9,000,001 — 9,500,000 | 1st quarter or part thereof: 46,250 | subsequent quarters or part thereof: 23,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r17",
+     "page": 4,
+     "text": "Amount in PKR › 7,000,001 — 7,500,000 | 1st quarter or part thereof: 36,250 | subsequent quarters or part thereof: 18,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r5",
+     "page": 4,
+     "text": "Amount in PKR › 1,000,001 — 1,500,000 | 1st quarter or part thereof: 6,250 | subsequent quarters or part thereof: 3,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r31",
+     "page": 4,
+     "text": "Amount in PKR › 30,000,001 — 32,500,000 | 1st quarter or part thereof: 156,250 | subsequent quarters or part thereof: 78,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r9",
+     "page": 4,
+     "text": "Amount in PKR › 3,000,001 — 3,500,000 | 1st quarter or part thereof: 16,250 | subsequent quarters or part thereof: 8,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r13",
+     "page": 4,
+     "text": "Amount in PKR › 5,000,001 — 5,500,000 | 1st quarter or part thereof: 26,250 | subsequent quarters or part thereof: 13,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p14:t0:r4",
+   "page": 14,
+   "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Infinite Card | issuance fee: Rs. 45,000 | annual fee: Rs. 45,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p14:t0:r14",
+     "page": 14,
+     "text": "K - ADC Services › (iv) — Meezan VISA Charge Card — Primary Card | issuance fee free: 12,000 | annual fee free: 12,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r6",
+     "page": 14,
+     "text": "K - ADC Services › Platinum Card | issuance fee free: 12,000 | annual fee free: 12,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r11",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — World Card | issuance fee free: 30,000 | annual fee free: 30,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r7",
+     "page": 14,
+     "text": "K - ADC Services › Infinite Card | issuance fee free: 50,000 | annual fee free: 50,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r10",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Titanium Card | issuance fee free: 5,000 | annual fee free: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r5",
+     "page": 14,
+     "text": "K - ADC Services › Gold Card | issuance fee free: 4,500 | annual fee free: 4,500"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r49",
+   "page": 4,
+   "text": "Amount in PKR › 75,000,001 — 77,500,000 | 1st quarter or part thereof: 381,250 | subsequent quarters or part thereof: 190,625",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r7",
+     "page": 4,
+     "text": "Amount in PKR › 2,000,001 — 2,500,000 | 1st quarter or part thereof: 11,250 | subsequent quarters or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r3",
+     "page": 4,
+     "text": "Amount in PKR › 500,001 — 800,000 | 1st quarter or part thereof: 3,250 | subsequent quarters or part thereof: 1,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r15",
+     "page": 4,
+     "text": "Amount in PKR › 6,000,001 — 6,500,000 | 1st quarter or part thereof: 31,250 | subsequent quarters or part thereof: 15,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r11",
+     "page": 4,
+     "text": "Amount in PKR › 4,000,001 — 4,500,000 | 1st quarter or part thereof: 21,250 | subsequent quarters or part thereof: 10,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r49",
+     "page": 4,
+     "text": "Amount in PKR › 75,000,001 — 77,500,000 | 1st quarter or part thereof: 381,250 | subsequent quarters or part thereof: 190,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r41",
+     "page": 4,
+     "text": "Amount in PKR › 55,000,001 — 57,500,000 | 1st quarter or part thereof: 281,250 | subsequent quarters or part thereof: 140,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r56",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 92,500,001 — 95,000,000 | per quarter or part thereof: 843,750 | subsequent quarter or part thereof: 421,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r56",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 92,500,001 — 95,000,000 | per quarter or part thereof: 843,750 | subsequent quarter or part thereof: 421,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r10",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r22",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 9,500,001 — 10,000,000 | per quarter or part thereof: 87,750 | subsequent quarter or part thereof: 43,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r40",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 52,500,001 — 55,000,000 | per quarter or part thereof: 483,750 | subsequent quarter or part thereof: 241,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p12:t0:r5",
+   "page": 12,
+   "text": "cases › Current A/C | non premium free: Rs.7 per leaf | premium free: Rs.7 per leaf | meezan plus not applicable: Not Applicable",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p12:t0:r5",
+     "page": 12,
+     "text": "cases › Current A/C | non premium free: Rs.7 per leaf | premium free: Rs.7 per leaf | meezan plus not applicable: Not Applicable"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r3",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iv) — Other Charges* | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r6",
+     "page": 12,
+     "text": "cases › Saving A/C / Remunerative Current A/C | non premium free: Free | premium free: Rs.7 per leaf | meezan plus not applicable: Rs.7 per leaf"
+    },
+    {
+     "id": "meezan_2027h1:p19:t0:r0",
+     "page": 19,
+     "text": "N – Meezan Plus Account › (i) — Meezan Plus Account – SMS Alert (ADC – Digital Alerts Only) | c2: Free"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r4",
+     "page": 12,
+     "text": "cases › Acc. Type | non premium free: Non- Premium | premium free: Premium | meezan plus not applicable: Meezan Plus"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r2",
+     "page": 12,
+     "text": "cases › Saving A/C / Remunerative Current A/C | non premium free: Rs.25 per leaf | premium free: Free | meezan plus not applicable: Free"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r14",
+   "page": 13,
+   "text": "cases › (ii) — Pay order Issuance | c2: Free",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p19:t0:r1",
+     "page": 19,
+     "text": "N – Meezan Plus Account › (ii) — Debit Card Issuance of following Cards will be offered without charges*: Meezan PayPak Debit Card Meezan Visa Silver Debit Card Meezan Master Classic Debit Card Meezan Visa Gold Debit Card | c2: Free Free Free Free"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r13",
+     "page": 13,
+     "text": "cases › (iv) — Stop Payment charges: (a) Pay order / CDR (b) Demand Draft (Local) | c2: Rs.375/- (Flat) per instrument Rs.375/- per instrument Plus Courier charges"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r11",
+     "page": 13,
+     "text": "cases › (ii) — Pay order Issuance | c2: Free"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r9",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Classic Card | issuance fee free: 3,500 | annual fee free: 3,500"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r10",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Titanium Card | issuance fee free: 5,000 | annual fee free: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r14",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r43",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 60,000,001 — 62,500,000 | per quarter or part thereof: 490,000 | subsequent quarter or part thereof: 245,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r43",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 60,000,001 — 62,500,000 | per quarter or part thereof: 490,000 | subsequent quarter or part thereof: 245,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r18",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 7,500,001 — 8,000,000 | per quarter or part thereof: 62,000 | subsequent quarter or part thereof: 31,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r42",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 57,500,001 — 60,000,000 | per quarter or part thereof: 470,000 | subsequent quarter or part thereof: 235,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r39",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 50,000,001 — 52,500,000 | per quarter or part thereof: 410,000 | subsequent quarter or part thereof: 205,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r3",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 500,001 — 800,000 | per quarter or part thereof: 5,850 | subsequent quarter or part thereof: 2,925",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r13",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,000,001 — 5,500,000 | per quarter or part thereof: 47,250 | subsequent quarter or part thereof: 23,625"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r3",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 500,001 — 800,000 | per quarter or part thereof: 5,200 | subsequent quarter or part thereof: 2,600"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r56",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 92,500,001 — 95,000,000 | per quarter or part thereof: 843,750 | subsequent quarter or part thereof: 421,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r3",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 500,001 — 800,000 | per quarter or part thereof: 5,850 | subsequent quarter or part thereof: 2,925"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r7",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,000,001 — 2,500,000 | per quarter or part thereof: 20,250 | subsequent quarter or part thereof: 10,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r5",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,000,001 — 1,500,000 | per quarter or part thereof: 11,250 | subsequent quarter or part thereof: 5,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r20",
+   "page": 13,
+   "text": "cases › (ii) — Takaful Charges | c2: At Actual",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r17",
+     "page": 13,
+     "text": "cases › (a) (b) — Wakalah Fee* Takaful Charges | c2: 5% of the first-year annual contribution At Actual"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r2",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r14",
+     "page": 15,
+     "text": "K - ADC Services › (xxxi) — CZ-50 Charges (Meezan Digital Saving Account) | c2: At Actual"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r3",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iv) — Other Charges* | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r20",
+     "page": 13,
+     "text": "cases › (b) — TakafulFee | c2: At Actual"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r1",
+     "page": 13,
+     "text": "cases › (xvii) — LOCKERS: Key Deposit – Refundable Small Locker Rent Medium Locker Rent Large Locker Rent Locker breaking charges | c2: Rs. 5,000/- one time Rs. 6,000/- per annum Rs. 7,500/- per annum Rs. 9,000/- per annum At actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r41",
+   "page": 4,
+   "text": "Amount in PKR › 55,000,001 — 57,500,000 | 1st quarter or part thereof: 281,250 | subsequent quarters or part thereof: 140,625",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r11",
+     "page": 4,
+     "text": "Amount in PKR › 4,000,001 — 4,500,000 | 1st quarter or part thereof: 21,250 | subsequent quarters or part thereof: 10,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r57",
+     "page": 4,
+     "text": "Amount in PKR › 95,000,001 — 97,500,000 | 1st quarter or part thereof: 481,250 | subsequent quarters or part thereof: 240,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r7",
+     "page": 4,
+     "text": "Amount in PKR › 2,000,001 — 2,500,000 | 1st quarter or part thereof: 11,250 | subsequent quarters or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r49",
+     "page": 4,
+     "text": "Amount in PKR › 75,000,001 — 77,500,000 | 1st quarter or part thereof: 381,250 | subsequent quarters or part thereof: 190,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r3",
+     "page": 4,
+     "text": "Amount in PKR › 500,001 — 800,000 | 1st quarter or part thereof: 3,250 | subsequent quarters or part thereof: 1,625"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r41",
+     "page": 4,
+     "text": "Amount in PKR › 55,000,001 — 57,500,000 | 1st quarter or part thereof: 281,250 | subsequent quarters or part thereof: 140,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r40",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 52,500,001 — 55,000,000 | per quarter or part thereof: 483,750 | subsequent quarter or part thereof: 241,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r56",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 92,500,001 — 95,000,000 | per quarter or part thereof: 843,750 | subsequent quarter or part thereof: 421,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r40",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 52,500,001 — 55,000,000 | per quarter or part thereof: 483,750 | subsequent quarter or part thereof: 241,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r18",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,500,001 — 8,000,000 | per quarter or part thereof: 69,750 | subsequent quarter or part thereof: 34,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r10",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r14",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,500,001 — 6,000,000 | per quarter or part thereof: 51,750 | subsequent quarter or part thereof: 25,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r1",
+   "page": 13,
+   "text": "cases › Intercity Clearing | c2: Rs. 300/- (Flat) per instrument",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r0",
+     "page": 13,
+     "text": "cases › (xvi) — Cheque Stop Payment | c2: Rs. 300/- for one cheque Rs. 600/- more than one cheque"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r12",
+     "page": 13,
+     "text": "cases › (iii) — Instrument Cancellation charges | c2: Rs.375/- (Flat) per PO / CDR / DD"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r9",
+     "page": 15,
+     "text": "K - ADC Services › (xxvii) — Pay anyone | c2: Rs. 100/- per transaction"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r14",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r2",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c1: Free Free Free Free"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r13",
+     "page": 13,
+     "text": "cases › (iv) — Stop Payment charges: (a) Pay order / CDR (b) Demand Draft (Local) | c2: Rs.375/- (Flat) per instrument Rs.375/- per instrument Plus Courier charges"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r22",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 9,500,001 — 10,000,000 | per quarter or part thereof: 87,750 | subsequent quarter or part thereof: 43,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r22",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 9,500,001 — 10,000,000 | per quarter or part thereof: 87,750 | subsequent quarter or part thereof: 43,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r10",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r56",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 92,500,001 — 95,000,000 | per quarter or part thereof: 843,750 | subsequent quarter or part thereof: 421,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r14",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,500,001 — 6,000,000 | per quarter or part thereof: 51,750 | subsequent quarter or part thereof: 25,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r18",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,500,001 — 8,000,000 | per quarter or part thereof: 69,750 | subsequent quarter or part thereof: 34,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p19:t1:r3",
+   "page": 19,
+   "text": "average balance of Rs.200,000 or above**: › Duplicate Statement of Account | c1: Free",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p19:t1:r0",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Meezan Plus Accounts SMS Alert (all transactions) | c1: Free"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r1",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Annual Fee of Debit Cards: Meezan PayPak Debit Card Meezan VISA Silver Debit Card Meezan Master Classic Debit Card Meezan VISA– Gold Debit Card | c1: Free Free Free Free"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r2",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c1: Free Free Free Free"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r3",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Duplicate Statement of Account | c1: Free"
+    },
+    {
+     "id": "meezan_2027h1:p19:t0:r2",
+     "page": 19,
+     "text": "N – Meezan Plus Account › note | note: (iii) Following waivers can be availed by Meezan Plus account holders who maintain monthly average balance of Rs.200,000 or above**:"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r14",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p11:t0:r9",
+   "page": 11,
+   "text": "For SME/Commercial Customers: › 400 plus — 10,000 | fee pkr actual: 250,000 | fee pkr actual#4: 2,000,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p11:t0:r1",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 10 — 40 | fee pkr actual: 5,000 | fee pkr actual#4: 20,000"
+    },
+    {
+     "id": "meezan_2027h1:p11:t0:r3",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 40 — 200 | fee pkr actual: 20,000 | fee pkr actual#4: 100,000"
+    },
+    {
+     "id": "meezan_2027h1:p11:t0:r5",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 100 — 500 | fee pkr actual: 50,000 | fee pkr actual#4: 250,000"
+    },
+    {
+     "id": "meezan_2027h1:p11:t0:r9",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 400 plus — 10,000 | fee pkr actual: 250,000 | fee pkr actual#4: 2,000,000"
+    },
+    {
+     "id": "meezan_2027h1:p11:t0:r2",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 20 — 80 | fee pkr actual: 10,000 | fee pkr actual#4: 40,000"
+    },
+    {
+     "id": "meezan_2027h1:p11:t0:r10",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 400 plus — 10,000 plus | fee pkr actual#4: 2,500,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r19",
+   "page": 13,
+   "text": "cases › (i) — Wakalah Fee* | c2: 5% of first year annual contribution",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p14:t0:r3",
+     "page": 14,
+     "text": "K - ADC Services › Women First Card | issuance fee free: 500 | annual fee free: 3,500"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r17",
+     "page": 13,
+     "text": "cases › (a) (b) — Wakalah Fee* Takaful Charges | c2: 5% of the first-year annual contribution At Actual"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r7",
+     "page": 14,
+     "text": "K - ADC Services › Infinite Card | issuance fee free: 50,000 | annual fee free: 50,000"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r2",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r18",
+     "page": 13,
+     "text": "cases › (i) Meezan Kafalah › (ii) — Kafalah Multiplier | c2: 5% of the investment amount, divided by the"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r19",
+     "page": 13,
+     "text": "cases › (a) — Wakalah Fee* | c2: number of years of the selected plan Illustration: For an investment of PKR 1,000,000 under a 10-year plan, the fee will be PKR 5,000 (PKR 1,000,000 ÷ 10 × 5%)."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r58",
+   "page": 4,
+   "text": "Amount in PKR › 97,500,001 — 100,000,000 | 1st quarter or part thereof: 493,750 | subsequent quarters or part thereof: 246,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r26",
+     "page": 4,
+     "text": "Amount in PKR › 17,500,001 — 20,000,000 | 1st quarter or part thereof: 93,750 | subsequent quarters or part thereof: 46,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r8",
+     "page": 4,
+     "text": "Amount in PKR › 2,500,001 — 3,000,000 | 1st quarter or part thereof: 13,750 | subsequent quarters or part thereof: 6,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r58",
+     "page": 4,
+     "text": "Amount in PKR › 97,500,001 — 100,000,000 | 1st quarter or part thereof: 493,750 | subsequent quarters or part thereof: 246,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r42",
+     "page": 4,
+     "text": "Amount in PKR › 57,500,001 — 60,000,000 | 1st quarter or part thereof: 293,750 | subsequent quarters or part thereof: 146,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r12",
+     "page": 4,
+     "text": "Amount in PKR › 4,500,001 — 5,000,000 | 1st quarter or part thereof: 23,750 | subsequent quarters or part thereof: 11,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r22",
+     "page": 4,
+     "text": "Amount in PKR › 9,500,001 — 10,000,000 | 1st quarter or part thereof: 48,750 | subsequent quarters or part thereof: 24,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r54",
+   "page": 4,
+   "text": "Amount in PKR › 87,500,001 — 90,000,000 | 1st quarter or part thereof: 443,750 | subsequent quarters or part thereof: 221,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r46",
+     "page": 4,
+     "text": "Amount in PKR › 67,500,001 — 70,000,000 | 1st quarter or part thereof: 343,750 | subsequent quarters or part thereof: 171,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r20",
+     "page": 4,
+     "text": "Amount in PKR › 8,500,001 — 9,000,000 | 1st quarter or part thereof: 43,750 | subsequent quarters or part thereof: 21,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r54",
+     "page": 4,
+     "text": "Amount in PKR › 87,500,001 — 90,000,000 | 1st quarter or part thereof: 443,750 | subsequent quarters or part thereof: 221,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r38",
+     "page": 4,
+     "text": "Amount in PKR › 47,500,001 — 50,000,000 | 1st quarter or part thereof: 243,750 | subsequent quarters or part thereof: 121,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r12",
+     "page": 4,
+     "text": "Amount in PKR › 4,500,001 — 5,000,000 | 1st quarter or part thereof: 23,750 | subsequent quarters or part thereof: 11,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r8",
+     "page": 4,
+     "text": "Amount in PKR › 2,500,001 — 3,000,000 | 1st quarter or part thereof: 13,750 | subsequent quarters or part thereof: 6,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r13",
+   "page": 13,
+   "text": "cases › (i) — Drafts Drawn on HBL: (a) Up to Rs. 100,000 (b) Over Rs. 100,000 | c2: Rs.200/- (Flat) 0.1%, minimum Rs. 500/-",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r10",
+     "page": 13,
+     "text": "cases › (i) — Drafts Drawn on HBL: (a) Up to Rs. 100,000 (b) Over Rs. 100,000 | c2: Rs.200/- (Flat) 0.1%, minimum Rs. 500/-"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r5",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,000,001 — 1,500,000 | per quarter or part thereof: 11,250 | subsequent quarter or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r2",
+     "page": 13,
+     "text": "cases › (xviii) — Retrieval of Old Records: Up to 01-year-old Over 01 year & below 03 years old 03 years old and above | c2: Rs. 200/- per cheque / voucher Rs. 300/- per cheque / voucher Rs. 500/- per cheque / voucher"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r2",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 200,001 — 500,000 | per quarter or part thereof: 3,150 | subsequent quarter or part thereof: 1,575"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r12",
+     "page": 13,
+     "text": "cases › (iii) — Instrument Cancellation charges | c2: Rs.375/- (Flat) per PO / CDR / DD"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r29",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 25,000,001 — 27,500,000 | per quarter or part thereof: 210,000 | subsequent quarter or part thereof: 105,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r12",
+   "page": 4,
+   "text": "Amount in PKR › 4,500,001 — 5,000,000 | 1st quarter or part thereof: 23,750 | subsequent quarters or part thereof: 11,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r26",
+     "page": 4,
+     "text": "Amount in PKR › 17,500,001 — 20,000,000 | 1st quarter or part thereof: 93,750 | subsequent quarters or part thereof: 46,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r6",
+     "page": 4,
+     "text": "Amount in PKR › 1,500,001 — 2,000,000 | 1st quarter or part thereof: 8,750 | subsequent quarters or part thereof: 4,375"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r8",
+     "page": 4,
+     "text": "Amount in PKR › 2,500,001 — 3,000,000 | 1st quarter or part thereof: 13,750 | subsequent quarters or part thereof: 6,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r12",
+     "page": 4,
+     "text": "Amount in PKR › 4,500,001 — 5,000,000 | 1st quarter or part thereof: 23,750 | subsequent quarters or part thereof: 11,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r16",
+     "page": 4,
+     "text": "Amount in PKR › 6,500,001 — 7,000,000 | 1st quarter or part thereof: 33,750 | subsequent quarters or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r38",
+     "page": 4,
+     "text": "Amount in PKR › 47,500,001 — 50,000,000 | 1st quarter or part thereof: 243,750 | subsequent quarters or part thereof: 121,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r2",
+   "page": 13,
+   "text": "cases › (xv) — Duplicate Statement of Account | c2: Rs. 25/- per item",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r12",
+     "page": 13,
+     "text": "cases › (iii) — Instrument Cancellation charges | c2: Rs.375/- (Flat) per PO / CDR / DD"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r8",
+     "page": 13,
+     "text": "cases › (xxi) — Investor Portfolio Security (IPS) Account Holding Charges (to be recovered on semi-annual basis) | c2: 0.025% of average investment amount for the last six months Min Rs.1,500/- Max Rs.7,500/-"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r4",
+     "page": 13,
+     "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Multiple Credit Transfer - MT 102 | c2: Free*"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r3",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Duplicate Statement of Account | c1: Free"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r9",
+     "page": 15,
+     "text": "K - ADC Services › (xxvii) — Pay anyone | c2: Rs. 100/- per transaction"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r14",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r33",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 35,000,001 — 37,500,000 | per quarter or part thereof: 326,250 | subsequent quarter or part thereof: 163,125",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r15",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 6,000,001 — 6,500,000 | per quarter or part thereof: 56,250 | subsequent quarter or part thereof: 28,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r19",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 8,000,001 — 8,500,000 | per quarter or part thereof: 74,250 | subsequent quarter or part thereof: 37,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r11",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,000,001 — 4,500,000 | per quarter or part thereof: 38,250 | subsequent quarter or part thereof: 19,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r33",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 35,000,001 — 37,500,000 | per quarter or part thereof: 326,250 | subsequent quarter or part thereof: 163,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r29",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 25,000,001 — 27,500,000 | per quarter or part thereof: 236,250 | subsequent quarter or part thereof: 118,125"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r7",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,000,001 — 2,500,000 | per quarter or part thereof: 20,250 | subsequent quarter or part thereof: 10,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r55",
+   "page": 4,
+   "text": "Amount in PKR › 90,000,001 — 92,500,000 | 1st quarter or part thereof: 456,250 | subsequent quarters or part thereof: 228,125",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r5",
+     "page": 4,
+     "text": "Amount in PKR › 1,000,001 — 1,500,000 | 1st quarter or part thereof: 6,250 | subsequent quarters or part thereof: 3,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r39",
+     "page": 4,
+     "text": "Amount in PKR › 50,000,001 — 52,500,000 | 1st quarter or part thereof: 256,250 | subsequent quarters or part thereof: 128,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r55",
+     "page": 4,
+     "text": "Amount in PKR › 90,000,001 — 92,500,000 | 1st quarter or part thereof: 456,250 | subsequent quarters or part thereof: 228,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r13",
+     "page": 4,
+     "text": "Amount in PKR › 5,000,001 — 5,500,000 | 1st quarter or part thereof: 26,250 | subsequent quarters or part thereof: 13,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r9",
+     "page": 4,
+     "text": "Amount in PKR › 3,000,001 — 3,500,000 | 1st quarter or part thereof: 16,250 | subsequent quarters or part thereof: 8,125"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r21",
+     "page": 4,
+     "text": "Amount in PKR › 9,000,001 — 9,500,000 | 1st quarter or part thereof: 46,250 | subsequent quarters or part thereof: 23,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r10",
+   "page": 13,
+   "text": "cases › (xx) — Cash Management Transactions Banking Collection / Disbursement / Electronic Banking | c2: All charges for Cash Management Products (Collection & Payment) will be decided on a case- to-case basis through agreement between the customer and the bank.",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r7",
+     "page": 13,
+     "text": "cases › (xx) — Cash Management Transactions Banking Collection / Disbursement / Electronic Banking | c2: All charges for Cash Management Products (Collection & Payment) will be decided on a case- to-case basis through agreement between the customer and the bank."
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r15",
+     "page": 15,
+     "text": "K - ADC Services › (xxxii) — 1-Link ID - Biometric ATM transactions on 1-Link member banks | c2: Charges will be as per 1-Link instructions"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r8",
+     "page": 13,
+     "text": "cases › (xxi) — Investor Portfolio Security (IPS) Account Holding Charges (to be recovered on semi-annual basis) | c2: 0.025% of average investment amount for the last six months Min Rs.1,500/- Max Rs.7,500/-"
+    },
+    {
+     "id": "meezan_2027h1:p19:t1:r2",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c1: Free Free Free Free"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r8",
+     "page": 15,
+     "text": "K - ADC Services › (xxvi) — Bill Payment Service (Internet Banking, Mobile App & ATM) | c2: Beaconhouse School – Rs. 25/- per transaction"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r0",
+     "page": 13,
+     "text": "cases › (xvi) — Cheque Stop Payment | c2: Rs. 300/- for one cheque Rs. 600/- more than one cheque"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r36",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 42,500,001 — 45,000,000 | per quarter or part thereof: 393,750 | subsequent quarter or part thereof: 196,875",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r32",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 32,500,001 — 35,000,000 | per quarter or part thereof: 303,750 | subsequent quarter or part thereof: 151,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r10",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r36",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 42,500,001 — 45,000,000 | per quarter or part thereof: 393,750 | subsequent quarter or part thereof: 196,875"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r28",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 22,500,001 — 25,000,000 | per quarter or part thereof: 213,750 | subsequent quarter or part thereof: 106,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p13:t0:r8",
+   "page": 13,
+   "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Single Credit Transfer - MT 103 | c2: Free*",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r11",
+     "page": 13,
+     "text": "cases › (ii) — Pay order Issuance | c2: Free"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r6",
+     "page": 15,
+     "text": "K - ADC Services › (xxiv) — QR based cash withdrawal through ATM | c2: Rs. 20/- per session"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r0",
+     "page": 13,
+     "text": "cases › (xvi) — Cheque Stop Payment | c2: Rs. 300/- for one cheque Rs. 600/- more than one cheque"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r4",
+     "page": 15,
+     "text": "K - ADC Services › (xxii) — Interbank Fund Transfer Facility (IBFT) | c2: Free IBFT - up to Rs.25,000/- per month. For additional amount above Rs. 25,000 per month, 0.1% of the transaction amount or Rs. 200, whichever is lower"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r4",
+     "page": 13,
+     "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Multiple Credit Transfer - MT 102 | c2: Free*"
+    },
+    {
+     "id": "meezan_2027h1:p13:t0:r5",
+     "page": 13,
+     "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Single Credit Transfer - MT 103 | c2: Free*"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p21:t0:r2",
+   "page": 21,
+   "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p13:t0:r12",
+     "page": 13,
+     "text": "cases › (iii) — Instrument Cancellation charges | c2: Rs.375/- (Flat) per PO / CDR / DD"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r1",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (ii) — Processing Fee – Meezan Solar (Residential) | c2: Rs. 6,000/-"
+    },
+    {
+     "id": "meezan_2027h1:p15:t0:r14",
+     "page": 15,
+     "text": "K - ADC Services › (xxxi) — CZ-50 Charges (Meezan Digital Saving Account) | c2: At Actual"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r0",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (i) — Processing Fee – Consumer Ease | c2: Rs. 2,200/-"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r2",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r3",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iv) — Other Charges* | c2: At actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r51",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 80,000,001 — 82,500,000 | per quarter or part thereof: 731,250 | subsequent quarter or part thereof: 365,625",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r13",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,000,001 — 5,500,000 | per quarter or part thereof: 47,250 | subsequent quarter or part thereof: 23,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r17",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,000,001 — 7,500,000 | per quarter or part thereof: 65,250 | subsequent quarter or part thereof: 32,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r9",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,000,001 — 3,500,000 | per quarter or part thereof: 29,250 | subsequent quarter or part thereof: 14,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r5",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,000,001 — 1,500,000 | per quarter or part thereof: 11,250 | subsequent quarter or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r21",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 9,000,001 — 9,500,000 | per quarter or part thereof: 83,250 | subsequent quarter or part thereof: 41,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r51",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 80,000,001 — 82,500,000 | per quarter or part thereof: 731,250 | subsequent quarter or part thereof: 365,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r50",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 77,500,001 — 80,000,000 | per quarter or part thereof: 708,750 | subsequent quarter or part thereof: 354,375",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r54",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 87,500,001 — 90,000,000 | per quarter or part thereof: 798,750 | subsequent quarter or part thereof: 399,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r16",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 6,500,001 — 7,000,000 | per quarter or part thereof: 60,750 | subsequent quarter or part thereof: 30,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r8",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r50",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 77,500,001 — 80,000,000 | per quarter or part thereof: 708,750 | subsequent quarter or part thereof: 354,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r20",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 8,500,001 — 9,000,000 | per quarter or part thereof: 78,750 | subsequent quarter or part thereof: 39,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r52",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 82,500,001 — 85,000,000 | per quarter or part thereof: 670,000 | subsequent quarter or part thereof: 335,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r52",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 82,500,001 — 85,000,000 | per quarter or part thereof: 670,000 | subsequent quarter or part thereof: 335,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r53",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 85,000,001 — 87,500,000 | per quarter or part thereof: 690,000 | subsequent quarter or part thereof: 345,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r51",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 80,000,001 — 82,500,000 | per quarter or part thereof: 650,000 | subsequent quarter or part thereof: 325,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r20",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 8,500,001 — 9,000,000 | per quarter or part thereof: 70,000 | subsequent quarter or part thereof: 35,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r40",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 52,500,001 — 55,000,000 | per quarter or part thereof: 430,000 | subsequent quarter or part thereof: 215,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r13",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 5,000,001 — 5,500,000 | per quarter or part thereof: 42,000 | subsequent quarter or part thereof: 21,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r40",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 52,500,001 — 55,000,000 | per quarter or part thereof: 430,000 | subsequent quarter or part thereof: 215,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r39",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 50,000,001 — 52,500,000 | per quarter or part thereof: 410,000 | subsequent quarter or part thereof: 205,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r41",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 55,000,001 — 57,500,000 | per quarter or part thereof: 450,000 | subsequent quarter or part thereof: 225,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r39",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 50,000,001 — 52,500,000 | per quarter or part thereof: 461,250 | subsequent quarter or part thereof: 230,625",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r17",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,000,001 — 7,500,000 | per quarter or part thereof: 65,250 | subsequent quarter or part thereof: 32,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r47",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 70,000,001 — 72,500,000 | per quarter or part thereof: 641,250 | subsequent quarter or part thereof: 320,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r5",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,000,001 — 1,500,000 | per quarter or part thereof: 11,250 | subsequent quarter or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r9",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,000,001 — 3,500,000 | per quarter or part thereof: 29,250 | subsequent quarter or part thereof: 14,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r13",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,000,001 — 5,500,000 | per quarter or part thereof: 47,250 | subsequent quarter or part thereof: 23,625"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r39",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 50,000,001 — 52,500,000 | per quarter or part thereof: 461,250 | subsequent quarter or part thereof: 230,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r35",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 40,000,001 — 42,500,000 | per quarter or part thereof: 330,000 | subsequent quarter or part thereof: 165,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r10",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 3,500,001 — 4,000,000 | per quarter or part thereof: 30,000 | subsequent quarter or part thereof: 15,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r13",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 5,000,001 — 5,500,000 | per quarter or part thereof: 42,000 | subsequent quarter or part thereof: 21,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r35",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 40,000,001 — 42,500,000 | per quarter or part thereof: 330,000 | subsequent quarter or part thereof: 165,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r36",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 42,500,001 — 45,000,000 | per quarter or part thereof: 350,000 | subsequent quarter or part thereof: 175,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r7",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r9",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 3,000,001 — 3,500,000 | per quarter or part thereof: 26,000 | subsequent quarter or part thereof: 13,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r6",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,500,001 — 2,000,000 | per quarter or part thereof: 14,000 | subsequent quarter or part thereof: 7,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r3",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 500,001 — 800,000 | per quarter or part thereof: 5,200 | subsequent quarter or part thereof: 2,600"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r13",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 5,000,001 — 5,500,000 | per quarter or part thereof: 42,000 | subsequent quarter or part thereof: 21,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r8",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,500,001 — 3,000,000 | per quarter or part thereof: 22,000 | subsequent quarter or part thereof: 11,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p8:t0:r58",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 97,500,001 — 100,000,000 | per quarter or part thereof: 790,000 | subsequent quarter or part thereof: 395,000",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p8:t0:r11",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 4,000,001 — 4,500,000 | per quarter or part thereof: 34,000 | subsequent quarter or part thereof: 17,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r22",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 9,500,001 — 10,000,000 | per quarter or part thereof: 78,000 | subsequent quarter or part thereof: 39,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r58",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 97,500,001 — 100,000,000 | per quarter or part thereof: 790,000 | subsequent quarter or part thereof: 395,000"
+    },
+    {
+     "id": "meezan_2027h1:p8:t0:r9",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 3,000,001 — 3,500,000 | per quarter or part thereof: 26,000 | subsequent quarter or part thereof: 13,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p21:t0:r1",
+   "page": 21,
+   "text": "S - Meezan Consumer Ease › (ii) — Processing Fee – Meezan Solar (Residential) | c2: Rs. 6,000/-",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p21:t0:r2",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r15",
+     "page": 14,
+     "text": "K - ADC Services › (iv) — Meezan VISA Charge Card — Supplementary Card | issuance fee free: 6,000 | annual fee free: 6,000"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r3",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iv) — Other Charges* | c2: At actual"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r1",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (ii) — Processing Fee – Meezan Solar (Residential) | c2: Rs. 6,000/-"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r16",
+     "page": 14,
+     "text": "K - ADC Services › (iv) — Meezan VISA Charge Card — Replacement | issuance fee free: 6,000 | annual fee free: 6,000"
+    },
+    {
+     "id": "meezan_2027h1:p21:t0:r0",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (i) — Processing Fee – Consumer Ease | c2: Rs. 2,200/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p12:t0:r4",
+   "page": 12,
+   "text": "cases › Acc. Type | non premium free: Non- Premium | premium free: Premium | meezan plus not applicable: Meezan Plus",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p19:t0:r0",
+     "page": 19,
+     "text": "N – Meezan Plus Account › (i) — Meezan Plus Account – SMS Alert (ADC – Digital Alerts Only) | c2: Free"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r2",
+     "page": 12,
+     "text": "cases › Saving A/C / Remunerative Current A/C | non premium free: Rs.25 per leaf | premium free: Free | meezan plus not applicable: Free"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r6",
+     "page": 12,
+     "text": "cases › Saving A/C / Remunerative Current A/C | non premium free: Free | premium free: Rs.7 per leaf | meezan plus not applicable: Rs.7 per leaf"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r5",
+     "page": 12,
+     "text": "cases › Current A/C | non premium free: Rs.7 per leaf | premium free: Rs.7 per leaf | meezan plus not applicable: Not Applicable"
+    },
+    {
+     "id": "meezan_2027h1:p12:t0:r4",
+     "page": 12,
+     "text": "cases › Acc. Type | non premium free: Non- Premium | premium free: Premium | meezan plus not applicable: Meezan Plus"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r8",
+     "page": 14,
+     "text": "K - ADC Services › Premium Infinite Metal Card | issuance fee free: 100,000 | annual fee free: 100,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p7:t0:r34",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 37,500,001 — 40,000,000 | per quarter or part thereof: 348,750 | subsequent quarter or part thereof: 174,375",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p7:t0:r34",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 37,500,001 — 40,000,000 | per quarter or part thereof: 348,750 | subsequent quarter or part thereof: 174,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r16",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 6,500,001 — 7,000,000 | per quarter or part thereof: 60,750 | subsequent quarter or part thereof: 30,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r20",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 8,500,001 — 9,000,000 | per quarter or part thereof: 78,750 | subsequent quarter or part thereof: 39,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r8",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375"
+    },
+    {
+     "id": "meezan_2027h1:p7:t0:r38",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 47,500,001 — 50,000,000 | per quarter or part thereof: 438,750 | subsequent quarter or part thereof: 219,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p14:t0:r11",
+   "page": 14,
+   "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — FCY Debit Card | issuance fee: USD 15 | annual fee: USD 15",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p14:t0:r10",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Titanium Card | issuance fee free: 5,000 | annual fee free: 5,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r11",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — World Card | issuance fee free: 30,000 | annual fee free: 30,000"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r12",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — FCY Debit Card | issuance fee free: USD 15 | annual fee free: USD 15"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r5",
+     "page": 14,
+     "text": "K - ADC Services › Gold Card | issuance fee free: 4,500 | annual fee free: 4,500"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r9",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Classic Card | issuance fee free: 3,500 | annual fee free: 3,500"
+    },
+    {
+     "id": "meezan_2027h1:p14:t0:r13",
+     "page": 14,
+     "text": "K - ADC Services › (iii) — Meezan PayPak Debit Card | issuance fee free: 2,500 | annual fee free: 2,500"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "meezan_2026h2:p4:t0:r24",
+   "page": 4,
+   "text": "Amount in PKR › 12,500,001 — 15,000,000 | 1st quarter or part thereof: 68,750 | subsequent quarters or part thereof: 34,375",
+   "candidates": [
+    {
+     "id": "meezan_2027h1:p4:t0:r24",
+     "page": 4,
+     "text": "Amount in PKR › 12,500,001 — 15,000,000 | 1st quarter or part thereof: 68,750 | subsequent quarters or part thereof: 34,375"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r10",
+     "page": 4,
+     "text": "Amount in PKR › 3,500,001 — 4,000,000 | 1st quarter or part thereof: 18,750 | subsequent quarters or part thereof: 9,375"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r14",
+     "page": 4,
+     "text": "Amount in PKR › 5,500,001 — 6,000,000 | 1st quarter or part thereof: 28,750 | subsequent quarters or part thereof: 14,375"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r12",
+     "page": 4,
+     "text": "Amount in PKR › 4,500,001 — 5,000,000 | 1st quarter or part thereof: 23,750 | subsequent quarters or part thereof: 11,875"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r6",
+     "page": 4,
+     "text": "Amount in PKR › 1,500,001 — 2,000,000 | 1st quarter or part thereof: 8,750 | subsequent quarters or part thereof: 4,375"
+    },
+    {
+     "id": "meezan_2027h1:p4:t0:r18",
+     "page": 4,
+     "text": "Amount in PKR › 7,500,001 — 8,000,000 | 1st quarter or part thereof: 38,750 | subsequent quarters or part thereof: 19,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r25",
+   "page": 4,
+   "text": "Amount in PKR › 15,000,001 — 17,500,000 | 1st quarter or part thereof: 81,250 | subsequent quarters or part thereof: 40,625",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r7",
+     "page": 4,
+     "text": "Amount in PKR › 2,000,001 — 2,500,000 | 1st quarter or part thereof: 11,250 | subsequent quarters or part thereof: 5,625"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r3",
+     "page": 4,
+     "text": "Amount in PKR › 500,001 — 800,000 | 1st quarter or part thereof: 3,250 | subsequent quarters or part thereof: 1,625"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r19",
+     "page": 4,
+     "text": "Amount in PKR › 8,000,001 — 8,500,000 | 1st quarter or part thereof: 41,250 | subsequent quarters or part thereof: 20,625"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r11",
+     "page": 4,
+     "text": "Amount in PKR › 4,000,001 — 4,500,000 | 1st quarter or part thereof: 21,250 | subsequent quarters or part thereof: 10,625"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r15",
+     "page": 4,
+     "text": "Amount in PKR › 6,000,001 — 6,500,000 | 1st quarter or part thereof: 31,250 | subsequent quarters or part thereof: 15,625"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r25",
+     "page": 4,
+     "text": "Amount in PKR › 15,000,001 — 17,500,000 | 1st quarter or part thereof: 81,250 | subsequent quarters or part thereof: 40,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p7:t0:r8",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r10",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r16",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 6,500,001 — 7,000,000 | per quarter or part thereof: 60,750 | subsequent quarter or part thereof: 30,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r8",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r30",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 27,500,001 — 30,000,000 | per quarter or part thereof: 258,750 | subsequent quarter or part thereof: 129,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p11:t0:r7",
+   "page": 11,
+   "text": "For SME/Commercial Customers: › 300 — 3,000 | fee pkr actual: 150,000 | fee pkr actual#4: 1,000,000",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p11:t0:r6",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 150 — 1,000 | fee pkr actual: 75,000 | fee pkr actual#4: 500,000"
+    },
+    {
+     "id": "meezan_2026h2:p11:t0:r5",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 100 — 500 | fee pkr actual: 50,000 | fee pkr actual#4: 250,000"
+    },
+    {
+     "id": "meezan_2026h2:p11:t0:r4",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 50 — 300 | fee pkr actual: 25,000 | fee pkr actual#4: 150,000"
+    },
+    {
+     "id": "meezan_2026h2:p11:t0:r2",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 20 — 80 | fee pkr actual: 10,000 | fee pkr actual#4: 40,000"
+    },
+    {
+     "id": "meezan_2026h2:p11:t0:r7",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 300 — 3,000 | fee pkr actual: 150,000 | fee pkr actual#4: 1,000,000"
+    },
+    {
+     "id": "meezan_2026h2:p11:t0:r8",
+     "page": 11,
+     "text": "For SME/Commercial Customers: › 400 — 5,000 | fee pkr actual: 200,000 | fee pkr actual#4: 1,500,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p8:t0:r21",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 9,000,001 — 9,500,000 | per quarter or part thereof: 74,000 | subsequent quarter or part thereof: 37,000",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p8:t0:r21",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 9,000,001 — 9,500,000 | per quarter or part thereof: 74,000 | subsequent quarter or part thereof: 37,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r20",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 8,500,001 — 9,000,000 | per quarter or part thereof: 70,000 | subsequent quarter or part thereof: 35,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r34",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 37,500,001 — 40,000,000 | per quarter or part thereof: 310,000 | subsequent quarter or part thereof: 155,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 4,000,001 — 4,500,000 | per quarter or part thereof: 34,000 | subsequent quarter or part thereof: 17,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r33",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 35,000,001 — 37,500,000 | per quarter or part thereof: 290,000 | subsequent quarter or part thereof: 145,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p21:t0:r0",
+   "page": 21,
+   "text": "S - Meezan Consumer Ease › (i) — Processing Fee – Consumer Ease | c2: Rs. 2,200/-",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p21:t0:r3",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iv) — Other Charges* | c2: At actual"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r2",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Gold Card | issuance fee: 4,500 | annual fee: 4,500"
+    },
+    {
+     "id": "meezan_2026h2:p21:t0:r1",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (ii) — Processing Fee – Meezan Solar (Residential) | c2: Rs. 6,000/-"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r1",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Classic Card | issuance fee: 3,500 | annual fee: 3,500"
+    },
+    {
+     "id": "meezan_2026h2:p21:t0:r2",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (iii) — Documentation Charges | c2: At actual"
+    },
+    {
+     "id": "meezan_2026h2:p21:t0:r0",
+     "page": 21,
+     "text": "S - Meezan Consumer Ease › (i) — Processing Fee – Consumer Ease | c2: Rs. 2,200/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r51",
+   "page": 4,
+   "text": "Amount in PKR › 80,000,001 — 82,500,000 | 1st quarter or part thereof: 406,250 | subsequent quarters or part thereof: 203,125",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r35",
+     "page": 4,
+     "text": "Amount in PKR › 40,000,001 — 42,500,000 | 1st quarter or part thereof: 206,250 | subsequent quarters or part thereof: 103,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r9",
+     "page": 4,
+     "text": "Amount in PKR › 3,000,001 — 3,500,000 | 1st quarter or part thereof: 16,250 | subsequent quarters or part thereof: 8,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r51",
+     "page": 4,
+     "text": "Amount in PKR › 80,000,001 — 82,500,000 | 1st quarter or part thereof: 406,250 | subsequent quarters or part thereof: 203,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r21",
+     "page": 4,
+     "text": "Amount in PKR › 9,000,001 — 9,500,000 | 1st quarter or part thereof: 46,250 | subsequent quarters or part thereof: 23,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r5",
+     "page": 4,
+     "text": "Amount in PKR › 1,000,001 — 1,500,000 | 1st quarter or part thereof: 6,250 | subsequent quarters or part thereof: 3,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r13",
+     "page": 4,
+     "text": "Amount in PKR › 5,000,001 — 5,500,000 | 1st quarter or part thereof: 26,250 | subsequent quarters or part thereof: 13,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p19:t0:r2",
+   "page": 19,
+   "text": "N – Meezan Plus Account › note | note: (iii) Following waivers can be availed by Meezan Plus account holders who maintain monthly average balance of Rs.200,000 or above**:",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p17:t0:r5",
+     "page": 17,
+     "text": "account-holders) who maintain any of the following quarterly average balance. › Checking Accounts, Term Deposit Certificates & Islamic Naya Pakistan Certificates — Not Applicable | criteria for individual sole proprietors#4: Not Applicable | criteria for partnership entities#7: Equivalent to PKR 10 Million or more"
+    },
+    {
+     "id": "meezan_2026h2:p19:t0:r2",
+     "page": 19,
+     "text": "N – Meezan Plus Account › note | note: (iii) Following waivers can be availed by Meezan Plus account holders who maintain monthly average balance of Rs.200,000 or above**:"
+    },
+    {
+     "id": "meezan_2026h2:p19:t1:r0",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Meezan Plus Accounts SMS Alert (all transactions) | c1: Free"
+    },
+    {
+     "id": "meezan_2026h2:p17:t0:r3",
+     "page": 17,
+     "text": "account-holders) who maintain any of the following quarterly average balance. › Checking Accounts (Including Kafalah) — Equivalent to PKR 3 Million or more | criteria for individual sole proprietors#4: Equivalent to PKR 10 Million or more | criteria for partnership entities#7: Equivalent to PKR 3 Million or more | criteria for roshan digital customers#10: Customers with gross salary of PKR 750,000 or more, being credited in Meezan Payroll Partner (MPP) Accounts are eligible for Premium Banking irrespective of Deposit Balance."
+    },
+    {
+     "id": "meezan_2026h2:p17:t0:r4",
+     "page": 17,
+     "text": "account-holders) who maintain any of the following quarterly average balance. › Checking Accounts & Term Deposit Certificates — Equivalent to PKR 5 Million or more | criteria for individual sole proprietors#4: Equivalent to PKR 10 Million or more | criteria for partnership entities#7: Equivalent to PKR 5 Million or more"
+    },
+    {
+     "id": "meezan_2026h2:p19:t1:r3",
+     "page": 19,
+     "text": "average balance of Rs.200,000 or above**: › Duplicate Statement of Account | c1: Free"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p15:t0:r13",
+   "page": 15,
+   "text": "K - ADC Services › (xxx) — E-Commerce Acquiring: Merchant Discount Charges One Time Merchant on-boarding fee Annual Charges | c2: Up to 3% (Negotiable) Up to Rs. 50,000 (Negotiable) Up to Rs. 30,000 (Negotiable)",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p14:t0:r4",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Infinite Card | issuance fee: Rs. 45,000 | annual fee: Rs. 45,000"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r4",
+     "page": 13,
+     "text": "cases › (xvii) — LOCKERS: Key Deposit – Refundable Small Locker Rent Medium Locker Rent Large Locker Rent Locker breaking charges | c2: Rs. 5,000/- one time Rs. 6,000/- per annum Rs. 7,500/- per annum Rs. 9,000/- per annum At actual"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r9",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Titanium Card | issuance fee: 5,000 | annual fee: 5,000"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r3",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Platinum Card | issuance fee: 10,000 | annual fee: 10,000"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r8",
+     "page": 14,
+     "text": "K - ADC Services › (ii) — Meezan MasterCard Debit Card — Classic Card | issuance fee: 3,500 | annual fee: 3,500"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r5",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Women First Card | issuance fee: 500 | annual fee: 3,500"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p7:t0:r51",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 80,000,001 — 82,500,000 | per quarter or part thereof: 731,250 | subsequent quarter or part thereof: 365,625",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p7:t0:r13",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 5,000,001 — 5,500,000 | per quarter or part thereof: 47,250 | subsequent quarter or part thereof: 23,625"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r9",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 3,000,001 — 3,500,000 | per quarter or part thereof: 29,250 | subsequent quarter or part thereof: 14,625"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r51",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 80,000,001 — 82,500,000 | per quarter or part thereof: 731,250 | subsequent quarter or part thereof: 365,625"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r21",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 9,000,001 — 9,500,000 | per quarter or part thereof: 83,250 | subsequent quarter or part thereof: 41,625"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r17",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,000,001 — 7,500,000 | per quarter or part thereof: 65,250 | subsequent quarter or part thereof: 32,625"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r5",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,000,001 — 1,500,000 | per quarter or part thereof: 11,250 | subsequent quarter or part thereof: 5,625"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p7:t0:r30",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 27,500,001 — 30,000,000 | per quarter or part thereof: 258,750 | subsequent quarter or part thereof: 129,375",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p7:t0:r16",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 6,500,001 — 7,000,000 | per quarter or part thereof: 60,750 | subsequent quarter or part thereof: 30,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r42",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 57,500,001 — 60,000,000 | per quarter or part thereof: 528,750 | subsequent quarter or part thereof: 264,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r38",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 47,500,001 — 50,000,000 | per quarter or part thereof: 438,750 | subsequent quarter or part thereof: 219,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r8",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r30",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 27,500,001 — 30,000,000 | per quarter or part thereof: 258,750 | subsequent quarter or part thereof: 129,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r12",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p8:t0:r7",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p8:t0:r3",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 500,001 — 800,000 | per quarter or part thereof: 5,200 | subsequent quarter or part thereof: 2,600"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r8",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,500,001 — 3,000,000 | per quarter or part thereof: 22,000 | subsequent quarter or part thereof: 11,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r6",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,500,001 — 2,000,000 | per quarter or part thereof: 14,000 | subsequent quarter or part thereof: 7,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r13",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 5,000,001 — 5,500,000 | per quarter or part thereof: 42,000 | subsequent quarter or part thereof: 21,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r9",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 3,000,001 — 3,500,000 | per quarter or part thereof: 26,000 | subsequent quarter or part thereof: 13,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r22",
+   "page": 4,
+   "text": "Amount in PKR › 9,500,001 — 10,000,000 | 1st quarter or part thereof: 48,750 | subsequent quarters or part thereof: 24,375",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r22",
+     "page": 4,
+     "text": "Amount in PKR › 9,500,001 — 10,000,000 | 1st quarter or part thereof: 48,750 | subsequent quarters or part thereof: 24,375"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r36",
+     "page": 4,
+     "text": "Amount in PKR › 42,500,001 — 45,000,000 | 1st quarter or part thereof: 218,750 | subsequent quarters or part thereof: 109,375"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r14",
+     "page": 4,
+     "text": "Amount in PKR › 5,500,001 — 6,000,000 | 1st quarter or part thereof: 28,750 | subsequent quarters or part thereof: 14,375"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r10",
+     "page": 4,
+     "text": "Amount in PKR › 3,500,001 — 4,000,000 | 1st quarter or part thereof: 18,750 | subsequent quarters or part thereof: 9,375"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r6",
+     "page": 4,
+     "text": "Amount in PKR › 1,500,001 — 2,000,000 | 1st quarter or part thereof: 8,750 | subsequent quarters or part thereof: 4,375"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r56",
+     "page": 4,
+     "text": "Amount in PKR › 92,500,001 — 95,000,000 | 1st quarter or part thereof: 468,750 | subsequent quarters or part thereof: 234,375"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r46",
+   "page": 4,
+   "text": "Amount in PKR › 67,500,001 — 70,000,000 | 1st quarter or part thereof: 343,750 | subsequent quarters or part thereof: 171,875",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r50",
+     "page": 4,
+     "text": "Amount in PKR › 77,500,001 — 80,000,000 | 1st quarter or part thereof: 393,750 | subsequent quarters or part thereof: 196,875"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r8",
+     "page": 4,
+     "text": "Amount in PKR › 2,500,001 — 3,000,000 | 1st quarter or part thereof: 13,750 | subsequent quarters or part thereof: 6,875"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r54",
+     "page": 4,
+     "text": "Amount in PKR › 87,500,001 — 90,000,000 | 1st quarter or part thereof: 443,750 | subsequent quarters or part thereof: 221,875"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r38",
+     "page": 4,
+     "text": "Amount in PKR › 47,500,001 — 50,000,000 | 1st quarter or part thereof: 243,750 | subsequent quarters or part thereof: 121,875"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r46",
+     "page": 4,
+     "text": "Amount in PKR › 67,500,001 — 70,000,000 | 1st quarter or part thereof: 343,750 | subsequent quarters or part thereof: 171,875"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r16",
+     "page": 4,
+     "text": "Amount in PKR › 6,500,001 — 7,000,000 | 1st quarter or part thereof: 33,750 | subsequent quarters or part thereof: 16,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p8:t0:r25",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 15,000,001 — 17,500,000 | per quarter or part thereof: 130,000 | subsequent quarter or part thereof: 65,000",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p8:t0:r10",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 3,500,001 — 4,000,000 | per quarter or part thereof: 30,000 | subsequent quarter or part thereof: 15,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r25",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 15,000,001 — 17,500,000 | per quarter or part thereof: 130,000 | subsequent quarter or part thereof: 65,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r24",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 12,500,001 — 15,000,000 | per quarter or part thereof: 110,000 | subsequent quarter or part thereof: 55,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r11",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 4,000,001 — 4,500,000 | per quarter or part thereof: 34,000 | subsequent quarter or part thereof: 17,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p8:t0:r55",
+   "page": 8,
+   "text": "B - Inland Letter of Credit › From To › 90,000,001 — 92,500,000 | per quarter or part thereof: 730,000 | subsequent quarter or part thereof: 365,000",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p8:t0:r7",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 2,000,001 — 2,500,000 | per quarter or part thereof: 18,000 | subsequent quarter or part thereof: 9,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r20",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 8,500,001 — 9,000,000 | per quarter or part thereof: 70,000 | subsequent quarter or part thereof: 35,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r35",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 40,000,001 — 42,500,000 | per quarter or part thereof: 330,000 | subsequent quarter or part thereof: 165,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r55",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 90,000,001 — 92,500,000 | per quarter or part thereof: 730,000 | subsequent quarter or part thereof: 365,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r56",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 92,500,001 — 95,000,000 | per quarter or part thereof: 750,000 | subsequent quarter or part thereof: 375,000"
+    },
+    {
+     "id": "meezan_2026h2:p8:t0:r5",
+     "page": 8,
+     "text": "B - Inland Letter of Credit › From To › 1,000,001 — 1,500,000 | per quarter or part thereof: 10,000 | subsequent quarter or part thereof: 5,000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p7:t0:r6",
+   "page": 7,
+   "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p7:t0:r8",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 2,500,001 — 3,000,000 | per quarter or part thereof: 24,750 | subsequent quarter or part thereof: 12,375"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r48",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 72,500,001 — 75,000,000 | per quarter or part thereof: 663,750 | subsequent quarter or part thereof: 331,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r18",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 7,500,001 — 8,000,000 | per quarter or part thereof: 69,750 | subsequent quarter or part thereof: 34,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r6",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r28",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 22,500,001 — 25,000,000 | per quarter or part thereof: 213,750 | subsequent quarter or part thereof: 106,875"
+    },
+    {
+     "id": "meezan_2026h2:p7:t0:r24",
+     "page": 7,
+     "text": "B - Inland Letter of Credit › 12,500,001 — 15,000,000 | per quarter or part thereof: 123,750 | subsequent quarter or part thereof: 61,875"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r23",
+   "page": 4,
+   "text": "Amount in PKR › 10,000,001 — 12,500,000 | 1st quarter or part thereof: 56,250 | subsequent quarters or part thereof: 28,125",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r5",
+     "page": 4,
+     "text": "Amount in PKR › 1,000,001 — 1,500,000 | 1st quarter or part thereof: 6,250 | subsequent quarters or part thereof: 3,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r17",
+     "page": 4,
+     "text": "Amount in PKR › 7,000,001 — 7,500,000 | 1st quarter or part thereof: 36,250 | subsequent quarters or part thereof: 18,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r23",
+     "page": 4,
+     "text": "Amount in PKR › 10,000,001 — 12,500,000 | 1st quarter or part thereof: 56,250 | subsequent quarters or part thereof: 28,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r9",
+     "page": 4,
+     "text": "Amount in PKR › 3,000,001 — 3,500,000 | 1st quarter or part thereof: 16,250 | subsequent quarters or part thereof: 8,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r13",
+     "page": 4,
+     "text": "Amount in PKR › 5,000,001 — 5,500,000 | 1st quarter or part thereof: 26,250 | subsequent quarters or part thereof: 13,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r27",
+     "page": 4,
+     "text": "Amount in PKR › 20,000,001 — 22,500,000 | 1st quarter or part thereof: 106,250 | subsequent quarters or part thereof: 53,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p4:t0:r27",
+   "page": 4,
+   "text": "Amount in PKR › 20,000,001 — 22,500,000 | 1st quarter or part thereof: 106,250 | subsequent quarters or part thereof: 53,125",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p4:t0:r13",
+     "page": 4,
+     "text": "Amount in PKR › 5,000,001 — 5,500,000 | 1st quarter or part thereof: 26,250 | subsequent quarters or part thereof: 13,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r9",
+     "page": 4,
+     "text": "Amount in PKR › 3,000,001 — 3,500,000 | 1st quarter or part thereof: 16,250 | subsequent quarters or part thereof: 8,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r27",
+     "page": 4,
+     "text": "Amount in PKR › 20,000,001 — 22,500,000 | 1st quarter or part thereof: 106,250 | subsequent quarters or part thereof: 53,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r23",
+     "page": 4,
+     "text": "Amount in PKR › 10,000,001 — 12,500,000 | 1st quarter or part thereof: 56,250 | subsequent quarters or part thereof: 28,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r17",
+     "page": 4,
+     "text": "Amount in PKR › 7,000,001 — 7,500,000 | 1st quarter or part thereof: 36,250 | subsequent quarters or part thereof: 18,125"
+    },
+    {
+     "id": "meezan_2026h2:p4:t0:r5",
+     "page": 4,
+     "text": "Amount in PKR › 1,000,001 — 1,500,000 | 1st quarter or part thereof: 6,250 | subsequent quarters or part thereof: 3,125"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p13:t0:r14",
+   "page": 13,
+   "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p13:t0:r1",
+     "page": 13,
+     "text": "cases › Intercity Clearing | c2: Rs. 300/- (Flat) per instrument"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r14",
+     "page": 13,
+     "text": "cases › (ii) — Pay order Issuance | c2: Free"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r15",
+     "page": 13,
+     "text": "cases › (iii) — Instrument Cancellation charges | c2: Rs.375/- (Flat) per PO / CDR / DD"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r17",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r16",
+     "page": 13,
+     "text": "cases › (iv) — Stop Payment charges: (a) Pay order / CDR (b) Demand Draft (Local) | c2: Rs.375/- (Flat) per instrument Rs.375/- per instrument Plus Courier charges"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r2",
+     "page": 13,
+     "text": "cases › (xv) — Duplicate Statement of Account | c2: Rs. 25/- per item"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "meezan_2027h1:p15:t0:r6",
+   "page": 15,
+   "text": "K - ADC Services › (xxiv) — QR based cash withdrawal through ATM | c2: Rs. 20/- per session",
+   "candidates": [
+    {
+     "id": "meezan_2026h2:p13:t0:r8",
+     "page": 13,
+     "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Single Credit Transfer - MT 103 | c2: Free*"
+    },
+    {
+     "id": "meezan_2026h2:p14:t0:r1",
+     "page": 14,
+     "text": "K - ADC Services › (i) — Meezan VISA Debit Card — Classic Card | issuance fee: 3,500 | annual fee: 3,500"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r3",
+     "page": 13,
+     "text": "cases › (xvi) — Cheque Stop Payment | c2: Rs. 300/- for one cheque Rs. 600/- more than one cheque"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r2",
+     "page": 13,
+     "text": "cases › (xv) — Duplicate Statement of Account | c2: Rs. 25/- per item"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r17",
+     "page": 13,
+     "text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
+    },
+    {
+     "id": "meezan_2026h2:p13:t0:r7",
+     "page": 13,
+     "text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Multiple Credit Transfer - MT 102 | c2: Free*"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  }
+ ]
+}
