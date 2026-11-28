@@ -29,7 +29,8 @@ ALIGN_DIR = GOLD / "alignments"
 CHANGE_DIR = GOLD / "changes"
 ALIGN_LABELS = {"m": "matched", "r": "removed", "a": "added", "s": "split", "g": "merged"}
 OPS = ["cell_edit", "row_add", "row_remove", "row_rename", "row_move", "row_split", "row_merge",
-       "col_add", "col_remove", "col_rename", "col_split", "footnote_change"]
+       "col_add", "col_remove", "col_rename", "col_split", "footnote_change",
+       "header_change", "table_add", "table_remove"]
 
 
 def _pair(pid: str) -> dict:

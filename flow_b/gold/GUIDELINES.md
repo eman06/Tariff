@@ -41,22 +41,30 @@ Each change has `operation`, `impact`, optional `secondary`, `column`, `old`, `n
 
 ### Operation
 `cell_edit` · `row_add` · `row_remove` · `row_rename` · `row_move` · `row_split` · `row_merge` · `col_add` ·
-`col_remove` · `col_rename` · `col_split` · `footnote_change`.
+`col_remove` · `col_rename` · `col_split` · `footnote_change` · `header_change` · `table_add` · `table_remove`.
+`header_change` = a column header or the unit stated in a header changed (e.g. "Charges (Rs.)" → "Charges (Rs., excl. FED)").
+`table_add` / `table_remove` = a whole table appeared or disappeared; one change for the table, nothing per row.
 A row that is matched and whose charge changed gets one `cell_edit` per changed column.
 
 ### Impact (one main label; add `secondary` only when a second effect is clearly present)
 | | meaning | real examples |
 |---|---|---|
 | **N** | no change in meaning: formatting, "Rs." ↔ "PKR", "/-", reordering, synonyms, renumbering | "Rs. 1,000/-" → "PKR 1,000" |
-| **V** | the amount, rate, minimum or maximum changed (the customer pays a different number) | "Rs. 500" → "Rs. 750"; "Rs. 500 (flat)" → "Free" |
-| **C** | a condition changed: when / under which circumstances it applies (waivers, thresholds, time limits, "whichever is higher" ↔ "lower") | "waived for balance ≥ Rs 100k" added |
-| **A** | applicability changed: who or what it applies to (customer group, account, product, card type), including a charge row for a new group or a whole new service, and a removed one | biometric ATM withdrawal: a new row for **non-cardholders** → `row_add`, **A** |
-| **S** | scope or basis changed: period, unit, calculation base, currency, what one charge covers | Kafalah fee "5% of initial investment" → "5% … divided by the number of years" → **S** |
+| **V** | the amount or rate changed, or the number in an existing minimum / maximum changed (the customer pays a different number) | "Rs. 500" → "Rs. 750"; "Rs. 500 (flat)" → "Free" |
+| **C** | a condition changed: when / under which circumstances it applies (waivers, thresholds, time limits, eligibility tests, a minimum / maximum added or removed, "whichever is higher" ↔ "lower") | "waived for balance ≥ Rs 100k" added |
+| **A** | applicability changed: who or what it applies to (customer group, account, product, card type, channel such as branch / internet / mobile), including a charge row for a new group or a whole new service, and a removed one | biometric ATM withdrawal: a new row for **non-cardholders** → `row_add`, **A** |
+| **S** | scope or basis changed: period, unit, calculation base, currency, tax inclusion (e.g. "inclusive of FED" ↔ "exclusive of FED"), what one charge covers | Kafalah fee "5% of initial investment" → "5% … divided by the number of years" → **S** |
 
 Period changes: compare the yearly cost. "Rs 2,800 per annum" → "Rs 250 per month" is 2,800 → 3,000 a year:
 main **V** (+7.1 %), secondary **S**. If the yearly cost is the same, the label is **S** only.
 
-Ties: V beats S beats C beats A beats N when choosing the *main* label for one cell; put the other in `secondary`.
+Minimum / maximum: "min Rs 500" → "min Rs 600" is **V**; "Rs 500" → "Rs 500, min Rs 200" (a minimum added) is **C**.
+
+Eligibility vs applicability: a new customer group, account type or channel that gets its own charge row is **A**;
+a qualifying test on the same row ("salary account holders only", "balance ≥ Rs 100k") is **C**.
+
+Ties: V beats S beats C beats A beats N when choosing the *main* label for one cell; put the other in `secondary`. Scoring uses the main label.
+The proposal (Table 19) writes the SMS case as "S + V"; under this rule it is main **V**, secondary **S**.
 
 ### What counts as one change
 - One changed cell = one change. One added/removed row = one change (not one per cell).
@@ -75,4 +83,6 @@ Ties: V beats S beats C beats A beats N when choosing the *main* label for one c
 At least 300 gold row pairs over the pairs, and at least 150 gold changes. Spread the sample over all pairs.
 
 ## Changes to this guideline
-(none yet)
+- 2026-11-29, before labelling (1 Meezan alignment item existed; no change labels): aligned with proposal §13.6 Table 20.
+  Min/max split between V and C; eligibility under C vs A; tax inclusion under S; channel under A;
+  added `header_change`, `table_add`, `table_remove`; stated that the main label is the one scored.
