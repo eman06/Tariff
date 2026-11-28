@@ -27,6 +27,10 @@ export async function post<T>(path: string, body: unknown): Promise<T> {
   return (await check(await fetch(`${API}${path}`, { method: "POST", headers: headers({ "Content-Type": "application/json" }), body: JSON.stringify(body) }))).json();
 }
 
+export async function del<T>(path: string): Promise<T> {
+  return (await check(await fetch(`${API}${path}`, { method: "DELETE", headers: headers() }))).json();
+}
+
 export async function upload<T>(path: string, form: FormData): Promise<T> {
   return (await check(await fetch(`${API}${path}`, { method: "POST", headers: headers(), body: form }))).json();
 }
