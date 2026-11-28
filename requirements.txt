@@ -2,3 +2,7 @@ pymupdf>=1.26
 docling>=2.30
 pydantic>=2.7
 pytest>=8
+scipy>=1.11
+rapidfuzz>=3.6
+numpy>=1.26
+sentence-transformers>=3.0   # optional: flow_b falls back to char 3-gram TF-IDF without it
