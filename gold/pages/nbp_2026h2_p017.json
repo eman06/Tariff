@@ -4,380 +4,169 @@
  "split": "dev",
  "prefilled_from": "docling",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page; scanned bilingual. English table transcribed (numbering merged, rule 6); Urdu table not transcribed (X3).",
  "tables": [
   {
    "rows": [
     [
-     "",
-     "",
-     "",
-     "",
-     "14"
-    ],
-    [
-     "351 /5}ATMs NBP",
-     "",
-     "",
-     "Ee Spee ofibaddend [Tal Tekwmti l",
-     "14.1"
-    ],
-    [
-     "4.671-5ATMsNBP",
-     "",
-     "",
-     "",
-     "14.2"
-    ],
-    [
-     "(NBP ATMs) 5/-",
-     "",
-     "",
-     "心",
-     "14.3"
-    ],
-    [
-     "#4.67/-",
-     "",
-     "",
-     "552",
-     "14.4"
-    ],
-    [
-     "(FED)",
-     "",
-     "",
-     "363515",
-     "14.5"
-    ],
-    [
-     "J",
-     "Ey ALY",
-     "le | ACgdphd",
-     "a pei",
-     ""
-    ],
-    [
-     "1000/-",
-     "2000/-",
-     "760/-",
-     "2 Co Gy i sari SEE hem RE",
-     "1"
-    ],
-    [
-     "1250/-",
-     "2500/-",
-     "600/-",
-     "RTA) Elk di iili of SEE i he 3 RTO",
-     "2"
-    ],
-    [
-     "1750/-",
-     "3500/-",
-     "600/-",
-     "A BEIGE Td | 360",
-     "3"
-    ],
-    [
-     "2500/-",
-     "5000/-",
-     "800/-",
-     "236350",
-     "4"
-    ],
-    [
-     "1350/-",
-     "2700/-",
-     "800/-",
-     "DUST",
-     "5"
-    ],
-    [
-     "S(a CU",
-     "",
+     "14 ATM FACILITY",
      "",
      "",
      ""
     ],
     [
-     "2018ED",
-     "",
-     "",
-     "Lunfza2(c",
-     "14.6"
-    ],
-    [
-     "S354%",
-     "",
-     "",
-     "Uli igs",
-     "| a"
-    ],
-    [
-     "3001-",
-     "",
-     "|",
-     "evened",
-     "| b"
-    ],
-    [
-     "24%65001",
-     "",
-     "",
-     "Jods oF Gd nde tl Cd etl a",
-     "| e"
-    ],
-    [
-     "24%363501-",
-     "",
-     "",
-     "POS",
-     "d"
-    ],
-    [
-     "",
-     "",
-     "",
-     "",
-     "e"
-    ],
-    [
-     "#3001",
-     "",
-     "",
-     "",
-     "1"
-    ],
-    [
-     "#7501",
-     "",
-     "",
-     "EY",
-     "2"
-    ],
-    [
-     "US S 500",
-     "",
-     "",
-     "Jigen le id hele ds",
-     "3"
-    ],
-    [
-     "",
-     "",
-     "",
-     "SADCUTEL",
-     "14.7"
-    ],
-    [
-     "6",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     "rr ]",
-     "",
-     "",
-     "ADCUTGGT",
-     "14.8"
-    ],
-    [
-     "096-1",
-     "",
-     "",
-     "",
-     ""
-    ]
-   ]
-  },
-  {
-   "rows": [
-    [
-     "14",
-     "ATM FACILITY",
-     "",
-     "",
-     ""
-    ],
-    [
-     "14.1",
-     "| Cash Withdrawal (Transaction cost for NBP customer using another bank ATM under 1-LINK ATM/MNET ATM SWITCH Service )",
+     "14.1 Cash Withdrawal (Transaction cost for NBP customer using another bank ATM under 1-LINK ATM/MNET ATM SWITCH Service )",
      "Rs. 35 on 1-Link ATMs Free on NBP ATMs",
      "",
      ""
     ],
     [
-     "14.2",
-     "Balance Inquiry ATM",
-     "Free on NBP ATMs Rs. 4.67/on l-Link ATMs",
+     "14.2 Balance Inquiry ATM",
+     "Free on NBP ATMs Rs. 4.67/on 1-Link ATMs",
      "",
      ""
     ],
     [
-     "14.3",
-     "Mini Statement",
+     "14.3 Mini Statement",
      "Rs. 5.00 (NBP ATMs)",
      "",
      ""
     ],
     [
-     "14.4",
-     "| Receipt on OFF-US ATM Cash Withdrawal/Balance Inquiry",
+     "14.4 Receipt on OFF-US ATM Cash Withdrawal/Balance Inquiry",
      "Rs.4.67/-",
      "",
      ""
     ],
     [
-     "14.5",
-     "EMV Debit Card",
+     "14.5 EMV Debit Card",
      "(Exclusive of FED)",
      "",
      ""
     ],
     [
-     "|",
      "Variant",
-     "Issuance / Renewal Charges/ Replacement PKR Charges PKR Annual",
-     "",
-     "Replacement (Lost/ Stolen etc.) PKR"
+     "Issuance / Renewal Charges/ Replacement PKR",
+     "Annual Charges PKR",
+     "Replacement (Lost / Stolen etc.) PKR"
     ],
     [
-     "1",
-     "PayPak-Classic EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
-     "760/- 2000/-",
-     "",
-     "| 1000/-"
+     "1 PayPak-Classic EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
+     "760/-",
+     "2000/-",
+     "1000/-"
     ],
     [
-     "2",
-     "UPI-Classic EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
-     "600/- 2500/-",
-     "",
-     "| 1250/-"
+     "2 UPI-Classic EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
+     "600/-",
+     "2500/-",
+     "1250/-"
     ],
     [
-     "3",
-     "UPI-Gold EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
-     "600/- 3500/-",
-     "",
-     "| 1750/-"
+     "3 UPI-Gold EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
+     "600/-",
+     "3500/-",
+     "1750/-"
     ],
     [
-     "4",
-     "Mastercard Cobadge-PayPak Edge EMV /Contactless, Aitemaad. Supplementary Debit ATM Cards",
-     "800/- 5000/-",
-     "",
+     "4 Mastercard Cobadge-PayPak Edge EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards",
+     "800/-",
+     "5000/-",
      "2500/-"
     ],
     [
-     "5",
-     "Paypak-UPI Co-Badge",
-     "800/- 2700/-",
-     "",
+     "5 Paypak-UPI Co-Badge",
+     "800/-",
+     "2700/-",
      "1350/-"
     ],
     [
-     "Note",
-     ") a) NBP staff will be waived off Debit Card fees on staff accounts. b) No replacement fee will be charged against the cards blocked due to skimming. c) These charges applicable, when available.",
+     "Note a) NBP staff will be waived off Debit Card fees on staff accounts. b) No replacement fee will be charged against the cards blocked due to skimming. c) These charges applicable, when available.",
      "",
      "",
      ""
     ],
     [
-     "14.6",
-     "OTHER DEBIT CARD CHARGES UPI, MASTERCARD, PAYPAK UPI VIRTUAL CARD TRANSACTIONS (QRC, NFC AND E-COMMERCE PAYMENTS) AND OTHER (EXCLUSIVE OF FED) ADVANCE AS PER THE FINANCE ACT 2018 AND OR SUBSEQUENT AMENDMENTS & ANY OTHER GOVERNMENT TAXES.",
+     "14.6 OTHER DEBIT CARD CHARGES UPI, MASTERCARD, PAYPAK UPI VIRTUAL CARD TRANSACTIONS (QRC, NFC AND E-COMMERCE PAYMENTS) AND OTHER (EXCLUSIVE OF FED) ADVANCE AS PER THE FINANCE ACT 2018 AND OR SUBSEQUENT AMENDMENTS & ANY OTHER GOVERNMENT TAXES.",
      "",
      "",
      ""
     ],
     [
-     "a",
-     "International QRC, NFC & E-Commerce Payment via NBP Virtual Card",
-     "",
+     "a International QRC, NFC & E-Commerce Payment via NBP Virtual Card",
      "4% of Transaction",
+     "",
      ""
     ],
     [
-     "b",
-     "International ATM Balance inquiry",
-     "",
+     "b International ATM Balance inquiry",
      "Rs. 300/-",
+     "",
      ""
     ],
     [
-     "c",
-     "International ATM Cash Withdrawal",
-     "",
+     "c International ATM Cash Withdrawal",
      "Rs. 500/- or 4% of Withdrawal Amount, whichever is higher",
+     "",
      ""
     ],
     [
-     "d",
-     "International POS",
-     "",
+     "d International POS",
      "Rs. 350/- or 4% of Transaction Amount, whichever is higher",
-     ""
-    ],
-    [
-     "e",
-     "Voucher Retrieval Request Fee. (per Transaction)",
-     "",
      "",
      ""
     ],
     [
-     "1",
-     "Domestic",
+     "e Voucher Retrieval Request Fee. ( per Transaction )",
      "",
+     "",
+     ""
+    ],
+    [
+     "1 Domestic",
      "Rs. 300/-",
+     "",
      ""
     ],
     [
-     "2",
-     "International",
-     "",
+     "2 International",
      "Rs.750/-",
-     ""
-    ],
-    [
-     "3",
-     "| Arbitration Charges for Disputed Transaction",
-     "",
-     "USae d on",
-     ""
-    ],
-    [
-     "14.7",
-     "Bill Inquiry on ADC Channels",
-     "",
      "",
      ""
     ],
     [
+     "3 Arbitration Charges for Disputed Transaction",
+     "US $ 500 or equivalent per transaction",
      "",
+     ""
+    ],
+    [
+     "14.7 Bill Inquiry on ADC Channels",
+     "",
+     "",
+     ""
+    ],
+    [
      "Bill Inquiry Through Mobile Application & Internet Banking or Any ADC Channel",
-     "",
      "Free",
+     "",
      ""
     ],
     [
-     "14.8",
-     "I IBFT Title Fetch on ADC Channels",
+     "14.8 IBFT Title Fetch on ADC Channels",
      "",
      "",
-     "||"
+     ""
     ],
     [
-     "",
      "Title Fetch - IBFT",
-     "",
      "Free",
+     "",
      ""
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

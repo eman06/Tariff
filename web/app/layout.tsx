@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 
-export const metadata: Metadata = { title: "ChargeTrace", description: "Versioned bank Schedules of Charges: what changed, and what applied on any date" };
+export const metadata: Metadata = { title: "Tariff", description: "Versioned bank Schedules of Charges: what changed, and what applied on any date" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
         <header className="top">
-          <Link href="/" className="brand">ChargeTrace</Link>
+          <Link href="/" className="brand">Tariff</Link>
           <nav>
             <Link href="/">Families</Link>
             <Link href="/compare">Compare</Link>

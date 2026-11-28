@@ -4,72 +4,123 @@
  "split": "dev",
  "prefilled_from": "pymupdf",
  "verified": false,
- "annotator": null,
- "notes": "",
+ "annotator": "AI draft (AI assistant), transcribed from the page image",
+ "notes": "Dev page. Termination items a)–e) have their own values (rule 4); prefill merged them and missed vii) and the GL codes.",
  "tables": [
   {
    "rows": [
     [
      "Processing charges will be recoverd once for the complete lease period",
+     "",
      ""
     ],
     [
      "i) Front-end Fee",
-     "0.5% of lease amount or as per arrangement approved by the Credit and Business authorities."
+     "0.5% of lease amount or as per arrangement approved by the Credit and Business authorities.",
+     "55563"
     ],
     [
      "ii) Documentation handling charges per sanction advice",
-     "Rs. 3,000/-"
+     "Rs. 3,000/-",
+     "55563"
     ],
     [
-     "iii) Termination Charges a) Termination takes place in the b) Termination takes place in the second year c) Termination takes place in the third year d) Termination takes place in the fourth year e) Termination takes place in the",
-     "5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 4% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 3% of the principal outstanding or as per arrangement approved by the Credit and Business authorities. 2% of the principal outstanding or as per arrangement approved by the Credit & Business authorities. NIL charges in case of damage/theft of leased asset."
+     "iii) Termination Charges",
+     "",
+     ""
+    ],
+    [
+     "a) Termination takes place in the first year",
+     "5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities.",
+     "55546"
+    ],
+    [
+     "b) Termination takes place in the second year",
+     "5% of the principal outstanding or as per arrangement approved by the Credit and Business authorities.",
+     "55546"
+    ],
+    [
+     "c) Termination takes place in the third year",
+     "4% of the principal outstanding or as per arrangement approved by the Credit and Business authorities.",
+     "55546"
+    ],
+    [
+     "d) Termination takes place in the fourth year",
+     "3% of the principal outstanding or as per arrangement approved by the Credit and Business authorities.",
+     "55546"
+    ],
+    [
+     "e) Termination takes place in the fifth year",
+     "2% of the principal outstanding or as per arrangement approved by the Credit & Business authorities. NIL charges in case of damage/theft of leased asset.",
+     "55546"
     ],
     [
      "iv) Commitment Charges for Issuance of BAFL Letter of Comfort",
-     "0.5% per calendar quarter on the amount of Letter of Comfort."
+     "0.5% per calendar quarter on the amount of Letter of Comfort.",
+     "52019"
     ],
     [
      "v) Additional Lease Rentals",
-     "0.1% per day of the overdue rental amount."
+     "0.1% per day of the overdue rental amount.",
+     "52235"
     ],
     [
      "vi) Cheque Return Charges",
-     "Rs. 250/- per cheque"
-    ]
-   ]
-  },
-  {
-   "rows": [
+     "Rs. 250/- per cheque",
+     "55530"
+    ],
+    [
+     "C. Agri Finance/Bank Alfalah Zarie Sahulat",
+     "",
+     ""
+    ],
+    [
+     "i) Processing Fee",
+     "",
+     ""
+    ],
     [
      "a) Fresh/Enhancement/Renewal cum Enhancement",
-     "In case of enhancement, fee to be calculated on enhanced amount only i) Up to Rs. 1M @Rs.1500/- ii) Above Rs. 1M to Rs. 5M @0.25% of the limit with a minimum Rs. 4,500/- iii) Above Rs. 5M to Rs. 10M @0.2% of the limit with a minimum Rs. 14,000/- iv) Above Rs. 10M to Rs. 25M @0.17% of the limit with a minimum Rs. 25,000/- v) Above Rs. 25M @0.15% of the limit with a minimum Rs. 45,000/-"
+     "In case of enhancement, fee to be calculated on enhanced amount only i) Up to Rs. 1M @Rs.1500/- ii) Above Rs. 1M to Rs. 5M @0.25% of the limit with a minimum Rs. 4,500/- iii) Above Rs. 5M to Rs. 10M @0.2% of the limit with a minimum Rs. 14,000/- iv) Above Rs. 10M to Rs. 25M @0.17% of the limit with a minimum Rs. 25,000/- v) Above Rs. 25M @0.15% of the limit with a minimum Rs. 45,000/-",
+     "52022"
     ],
     [
      "b) Renewal Fee (flat)",
-     "i) Up to Rs. 1M @Rs. 1,700/- ii) Above Rs. 1M to Rs. 5M @Rs. 4,200/- iii) Above Rs. 5M to Rs. 10M @Rs.12,000/- iv) Above Rs. 10M to Rs. 25M @Rs. 20,000/- v) Above Rs. 25M @Rs. 25,000/-"
+     "i) Up to Rs. 1M @Rs. 1,700/- ii) Above Rs. 1M to Rs. 5M @Rs. 4,200/- iii) Above Rs. 5M to Rs. 10M @Rs.12,000/- iv) Above Rs. 10M to Rs. 25M @Rs. 20,000/- v) Above Rs. 25M @Rs. 25,000/-",
+     ""
     ],
     [
      "ii) Project Examination Fee",
-     "Maximum 0.5% of the project facility approved."
+     "Maximum 0.5% of the project facility approved.",
+     "52022"
     ],
     [
      "iii) Commitment Fee",
-     "As per arrangement approved by the Credit and Business authorites."
+     "As per arrangement approved by the Credit and Business authorites.",
+     "52019"
     ],
     [
      "iv) Legal Charges",
-     "Actual and approved charges of lawyers on the Bank’s approved panel."
+     "Actual and approved charges of lawyers on the Bank’s approved panel.",
+     "Relevant Expense Code"
     ],
     [
      "v) Property Valuation",
-     "Actual charges of valuators on the Bank's approved panel."
+     "Actual charges of valuators on the Bank's approved panel.",
+     "Relevant Expense Code"
     ],
     [
      "vi) Documentation Charges",
-     "Actual cost of revenue and special adhesive stamps."
+     "Actual cost of revenue and special adhesive stamps.",
+     "Relevant Expense Code"
+    ],
+    [
+     "vii) Registration of security interests in Secured Transaction Registry (STR), including initial modification, termination charges etc.",
+     "Actual as per schedule prescribed by SECP (https://str.secp.gov.pk/ public/fees.aspx) Account / GL PKR176060993",
+     "55523"
     ]
    ]
   }
- ]
+ ],
+ "draft": true
 }

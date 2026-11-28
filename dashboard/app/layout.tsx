@@ -3,8 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ChargeTrace · A3 evaluation",
-  description: "Evaluation results for ChargeTrace (AI-4009 Assignment 3, R&D Product track)",
+  title: "Tariff · A3 evaluation",
+  description: "Evaluation results for Tariff (AI-4009 Assignment 3, R&D Product track)",
 };
 
 const NAV: [string, string, string][] = [
@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <div className="shell">
           <nav className="side">
-            <div className="brand">ChargeTrace<small>Struct-Diff RAG · A3 results</small></div>
+            <div className="brand">Tariff<small>Struct-Diff RAG · A3 results</small></div>
             <ul>
               {NAV.map(([href, label, who]) => (
                 <li key={href}><Link href={href}>{label}{who && <span>{who}</span>}</Link></li>

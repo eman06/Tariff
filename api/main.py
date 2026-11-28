@@ -1,4 +1,4 @@
-"""ChargeTrace API (Flow A endpoints: families, upload, ingestion status, viewer data).
+"""Tariff API (Flow A endpoints: families, upload, ingestion status, viewer data).
 
     uvicorn api.main:app --reload --port 8000
 Flow B adds /compare, Flow C adds /ask and /watch in their own routers.
@@ -22,7 +22,7 @@ from api.db import Family, Job, Version, session
 from api.jobs import enqueue
 from api.storage import storage
 
-app = FastAPI(title="ChargeTrace API", version="0.1.0")
+app = FastAPI(title="Tariff API", version="0.1.0")
 app.add_middleware(CORSMiddleware, allow_origins=os.environ.get("CORS_ORIGINS", "http://localhost:3000").split(","),
                    allow_methods=["*"], allow_headers=["*"])
 MAX_UPLOAD = 40 * 1024 * 1024

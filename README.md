@@ -1,8 +1,8 @@
-# Tariff — ChargeTrace (AI-4009 Assignment 3, R&D Product)
+# Tariff (AI-4009 Assignment 3, R&D Product)
 
 [![ci](https://github.com/eman06/Tariff/actions/workflows/ci.yml/badge.svg)](https://github.com/eman06/Tariff/actions/workflows/ci.yml) · Dashboard: https://tariff-wheat.vercel.app (redeploys on every push to `main`)
 
-ChargeTrace answers "what did this bank service cost on date D?" from successive versions of Pakistani banks'
+Tariff answers "what did this bank service cost on date D?" from successive versions of Pakistani banks'
 Schedules of Charges, and tells you what changed between versions and whether the change matters. The research
 method inside it, **Struct-Diff RAG**, tests whether typed structural change records improve version-aware
 question answering compared with no change information (B1) or text-diff notes (B2).
