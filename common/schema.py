@@ -12,7 +12,7 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-SCHEMA_VERSION = "1.0"
+SCHEMA_VERSION = "1.1"   # 1.1: optional row paths, label columns, footnotes (backward compatible)
 
 Period = Literal[
     "per_annum", "per_half_year", "per_quarter", "per_month", "per_day",
@@ -58,6 +58,25 @@ class Table(BaseModel):
     section_heading: Optional[str] = None
     continued_from: Optional[str] = None     # set by the stitcher
     confidence: Optional[float] = None
+    # added in 1.1 by flow_a.canonical (all optional, so 1.0 files still load)
+    label_cols: list[int] = Field(default_factory=list)   # columns that name the service, not a value
+    rows: list["Row"] = Field(default_factory=list)       # one entry per body row, with its label path
+    footnotes: list["Footnote"] = Field(default_factory=list)
+
+
+class Row(BaseModel):
+    row: int
+    path: list[str]                          # [section, service, sub-service, condition]
+    key: str                                 # normalised " > ".join(path), the alignment key used by Flow B
+
+
+class Footnote(BaseModel):
+    marker: str                              # "*", "**", "1", "(a)"
+    text: str
+    cells: list[tuple[int, int]] = Field(default_factory=list)   # (row, col) of cells carrying the marker
+
+
+Table.model_rebuild()
 
 
 class PageInfo(BaseModel):

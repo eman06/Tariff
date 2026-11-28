@@ -90,6 +90,9 @@ def extract_docling(path: Path, doc_id: str) -> CanonicalDocument:
         bbox = None
         if tb.prov:
             b = tb.prov[0].bbox
+            pg = d.pages.get(page) if isinstance(getattr(d, "pages", None), dict) else None
+            if pg is not None and getattr(pg, "size", None) is not None:
+                b = b.to_top_left_origin(page_height=pg.size.height)
             bbox = (b.l, b.t, b.r, b.b)
         hdr = max([c.row + 1 for c in cells if c.is_header], default=0)
         tables.append(Table(table_id=f"{doc_id}:p{page}:t{k}", page=page, bbox=bbox,
