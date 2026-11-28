@@ -1,0 +1,61 @@
+{
+ "owner": "Umaima",
+ "updated": "2026-11-28T16:18:28+00:00",
+ "rows": [
+  {
+   "component": "LLM call: answer_B1",
+   "owner": "Umaima",
+   "unit": "seconds per request",
+   "n": 288,
+   "median": 3.447,
+   "p95": 5.543,
+   "cost_usd_per_request": 0.0009,
+   "where": "google/gemini-2.5-flash (openrouter)",
+   "note": "n = logged LLM calls in data/flow_c/llm_calls.jsonl"
+  },
+  {
+   "component": "LLM call: answer_B2",
+   "owner": "Umaima",
+   "unit": "seconds per request",
+   "n": 288,
+   "median": 3.335,
+   "p95": 5.567,
+   "cost_usd_per_request": 0.000861,
+   "where": "google/gemini-2.5-flash (openrouter)",
+   "note": "n = logged LLM calls in data/flow_c/llm_calls.jsonl"
+  },
+  {
+   "component": "LLM call: answer_P",
+   "owner": "Umaima",
+   "unit": "seconds per request",
+   "n": 290,
+   "median": 3.287,
+   "p95": 5.617,
+   "cost_usd_per_request": 0.00086,
+   "where": "google/gemini-2.5-flash (openrouter)",
+   "note": "n = logged LLM calls in data/flow_c/llm_calls.jsonl"
+  },
+  {
+   "component": "LLM call: parse:query_v1",
+   "owner": "Umaima",
+   "unit": "seconds per request",
+   "n": 163,
+   "median": 1.52,
+   "p95": 2.826,
+   "cost_usd_per_request": 0.000251,
+   "where": "google/gemini-2.5-flash (openrouter)",
+   "note": "n = logged LLM calls in data/flow_c/llm_calls.jsonl"
+  },
+  {
+   "component": "pipeline.ask end to end (pipeline)",
+   "owner": "Umaima",
+   "unit": "seconds per request",
+   "n": 864,
+   "median": 3.561,
+   "p95": 6.319,
+   "where": "local CPU + google/gemini-2.5-flash (openrouter)",
+   "note": "n = answered requests in data/flow_c/runs (questions x conditions x seeds)",
+   "cost_usd_per_request": 0.00114
+  }
+ ]
+}

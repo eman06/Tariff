@@ -1,0 +1,1237 @@
+[
+ {
+  "qid": "pt001",
+  "split": "test",
+  "question": "What did Meezan Bank charge for issuing a pay order last half-year?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order issuance",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "last half-year",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt002",
+  "split": "test",
+  "question": "How much was Bank Alfalah's debit card annual fee in the last half year?",
+  "today": "2025-09-10",
+  "gold": {
+   "service": "debit card annual fee",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "last half year",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt003",
+  "split": "test",
+  "question": "What is NBP charging for SMS alerts this half-year?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alerts",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "this half-year",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt004",
+  "split": "test",
+  "question": "What was the cheque book fee at Bank of Punjab last year?",
+  "today": "2025-03-20",
+  "gold": {
+   "service": "cheque book",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "last year",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-01-01",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt005",
+  "split": "test",
+  "question": "How much did Meezan charge for IBFT two months ago?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "ibft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "two months ago",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-09-01",
+   "end": "2026-09-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt006",
+  "split": "test",
+  "question": "What was the rent for a small locker at Alfalah 3 months ago?",
+  "today": "2025-08-05",
+  "gold": {
+   "service": "small locker rent",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "3 months ago",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-05-01",
+   "end": "2025-05-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt007",
+  "split": "test",
+  "question": "Over the last 6 months, what has NBP charged for account maintenance on current accounts?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "account maintenance",
+   "customer_type": null,
+   "account_type": "current",
+   "time_expression": "last 6 months",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-05-29",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt008",
+  "split": "test",
+  "question": "What was BOP's pay order charge before the 2021 change?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "before the 2021 change",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2020-12-31",
+   "end": "2020-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt009",
+  "split": "test",
+  "question": "Did Meezan's debit card fee go up after the 2027 changes?",
+  "today": "2027-02-10",
+  "gold": {
+   "service": "debit card",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "after the 2027 changes",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2027-01-01",
+   "end": "2027-02-10"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt010",
+  "split": "test",
+  "question": "What is Alfalah's current charge for a duplicate bank statement?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "duplicate bank statement",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "current",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt011",
+  "split": "test",
+  "question": "How much does NBP charge right now for a demand draft?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "demand draft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "right now",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt012",
+  "split": "test",
+  "question": "What were Meezan's cash withdrawal charges at other banks' ATMs in the first half of this year?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "atm cash withdrawal at other banks",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "first half of this year",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt013",
+  "split": "test",
+  "question": "Since last month, what is BOP charging for interbank funds transfer?",
+  "today": "2024-09-15",
+  "gold": {
+   "service": "interbank funds transfer",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "since last month",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-08-01",
+   "end": "2024-09-15"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt014",
+  "split": "test",
+  "question": "What was the stop payment fee at Bank Alfalah last month?",
+  "today": "2025-03-20",
+  "gold": {
+   "service": "stop payment",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "last month",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-02-01",
+   "end": "2025-02-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt015",
+  "split": "test",
+  "question": "What did a cheque return cost at Meezan in the previous quarter?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque return",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "previous quarter",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-09-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt016",
+  "split": "test",
+  "question": "How much was the balance certificate fee at NBP four months ago?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "balance certificate",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "four months ago",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-07-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt017",
+  "split": "test",
+  "question": "What was the Roshan Digital Account maintenance charge at Meezan in the past 3 months?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "account maintenance",
+   "customer_type": null,
+   "account_type": "roshan digital",
+   "time_expression": "past 3 months",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-08-29",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt018",
+  "split": "test",
+  "question": "For senior citizens, what was Alfalah's pay order fee earlier this year?",
+  "today": "2025-09-10",
+  "gold": {
+   "service": "pay order",
+   "customer_type": "senior citizen",
+   "account_type": null,
+   "time_expression": "earlier this year",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-09-10"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt019",
+  "split": "test",
+  "question": "What's the LC opening commission at Bank of Punjab these days?",
+  "today": "2024-09-15",
+  "gold": {
+   "service": "lc opening commission",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "these days",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-09-15",
+   "end": "2024-09-15"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt020",
+  "split": "test",
+  "question": "What did NBP charge corporate customers for IBFT last quarter?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "ibft",
+   "customer_type": "corporate",
+   "account_type": null,
+   "time_expression": "last quarter",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-09-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt021",
+  "split": "test",
+  "question": "What will Meezan charge for SMS alerts next half-year?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alerts",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "next half-year",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2027-01-01",
+   "end": "2027-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt022",
+  "split": "test",
+  "question": "What was Alfalah's cheque book charge for current accounts before the March 2025 change?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque book",
+   "customer_type": null,
+   "account_type": "current",
+   "time_expression": "before the March 2025 change",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-02-28",
+   "end": "2025-02-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt023",
+  "split": "test",
+  "question": "How much has BOP charged for account closure since January?",
+  "today": "2024-09-15",
+  "gold": {
+   "service": "account closure",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "since January",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-01-01",
+   "end": "2024-09-15"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt024",
+  "split": "test",
+  "question": "What was the debit card replacement fee at Meezan last March?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "debit card replacement",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "last March",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-03-01",
+   "end": "2026-03-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt025",
+  "split": "test",
+  "question": "In the last 30 days, what has NBP charged students for SMS alerts?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alerts",
+   "customer_type": "student",
+   "account_type": null,
+   "time_expression": "last 30 days",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-10-30",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt026",
+  "split": "test",
+  "question": "What was Bank Alfalah charging SMEs for LC opening in the previous half-year?",
+  "today": "2025-03-20",
+  "gold": {
+   "service": "lc opening",
+   "customer_type": "sme",
+   "account_type": null,
+   "time_expression": "previous half-year",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2024-07-01",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt027",
+  "split": "test",
+  "question": "What is the current fee for an Asaan account cheque book at Meezan?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque book",
+   "customer_type": null,
+   "account_type": "asaan",
+   "time_expression": "current",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt028",
+  "split": "test",
+  "question": "What was the internet banking fee at BOP at the end of last year?",
+  "today": "2025-03-20",
+  "gold": {
+   "service": "internet banking",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "end of last year",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-12-31",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt029",
+  "split": "test",
+  "question": "What did Meezan charge for pay orders this year so far?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "this year so far",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-01-01",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt030",
+  "split": "test",
+  "question": "What has Bank Alfalah charged for IBFT over the past year?",
+  "today": "2025-09-10",
+  "gold": {
+   "service": "ibft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "past year",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2024-09-11",
+   "end": "2025-09-10"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt031",
+  "split": "test",
+  "question": "Was NBP's locker rent different six months ago?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "locker rent",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "six months ago",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-05-01",
+   "end": "2026-05-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt032",
+  "split": "test",
+  "question": "What did BOP charge non-residents for foreign remittance in the second half of last year?",
+  "today": "2025-03-20",
+  "gold": {
+   "service": "foreign remittance",
+   "customer_type": "non-resident",
+   "account_type": null,
+   "time_expression": "second half of last year",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-07-01",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt033",
+  "split": "test",
+  "question": "Before the 2025 change, what was Meezan's ATM card annual fee?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "atm card annual fee",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "before the 2025 change",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2024-12-31",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt034",
+  "split": "test",
+  "question": "What is Alfalah's demand draft fee as of today?",
+  "today": "2025-08-05",
+  "gold": {
+   "service": "demand draft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "as of today",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-08-05",
+   "end": "2025-08-05"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt035",
+  "split": "test",
+  "question": "How much does Meezan Bank charge for a pay order?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt036",
+  "split": "test",
+  "question": "What is Bank Alfalah's SMS alert fee for savings accounts?",
+  "today": "2025-09-10",
+  "gold": {
+   "service": "sms alert",
+   "customer_type": null,
+   "account_type": "savings",
+   "time_expression": null,
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-09-10",
+   "end": "2025-09-10"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt037",
+  "split": "test",
+  "question": "NBP cheque book charges for a 25-leaf book?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque book 25 leaves",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt038",
+  "split": "test",
+  "question": "What does BOP charge for issuing a duplicate debit card?",
+  "today": "2024-09-15",
+  "gold": {
+   "service": "duplicate debit card issuance",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-09-15",
+   "end": "2024-09-15"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt039",
+  "split": "test",
+  "question": "Locker rent for a large locker at Meezan?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "large locker rent",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt040",
+  "split": "test",
+  "question": "How much is the account maintenance fee if my balance falls below the minimum at Alfalah?",
+  "today": "2025-08-05",
+  "gold": {
+   "service": "account maintenance below minimum balance",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-08-05",
+   "end": "2025-08-05"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt041",
+  "split": "test",
+  "question": "What's the IBFT charge for freelancers?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "ibft",
+   "customer_type": "freelancer",
+   "account_type": null,
+   "time_expression": null,
+   "family": null
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt042",
+  "split": "test",
+  "question": "What does it cost to get a bank statement from NBP?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "bank statement",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt043",
+  "split": "test",
+  "question": "Pay order cancellation charges at Bank of Punjab",
+  "today": "2021-10-01",
+  "gold": {
+   "service": "pay order cancellation",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": null,
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2021-10-01",
+   "end": "2021-10-01"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt044",
+  "split": "test",
+  "question": "What is the LC amendment fee for corporate clients at Meezan?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "lc amendment",
+   "customer_type": "corporate",
+   "account_type": null,
+   "time_expression": null,
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2026-11-28",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt045",
+  "split": "test",
+  "question": "What was Meezan Bank's pay order fee on 1 September 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "1 September 2025",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2025-09-01",
+   "end": "2025-09-01"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt046",
+  "split": "test",
+  "question": "How much did Bank Alfalah charge for SMS alerts in March 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alerts",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "March 2025",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-03-01",
+   "end": "2025-03-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt047",
+  "split": "test",
+  "question": "What was BOP's cheque book charge in the first half of 2021?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque book",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "first half of 2021",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2021-01-01",
+   "end": "2021-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt048",
+  "split": "test",
+  "question": "What did NBP charge for IBFT during July–December 2026?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "ibft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "July–December 2026",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt049",
+  "split": "test",
+  "question": "What was the debit card annual fee at Alfalah on 2025-02-15?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "debit card annual fee",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "2025-02-15",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-02-15",
+   "end": "2025-02-15"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt050",
+  "split": "test",
+  "question": "What was Bank of Punjab's locker rent in H2 2024?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "locker rent",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "H2 2024",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-07-01",
+   "end": "2024-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt051",
+  "split": "test",
+  "question": "Alfalah LC opening charges for SMEs on 17.03.2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "lc opening",
+   "customer_type": "sme",
+   "account_type": null,
+   "time_expression": "17.03.2025",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-03-17",
+   "end": "2025-03-17"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt052",
+  "split": "test",
+  "question": "What was Meezan's SMS alert fee in 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alert",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "2025",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt053",
+  "split": "test",
+  "question": "How much did NBP charge for a demand draft in Q3 2026?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "demand draft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "Q3 2026",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-07-01",
+   "end": "2026-09-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt054",
+  "split": "test",
+  "question": "What was the stop payment charge at BOP for January to June 2021?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "stop payment",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "January to June 2021",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2021-01-01",
+   "end": "2021-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt055",
+  "split": "test",
+  "question": "Meezan cheque return charges in December 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque return",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "December 2025",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2025-12-01",
+   "end": "2025-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt056",
+  "split": "test",
+  "question": "What was Alfalah's pay order fee for individual customers on 1st Feb 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": "individual",
+   "account_type": null,
+   "time_expression": "1st Feb 2025",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-02-01",
+   "end": "2025-02-01"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt057",
+  "split": "test",
+  "question": "What did BOP charge for account maintenance on current accounts as on 30/06/2024?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "account maintenance",
+   "customer_type": null,
+   "account_type": "current",
+   "time_expression": "30/06/2024",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2024-06-30",
+   "end": "2024-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt058",
+  "split": "test",
+  "question": "What will Meezan charge for debit cards from January 2027?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "debit card",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "from January 2027",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2027-01-01",
+   "end": "2027-01-01"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt059",
+  "split": "test",
+  "question": "What was NBP's SMS alert charge between August and October 2026?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "sms alert",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "between August and October 2026",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-08-01",
+   "end": "2026-10-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt060",
+  "split": "test",
+  "question": "What was Alfalah's IBFT fee before 1 July 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "ibft",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "before 1 July 2025",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-06-30",
+   "end": "2025-06-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt061",
+  "split": "test",
+  "question": "Was BOP's pay order fee higher after June 2021?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "pay order",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "after June 2021",
+   "family": "bop_soc"
+  },
+  "gold_interval": {
+   "start": "2021-07-01",
+   "end": "2026-11-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt062",
+  "split": "test",
+  "question": "What was the cheque book fee for Roshan Digital accounts at Meezan in the second half of 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "cheque book",
+   "customer_type": null,
+   "account_type": "roshan digital",
+   "time_expression": "second half of 2025",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-12-31"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt063",
+  "split": "test",
+  "question": "What did NBP charge for a balance certificate on March 5, 2026?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "balance certificate",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "March 5, 2026",
+   "family": "nbp_soc"
+  },
+  "gold_interval": {
+   "start": "2026-03-05",
+   "end": "2026-03-05"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt064",
+  "split": "test",
+  "question": "What was the Asaan account maintenance fee at Alfalah in Feb 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "account maintenance",
+   "customer_type": null,
+   "account_type": "asaan",
+   "time_expression": "Feb 2025",
+   "family": "alfalah_soc"
+  },
+  "gold_interval": {
+   "start": "2025-02-01",
+   "end": "2025-02-28"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ },
+ {
+  "qid": "pt065",
+  "split": "test",
+  "question": "How much did Meezan charge for locker rent in the third quarter of 2025?",
+  "today": "2026-11-28",
+  "gold": {
+   "service": "locker rent",
+   "customer_type": null,
+   "account_type": null,
+   "time_expression": "third quarter of 2025",
+   "family": "meezan_soc"
+  },
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-09-30"
+  },
+  "draft": true,
+  "annotator": "AI draft, unchecked"
+ }
+]

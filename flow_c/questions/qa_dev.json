@@ -1,0 +1,769 @@
+[
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:001",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Did the charge for Supplementary Card Annual Fee at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 7,000/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p31:t0:r12:c2",
+   "alfalah_2025h2:p33:t0:r11:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:002",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "What is the charge for Gold Card Annual Fee (New Acquisition) at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 12,000/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p33:t0:r12:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:003",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Receipt Printing Charges a) From Bank Alfalah's ATM b) From 1-Link member bank ATM at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "PKR 5/- Per transaction when receipt is printed PKR 3.13/- Per transaction when receipt is printed",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p58:t0:r6:c1",
+   "alfalah_2025h2:p61:t0:r6:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:004",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "What was the charge for Platinum Supplementary Card Annual Fee (New Acquisition) at Bank Alfalah on 20 January 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-20",
+   "end": "2025-01-20",
+   "expression": "20 January 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 10,500/-",
+  "gold_version": "alfalah_2025h1",
+  "gold_cells": [
+   "alfalah_2025h1:p31:t0:r7:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:005",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "fee_on_date",
+  "question": "How much did Bank Alfalah charge for Postal Charges/ International Courier Charges, Roshan Digital Account - FCY on 15 August 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-08-15",
+   "end": "2025-08-15",
+   "expression": "15 August 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "As per actual + FED/Sales Tax (capped at Rs. 5,000/-)",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p70:t0:r20:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:006",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "What is the charge for Visa Classic Card Annual Fee (New Acquisitions) at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Basic Card: Rs. 6,500/- Supplementary Card: Rs. 3,250/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p33:t0:r14:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:007",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "went_up",
+  "question": "Did the charge for Visa Ultra Cash Back Credit Card (Annual Fee) at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 9,000/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p31:t0:r9:c2",
+   "alfalah_2025h2:p33:t0:r8:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:008",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Paper Receipt Printing Fee (within Pakistan), Roshan Digital Account - PKR at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "PKR 5/- Per transaction when receipt is printed (On-Us ATMs) PKR 3.13/- Per transaction when receipt is printed (Off-Us ATMs)",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r26:c3",
+   "alfalah_2025h2:p70:t0:r27:c3"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:009",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "what_changed",
+  "question": "Did the charge for Bank Alfalah Optimus MasterCard Credit Card a) Basic Card Annual Fee at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 14,000/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p31:t0:r11:c2",
+   "alfalah_2025h2:p33:t0:r10:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:010",
+  "split": "dev",
+  "qtype": "text_visible",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Gold Supplementary Card Annual Fee (New Acquisition)?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 6,000/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p33:t0:r13:c2"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:011",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Storage Charges?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 50/- per pack per day",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p21:t0:r4:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:012",
+  "split": "dev",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for PRC Issuance Charges for over 1 year period at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 400/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p43:t0:r9:c1",
+   "alfalah_2025h2:p46:t0:r15:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:013",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Visa Gold Debit Card Issuance Charges, Roshan Digital Account - PKR at Bank Alfalah on 20 January 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-20",
+   "end": "2025-01-20",
+   "expression": "20 January 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2025h1",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r5:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:014",
+  "split": "dev",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Foreign bills sent for collection returned unpaid at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 1,500/- (flat)",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p15:t0:r12:c3",
+   "alfalah_2025h2:p17:t0:r12:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:015",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Clean Financial Instruments at Bank Alfalah on 15 August 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-08-15",
+   "end": "2025-08-15",
+   "expression": "15 August 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 245/- per collection",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p17:t0:r14:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:016",
+  "split": "dev",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Visa Gold Debit Card Annual Fee, Roshan Digital Account - FCY at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Not applicable",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r6:c2",
+   "alfalah_2025h2:p70:t0:r6:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:017",
+  "split": "dev",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Application Processing for NPC, Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-12-31",
+   "expression": "in Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r19:c3",
+   "alfalah_2025h2:p70:t0:r21:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:018",
+  "split": "dev",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Cash Wthdrawal through Card (International), Roshan Digital Account - PKR at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 400/- or 4% of cash withdrawal amount, whichever is higher",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r16:c3",
+   "alfalah_2025h2:p70:t0:r18:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:019",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Insurance Cancellation Charges?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 100/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p34:t0:r21:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:020",
+  "split": "dev",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Account Balance Inquiry, Roshan Digital Account - PKR at Bank Alfalah still free of charge in Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-12-31",
+   "expression": "in Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Free",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r3:c3",
+   "alfalah_2025h2:p70:t0:r3:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:021",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for Contract registration for import at Bank Alfalah on 15 August 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-08-15",
+   "end": "2025-08-15",
+   "expression": "15 August 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "0.10% minimum Rs. 2,000/- or as per arrangement approved by the Credit and Business authorities.",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p15:t0:r5:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:022",
+  "split": "dev",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Additional Lease Rentals at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "0.1% per day of the overdue rental amount.",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p26:t0:r16:c3",
+   "alfalah_2025h2:p28:t0:r15:c3"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:023",
+  "split": "dev",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Can I still get Online Collection of Govt Taxes PKR 0 - 50,000 at Bank Alfalah without paying in Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-12-31",
+   "expression": "in Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "NIL",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p58:t0:r16:c1",
+   "alfalah_2025h2:p61:t0:r16:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:024",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "How much does Bank Alfalah charge for Issuance of New Cheque Book*** (PKR & FCY) (Cheques/Cheque Books)?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "Rs. 22.5/- per leaf",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p50:t0:r8:c11"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:025",
+  "split": "dev",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for Pensioner Accounts at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "NIL",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p49:t0:r3:c2",
+   "alfalah_2025h2:p52:t0:r3:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:026",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_on_date",
+  "question": "What was the charge for From Non-Bank Alfalah's POS at Bank Alfalah on 20 January 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-20",
+   "end": "2025-01-20",
+   "expression": "20 January 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "amount, whichever is higher Rs. 300/- or 3% of cash withdrawal",
+  "gold_version": "alfalah_2025h1",
+  "gold_cells": [
+   "alfalah_2025h1:p35:t0:r16:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:027",
+  "split": "dev",
+  "qtype": "control",
+  "template": "went_up",
+  "question": "Did the charge for From 1-Link member bank Local ATM at Bank Alfalah go up from Jan–Jun 2025 to Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Rs. 23.44 per transaction",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p35:t0:r14:c1",
+   "alfalah_2025h2:p37:t0:r11:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:028",
+  "split": "dev",
+  "qtype": "control",
+  "template": "fee_no_date",
+  "question": "What is the charge for Cash Withdrawal a) From Bank Alfalah's ATM b) From 1-Link member bank ATM at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2025-09-14",
+  "gold_interval": {
+   "start": "2025-09-14",
+   "end": "2025-09-14",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "NIL PKR 23.44/-",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h2:p60:t0:r11:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:029",
+  "split": "dev",
+  "qtype": "control",
+  "template": "what_changed",
+  "question": "Did the charge for Debit Card Delivery Fee, Roshan Digital Account - FCY at Bank Alfalah change between Jan–Jun 2025 and Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-01-01",
+   "end": "2025-12-31",
+   "expression": "between Jan–Jun 2025 and Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "Not applicable",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p66:t0:r10:c2",
+   "alfalah_2025h2:p70:t0:r10:c2"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "dev:alfalah_2025h1__2025h2:030",
+  "split": "dev",
+  "qtype": "control",
+  "template": "condition_applies",
+  "question": "Is Account Opening Charges at Bank Alfalah still free of charge in Jul–Dec 2025?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2025-12-31",
+   "expression": "in Jul–Dec 2025",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "NIL",
+  "gold_version": "alfalah_2025h2",
+  "gold_cells": [
+   "alfalah_2025h1:p49:t0:r9:c2",
+   "alfalah_2025h2:p52:t0:r9:c1"
+  ],
+  "gold_changed": false,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from extracted tables, unchecked"
+ }
+]

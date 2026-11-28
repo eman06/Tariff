@@ -1,0 +1,387 @@
+{
+ "owner": "Umaima",
+ "updated": "2026-11-28T16:18:28+00:00",
+ "status": "partial",
+ "runs": 3,
+ "temperature": 0.2,
+ "model": "google/gemini-2.5-flash",
+ "conditions": [
+  {
+   "condition": "B1",
+   "mode": "pipeline",
+   "qtype": "structure_only",
+   "mean_acc": 0.5,
+   "ci95": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "condition": "B1",
+   "mode": "pipeline",
+   "qtype": "text_visible",
+   "mean_acc": 0.5397,
+   "ci95": [
+    0.381,
+    0.6905
+   ]
+  },
+  {
+   "condition": "B1",
+   "mode": "pipeline",
+   "qtype": "control",
+   "mean_acc": 0.7933,
+   "ci95": [
+    0.6733,
+    0.9
+   ]
+  },
+  {
+   "condition": "B1",
+   "mode": "pipeline",
+   "qtype": "all",
+   "mean_acc": 0.6701,
+   "ci95": [
+    0.5764,
+    0.7604
+   ]
+  },
+  {
+   "condition": "B2",
+   "mode": "pipeline",
+   "qtype": "structure_only",
+   "mean_acc": 0.5,
+   "ci95": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "condition": "B2",
+   "mode": "pipeline",
+   "qtype": "text_visible",
+   "mean_acc": 0.5238,
+   "ci95": [
+    0.373,
+    0.6746
+   ]
+  },
+  {
+   "condition": "B2",
+   "mode": "pipeline",
+   "qtype": "control",
+   "mean_acc": 0.78,
+   "ci95": [
+    0.66,
+    0.88
+   ]
+  },
+  {
+   "condition": "B2",
+   "mode": "pipeline",
+   "qtype": "all",
+   "mean_acc": 0.6562,
+   "ci95": [
+    0.559,
+    0.7466
+   ]
+  },
+  {
+   "condition": "P",
+   "mode": "pipeline",
+   "qtype": "structure_only",
+   "mean_acc": 0.5,
+   "ci95": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "condition": "P",
+   "mode": "pipeline",
+   "qtype": "text_visible",
+   "mean_acc": 0.5317,
+   "ci95": [
+    0.381,
+    0.6825
+   ]
+  },
+  {
+   "condition": "P",
+   "mode": "pipeline",
+   "qtype": "control",
+   "mean_acc": 0.78,
+   "ci95": [
+    0.66,
+    0.88
+   ]
+  },
+  {
+   "condition": "P",
+   "mode": "pipeline",
+   "qtype": "all",
+   "mean_acc": 0.6597,
+   "ci95": [
+    0.5625,
+    0.75
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "comparison": "P vs B1",
+   "qtype": "structure_only",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "structure_only",
+   "test": "bootstrap",
+   "statistic": 0.0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "structure_only",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "structure_only",
+   "test": "bootstrap",
+   "statistic": 0.0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "structure_only",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "structure_only",
+   "test": "bootstrap",
+   "statistic": 0.0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "text_visible",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": -0.0079,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "text_visible",
+   "test": "bootstrap",
+   "statistic": -0.0079,
+   "p_value": 0.767723,
+   "delta": -0.0079,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "text_visible",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0079,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "text_visible",
+   "test": "bootstrap",
+   "statistic": 0.0079,
+   "p_value": 0.626837,
+   "delta": 0.0079,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "text_visible",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": -0.0159,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "text_visible",
+   "test": "bootstrap",
+   "statistic": -0.0159,
+   "p_value": 0.539346,
+   "delta": -0.0159,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "control",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": -0.0133,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "control",
+   "test": "bootstrap",
+   "statistic": -0.0133,
+   "p_value": 0.641736,
+   "delta": -0.0133,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "control",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "control",
+   "test": "bootstrap",
+   "statistic": 0.0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "control",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": -0.0133,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "control",
+   "test": "bootstrap",
+   "statistic": -0.0133,
+   "p_value": 0.641736,
+   "delta": -0.0133,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "all",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": -0.0104,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B1",
+   "qtype": "all",
+   "test": "bootstrap",
+   "statistic": -0.0104,
+   "p_value": 0.482252,
+   "delta": -0.0104,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "all",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0035,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "P vs B2",
+   "qtype": "all",
+   "test": "bootstrap",
+   "statistic": 0.0035,
+   "p_value": 0.630537,
+   "delta": 0.0035,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "all",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 0.5,
+   "delta": -0.0139,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "B2 vs B1",
+   "qtype": "all",
+   "test": "bootstrap",
+   "statistic": -0.0139,
+   "p_value": 0.372863,
+   "delta": -0.0139,
+   "p_holm": 1.0
+  },
+  {
+   "comparison": "RQ3 false-change P vs B2",
+   "qtype": "control",
+   "test": "mcnemar",
+   "statistic": 0,
+   "p_value": 1.0,
+   "delta": 0.0,
+   "p_holm": 1.0
+  }
+ ],
+ "attribution": [
+  {
+   "stage": "E1",
+   "wrong_answers": 0
+  },
+  {
+   "stage": "E2",
+   "wrong_answers": 0
+  },
+  {
+   "stage": "E3",
+   "wrong_answers": 0
+  },
+  {
+   "stage": "E4",
+   "wrong_answers": 63
+  },
+  {
+   "stage": "E5",
+   "wrong_answers": 229
+  }
+ ],
+ "unattributed_wrong_answers": 0,
+ "draft_labels": true,
+ "n_questions": 96,
+ "questions_per_type": {
+  "structure_only": 4,
+  "text_visible": 42,
+  "control": 50
+ }
+}
