@@ -42,6 +42,8 @@ Bank of Punjab PDFs sit behind a bot-protection page; download them in a browser
 
 ## Dashboard
 
+Live: https://tariff-wheat.vercel.app
+
 ```bash
 cd dashboard && npm ci && npm run dev     # http://localhost:3000
 npm run build                             # static export in dashboard/out
