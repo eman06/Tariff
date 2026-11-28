@@ -87,7 +87,7 @@ def ask(question: str, condition: Condition = "P", today: Optional[date] = None,
     if not family:
         a = _abstain(question, condition, seed, "Which bank? Name the bank in the question or pick a family.")
         return _finish(a, trace, stages, cost, t0)
-    interval = dates.resolve(q.time_expression, today)
+    interval = dates.resolve_or_today(q.time_expression, today)
     trace["interval"] = interval.model_dump(mode="json")
     lap("dates")
 

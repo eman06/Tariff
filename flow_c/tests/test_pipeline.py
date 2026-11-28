@@ -41,7 +41,7 @@ def stubs(monkeypatch, tmp_path):
     fakes = {
         "query": _mod("query", parse_llm=lambda q, today, backend="api": (None, None),
                       parse_regex=lambda q, today: ParsedQuery(service="card annual fee", family="meezan_soc")),
-        "dates": _mod("dates", resolve=lambda expr, today: Interval(start=today, end=today, assumed_today=True)),
+        "dates": _mod("dates", resolve_or_today=lambda expr, today: Interval(start=today, end=today, assumed_today=True)),
         "validity": _mod("validity",
                          load_versions=lambda manifest=None: [VersionInfo(doc_id=NEW, family="meezan_soc", bank="Meezan", kind="base",
                                                                           status="in_force", effective_from=date(2026, 1, 1),
