@@ -4,7 +4,7 @@
  "old_doc": "meezan_2025h2",
  "new_doc": "meezan_2026h1",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Ali",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,11 +46,18 @@
      "text": "N - Meezan Roshan Digital Account › (b) Received via International Money SAR 30/- (Equivalent amount in Transfer Operations / Exchange | charge: PKR)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p18:x0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -89,11 +96,18 @@
      "text": "cases › (xx) — Cash Management Transactions Banking Collection / Disbursement / Electronic Banking | c2: All charges for Cash Management Products (Collection & Payment) will be decided on a case- to-case basis through agreement between the customer and the bank."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p13:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -132,11 +146,18 @@
      "text": "(xi) Correspondents’ reimbursement charges | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p21:x0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -175,11 +196,18 @@
      "text": "B - Inland Letter of Credit › 22,500,001 — 25,000,000 | per quarter or part thereof: 213,750 | subsequent quarter or part thereof: 106,875"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p7:t0:r36"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -218,11 +246,18 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (ii) Documents sent to other local Banks under restricted Letters of Credit | charge: Rs.1,000/- (Flat)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p9:x0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "cell_edit V charge"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -261,11 +296,18 @@
      "text": "O - Ijarah › (v) Documentation Charges | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r29"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -304,11 +346,18 @@
      "text": "Amount in PKR › 9,000,001 — 9,500,000 | 1st quarter or part thereof: 46,250 | subsequent quarters or part thereof: 23,125"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p4:t0:r55"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -347,11 +396,18 @@
      "text": "For SME/Commercial Customers: › 300 | fee pkr actual: 150,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p11:t0:r6"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -390,11 +446,18 @@
      "text": "O - Ijarah › (v) Documentation Charges | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p20:x0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1?",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -433,11 +496,18 @@
      "text": "(xxvii) Correspondent / Payments through SWIFT charges Page | 4 | charge: Rs. 850/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r26"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -476,11 +546,18 @@
      "text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: | charge: Rs. 1,200/- for SME/Commercial Clients"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r13"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -519,11 +596,18 @@
      "text": "Amount in PKR › 75,000,001 — 77,500,000 | 1st quarter or part thereof: 381,250 | subsequent quarters or part thereof: 190,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p4:t0:r41"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -564,9 +648,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -605,11 +694,18 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (xiv) Assignment of Proceeds to Other Banks and upfront document Istisna / Tijarah involved) handling | charge: Rs.1,200/- (Subject charges will not apply where"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p9:x0:r30"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -648,11 +744,18 @@
      "text": "For SME/Commercial Customers: › 10,000 | fee pkr actual: 2,000,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p11:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -691,11 +794,16 @@
      "text": "note | note: - No charges on Debit Card issuance: Customer can select any one card from VISA Classic, VISA Gold, Mastercard Classic, or PayPak Card"
     }
    ],
-   "label": null,
+   "label": "removed",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "r",
+    "changes": "row_remove N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -734,11 +842,18 @@
      "text": "D - Exports › (v) Service Charges against export Paisa 20 per document handling and proceeds Min realization (whether transferred to (Excluding proceeds received against software exports) another local bank or not) | charge: Rs.100 (Rs.2/- per mile) Rs.2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p21:x0:r12"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -777,11 +892,18 @@
      "text": "(vi) Amendment to Contract registration | charge: Rs.1,200/- (Flat)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r24"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -822,9 +944,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -863,11 +990,18 @@
      "text": "For SME/Commercial Customers: › 500 | fee pkr actual: 250,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p11:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -906,11 +1040,18 @@
      "text": "(xix) Handling of Import Usance bill under L/C | charge: Rs.1,000/- (Flat)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -949,11 +1090,16 @@
      "text": "U - Communication Tariff › (v) Fax charges | charge: Rs. 200/- per page (foreign)"
     }
    ],
-   "label": null,
+   "label": "removed",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "r",
+    "changes": "row_remove N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -992,11 +1138,18 @@
      "text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: | charge: Rs. 1,200/- for SME/Commercial Clients"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1035,11 +1188,18 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (ii) Documents sent to other local Banks under restricted Letters of Credit | charge: Rs.1,000/- (Flat)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r18"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1078,11 +1238,18 @@
      "text": "cases › Saving A/C / Remunerative Current A/C | non premium free: Free | premium free: Rs.7 per leaf | meezan plus not applicable: Rs.7 per leaf"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p12:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1121,11 +1288,18 @@
      "text": "(xxvi) POS Acquiring: › Merchant Discount Charges Up to | charge: 2.5% (Negotiable)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p15:x0:r10"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "row_move N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1164,11 +1338,18 @@
      "text": "B - Inland Letter of Credit › 1,500,001 — 2,000,000 | per quarter or part thereof: 15,750 | subsequent quarter or part thereof: 7,875"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p7:t0:r26"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1207,11 +1388,18 @@
      "text": "B - Inland Letter of Credit › 15,000,001 — 17,500,000 | per quarter or part thereof: 146,250 | subsequent quarter or part thereof: 73,125"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p7:t0:r25"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1250,11 +1438,18 @@
      "text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: › Conducted by External Vendor | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1293,11 +1488,18 @@
      "text": "U - Communication Tariff › (v) Fax charges | charge: Rs. 200/- per page (foreign)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r23"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1336,11 +1538,18 @@
      "text": "(v) Registration of contract for Import on consignment basis | charge: 0.18%, minimum Rs. 2,500/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1379,11 +1588,18 @@
      "text": "U - Communication Tariff › (d) Transaction Charges | charge: 0.1% of the market value of shares"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p21:x0:r21"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1422,11 +1638,18 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (iv) Collections › Min | charge: Rs.2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p9:x0:r9"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1465,11 +1688,18 @@
      "text": "1. For Meezan Digital Accounts (MDA) › No charges on Debit Card issuance: Customer can select any one card from VISA Classic, Mastercard Classic, or PayPak Card (One primary card per account) along with | charge: free free delivery."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p15:x0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "row_move N"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1508,11 +1738,18 @@
      "text": "Amount in PKR › 6,000,001 — 6,500,000 | 1st quarter or part thereof: 31,250 | subsequent quarters or part thereof: 15,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p5:t0:r11"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1551,11 +1788,18 @@
      "text": "B - Inland Letter of Credit › From To › 3,000,001 — 3,500,000 | per quarter or part thereof: 26,000 | subsequent quarter or part thereof: 13,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p9:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1594,11 +1838,18 @@
      "text": "S - Meezan Apni Bike › (ii) Documentation Charges | charge: At Actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p11:x0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1637,11 +1888,18 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (iv) Collections › Min | charge: Rs.2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p20:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1680,11 +1938,18 @@
      "text": "(xxv) L/C by Full SWIFT | charge: Rs. 2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p7:x0:r12"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "cell_edit V charge"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1723,11 +1988,18 @@
      "text": "N - Meezan Roshan Digital Account › (v) MasterCard Debit Card Fees › 1 Correspondent banking charges will apply, in case if remittance is being sent through SWIFT › (ii) Commercial New Vehicle (below million) – Upfront Processing Fee | charge: Rs.2.0 Rs. 2,500/- per Car Ijarah Case"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p20:t1:r0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5?",
+    "changes": "cell_edit V charge"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1766,11 +2038,18 @@
      "text": "M – Meezan Plus Account › (i) — Meezan Plus Account – SMS Alert (ADC – Digital Alerts Only) | c2: Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p18:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "row_split N"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1809,11 +2088,18 @@
      "text": "B - Inland Letter of Credit › From To › 5,500,001 — 6,000,000 | per quarter or part thereof: 46,000 | subsequent quarter or part thereof: 23,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p9:t0:r42"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1852,11 +2138,18 @@
      "text": "B - Inland Letter of Credit › 4,500,001 — 5,000,000 | per quarter or part thereof: 42,750 | subsequent quarter or part thereof: 21,375"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p8:t0:r54"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1895,11 +2188,18 @@
      "text": "Charges › U – Communication Tariff — (vi) SWIFT Charges — Revision in Charges | page: 19"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p21:x0:r21"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1938,11 +2238,18 @@
      "text": "Amount in PKR › 6,000,001 — 6,500,000 | 1st quarter or part thereof: 31,250 | subsequent quarters or part thereof: 15,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p5:t0:r53"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1981,11 +2288,18 @@
      "text": "B - Inland Letter of Credit › From To › 92,500,001 — 95,000,000 | per quarter or part thereof: 750,000 | subsequent quarter or part thereof: 375,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p9:t0:r57"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2024,11 +2338,18 @@
      "text": "V - Capital Market › (iv) Ordinary Mail › Local | charge: Rs. 25/- per 50 grams or part thereof."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p21:x0:r23"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2067,11 +2388,18 @@
      "text": "Amount in PKR › 500,001 — 800,000 | 1st quarter or part thereof: 3,250 | subsequent quarters or part thereof: 1,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p5:t0:r15"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2110,11 +2438,18 @@
      "text": "cases › (iv) — Stop Payment charges: (a) Pay order / CDR (b) Demand Draft (Local) | c2: Rs.300/- (Flat) per instrument Rs.300/- per instrument Plus Courier charges"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p14:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2153,12 +2488,20 @@
      "text": "N - Meezan Roshan Digital Account › (v) MasterCard Debit Card Fees › (xii) Legal Documentation Charges | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p19:x0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   }
  ],
- "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)"
+ "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
+ "method": "AI pre-label (Claude) checked and corrected by the labeller against the PDF"
 }

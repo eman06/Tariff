@@ -1,0 +1,462 @@
+{
+ "pair": "alfalah_2025h2__2026h1",
+ "split": "test",
+ "labeller": "Ali",
+ "method": "AI pre-label (Claude) checked and corrected by the labeller against the PDF",
+ "items": [
+  {
+   "old": "alfalah_2025h2:p37:t0:r29",
+   "new": "alfalah_2026h1:p40:t0:r29",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 1,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p27:t0:r10",
+   "new": "alfalah_2026h1:p30:t0:r2",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 2,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p46:t0:r5",
+   "new": "alfalah_2026h1:p49:t0:r2",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 3,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p64:x0:r43",
+   "new": "alfalah_2026h1:p67:t0:r17",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_merge",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 4,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p16:t0:r2",
+   "new": "alfalah_2026h1:p19:t0:r2",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 5,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p18:t0:r16",
+   "new": "alfalah_2026h1:p21:t0:r16",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 200/-",
+     "new": "Rs. 250/-"
+    }
+   ],
+   "from_item": 6,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p59:t0:r15",
+   "new": "alfalah_2026h1:p62:t0:r15",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 7,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p20:t0:r27",
+   "new": "alfalah_2026h1:p23:t0:r26",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 8,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p44:t0:r1",
+   "new": "alfalah_2026h1:p47:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": "label",
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": "label",
+     "old": null,
+     "new": null
+    },
+    {
+     "operation": "row_rename",
+     "impact": "A",
+     "secondary": [],
+     "column": "label",
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 9,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p61:t0:r4",
+   "new": "alfalah_2026h1:p64:t0:r4",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 10,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p17:t0:r22",
+   "new": "alfalah_2026h1:p20:t0:r3",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 11,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p56:t0:r1",
+   "new": "alfalah_2026h1:p59:t0:r0.0",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 12,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p30:t0:r5",
+   "new": "alfalah_2026h1:p33:t0:r5",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 13,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p15:t0:r18",
+   "new": "alfalah_2026h1:p18:t0:r8",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 14,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p20:t0:r12",
+   "new": "alfalah_2026h1:p23:t0:r11",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 15,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p49:t0:r5",
+   "new": "alfalah_2026h1:p52:t0:r4",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 16,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p48:t0:r1",
+   "new": "alfalah_2026h1:p51:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 17,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p18:t0:r13",
+   "new": "alfalah_2026h1:p21:t0:r13",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 18,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p20:t0:r2",
+   "new": "alfalah_2026h1:p23:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 20,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p60:t0:r1",
+   "new": "alfalah_2026h1:p63:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 21,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p48:t0:r7",
+   "new": "alfalah_2026h1:p51:t0:r7",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 22,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p60:t0:r7",
+   "new": "alfalah_2026h1:p62:t0:r14",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 24,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p25:t0:r13",
+   "new": "alfalah_2026h1:p28:t0:r12",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [
+      "C"
+     ],
+     "column": "label",
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 25,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p64:x0:r15",
+   "new": "alfalah_2026h1:p67:t0:r9",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 28,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p61:t0:r16",
+   "new": "alfalah_2026h1:p64:t0:r16",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 30,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p61:t0:r8",
+   "new": "alfalah_2026h1:p64:t0:r8",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 31,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p46:t0:r7",
+   "new": "alfalah_2026h1:p49:t0:r4",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_merge",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 32,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p16:t0:r3",
+   "new": "alfalah_2026h1:p19:t0:r3",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 33,
+   "edited": false
+  },
+  {
+   "old": null,
+   "new": "alfalah_2026h1:p68:t0:r5.1",
+   "align_label": "added",
+   "changes": [
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 36,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p66:t0:r10",
+   "new": "alfalah_2026h1:p70:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 37,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p63:t0:r22",
+   "new": "alfalah_2026h1:p66:t0:r22",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 38,
+   "edited": false
+  },
+  {
+   "old": null,
+   "new": "alfalah_2026h1:p68:t0:r5.0",
+   "align_label": "added",
+   "changes": [
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 39,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p37:t0:r26",
+   "new": "alfalah_2026h1:p40:t0:r26",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 40,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p66:t0:r3",
+   "new": "alfalah_2026h1:p69:t0:r12",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 41,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p68:t0:r1",
+   "new": "alfalah_2026h1:p71:t0:r3",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_split",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 43,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p30:t0:r6",
+   "new": "alfalah_2026h1:p33:t0:r6",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "S",
+     "secondary": [
+      "C"
+     ],
+     "column": "c1",
+     "old": "STF/Medium/Long Term Finance: Penal markup @ Rs. 0.82/- per 1,000/- daily products on the bill amount shall be charged as per the arrangement approved by the Credit & Business authorities excluding NPL/Classified account from the date of classification.",
+     "new": "STF/Medium/Long Term Finance: Penal markup @ Rs. 0.82/- per 1,000/- daily products on the overdue principal amount shall be charged"
+    }
+   ],
+   "from_item": 44,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p62:t0:r10",
+   "new": "alfalah_2026h1:p65:t0:r10",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 45,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p25:t0:r14",
+   "new": "alfalah_2026h1:p28:t0:r14",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 46,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p59:t0:r11",
+   "new": "alfalah_2026h1:p63:t0:r15",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 47,
+   "edited": false
+  },
+  {
+   "old": "alfalah_2025h2:p57:t0:r1",
+   "new": "alfalah_2026h1:p60:t0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free",
+     "new": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free",
+     "new": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free",
+     "new": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "C",
+     "secondary": [],
+     "column": "c1",
+     "old": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free",
+     "new": "Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    }
+   ],
+   "from_item": 49,
+   "edited": false
+  }
+ ]
+}

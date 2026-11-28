@@ -11,6 +11,7 @@ date and re-check items labelled before the change.
   together, a fragment), still label what the row *mostly* contains and tick `bad_extraction: true`.
 - Labels are made without looking at what any system predicted. The templates list candidates in random order
   and never mark the system's choice.
+  Exception (see "Changes to this guideline"): the main labeller checked AI pre-labels; the second labeller did not.
 - Dev pair (`alfalah_2025h1__2025h2`) is for tuning prompts and thresholds. Test pairs are everything else in
   `flow_b/pairs.json`. Never copy test examples into prompts or few-shot files.
 
@@ -86,3 +87,9 @@ At least 300 gold row pairs over the pairs, and at least 150 gold changes. Sprea
 - 2026-11-29, before labelling (1 Meezan alignment item existed; no change labels): aligned with proposal §13.6 Table 20.
   Min/max split between V and C; eligibility under C vs A; tax inclusion under S; channel under A;
   added `header_change`, `table_add`, `table_remove`; stated that the main label is the one scored.
+- 2026-11-29: main labels are AI pre-labels checked by the labeller. Claude (Anthropic) wrote a first answer for every
+  sampled item (`flow_b/gold/ai_prelabels.md`); Ali checked each one against the PDF and corrected it in that file;
+  `python -m flow_b.gold.tool apply-review` imports the result. Each gold item keeps the AI answer (`ai_prelabel`) and an
+  `edited` flag. The pipeline's own models (rules, Qwen3-8B, Gemini) were never shown. Second-labeller copies are blind:
+  no AI answer and no first label. Threat: anchoring on the AI answer can inflate agreement with it; the edit rate and the
+  blind kappa are reported.

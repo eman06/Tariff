@@ -1,0 +1,496 @@
+{
+ "pair": "meezan_2026h2__2027h1",
+ "split": "test",
+ "labeller": "Ali",
+ "method": "AI pre-label (Claude) checked and corrected by the labeller against the PDF",
+ "items": [
+  {
+   "old": "meezan_2026h2:p22:x0:r5",
+   "new": "meezan_2027h1:p22:x0:r5",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 1,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p15:x0:r30",
+   "new": "meezan_2027h1:p16:x0:r1",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "footnote_change",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 2,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r41",
+   "new": "meezan_2027h1:p4:t0:r41",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 3,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p8:t0:r34",
+   "new": "meezan_2027h1:p8:t0:r34",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 4,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p11:t0:r8",
+   "new": "meezan_2027h1:p11:t0:r8",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 5,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r17",
+   "new": "meezan_2027h1:p13:t0:r14",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 6,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r33",
+   "new": "meezan_2027h1:p7:t0:r33",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 7,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p14:t0:r1",
+   "new": "meezan_2027h1:p14:t0:r4",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 8,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r28",
+   "new": "meezan_2027h1:p4:t0:r28",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 9,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r55",
+   "new": "meezan_2027h1:p7:t0:r55",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 10,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p12:t0:r6",
+   "new": "meezan_2027h1:p12:t0:r6",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 11,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r2",
+   "new": "meezan_2027h1:p7:t0:r2",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 12,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p18:x0:r20",
+   "new": "meezan_2027h1:p18:x0:r29",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs. 3,750 on Meezan Visa Infinite Card will be levied if Premium Customer not maintaining eligibility criteria of said debit",
+     "new": "Rs. 4,150 on Meezan Visa Infinite Card will be levied if Premium Customer not maintaining eligibility"
+    }
+   ],
+   "from_item": 13,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p11:t0:r3",
+   "new": "meezan_2027h1:p11:t0:r3",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 14,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r4",
+   "new": "meezan_2027h1:p13:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 15,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r7",
+   "new": "meezan_2027h1:p4:t0:r7",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 16,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r52",
+   "new": "meezan_2027h1:p4:t0:r52",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 17,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r15",
+   "new": "meezan_2027h1:p13:t0:r12",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 18,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p20:x0:r15",
+   "new": "meezan_2027h1:p20:x0:r15",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 19,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r7",
+   "new": "meezan_2027h1:p13:t0:r4",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 20,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r40",
+   "new": "meezan_2027h1:p7:t0:r40",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 21,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r55",
+   "new": "meezan_2027h1:p4:t0:r55",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 22,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r1",
+   "new": null,
+   "align_label": "removed",
+   "changes": [
+    {
+     "operation": "row_remove",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 23,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r47",
+   "new": "meezan_2027h1:p7:t0:r47",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 24,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p15:x0:r11",
+   "new": "meezan_2027h1:p15:t0:r5",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.18/- per session",
+     "new": null
+    },
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": "charge",
+     "old": "Rs.18/- per session",
+     "new": null
+    }
+   ],
+   "from_item": 25,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p19:t0:r1",
+   "new": "meezan_2027h1:p19:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 26,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p8:t0:r24",
+   "new": "meezan_2027h1:p8:t0:r24",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 27,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p8:t0:r23",
+   "new": "meezan_2027h1:p8:t0:r23",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 28,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r10",
+   "new": "meezan_2027h1:p13:t0:r7",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 29,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r52",
+   "new": "meezan_2027h1:p7:t0:r52",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 30,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p7:t0:r56",
+   "new": "meezan_2027h1:p7:t0:r56",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 31,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r42",
+   "new": "meezan_2027h1:p4:t0:r42",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 32,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p11:t0:r9",
+   "new": "meezan_2027h1:p11:t0:r9",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 33,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p19:t0:r0",
+   "new": "meezan_2027h1:p19:t0:r0",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 34,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r29",
+   "new": "meezan_2027h1:p4:t0:r29",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 35,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p9:x0:r31",
+   "new": "meezan_2027h1:p9:x0:r27",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "At actual, minimum Rs. 7,000/- per 500 grams",
+     "new": "At actual, minimum Rs. 8,750/- per 500 grams"
+    },
+    {
+     "operation": "row_move",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 36,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p10:x0:r5",
+   "new": "meezan_2027h1:p10:x0:r5",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 37,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p21:t0:r1",
+   "new": "meezan_2027h1:p21:t0:r1",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 38,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p6:x0:r9",
+   "new": "meezan_2027h1:p6:x0:r7",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 39,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p20:x0:r3",
+   "new": "meezan_2027h1:p20:x0:r3",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 40,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p18:x0:r5",
+   "new": "meezan_2027h1:p18:x0:r14",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 41,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p8:t0:r58",
+   "new": "meezan_2027h1:p8:t0:r58",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 42,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p8:t0:r17",
+   "new": "meezan_2027h1:p8:t0:r17",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 43,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r23",
+   "new": "meezan_2027h1:p4:t0:r23",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 44,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p6:x0:r4",
+   "new": "meezan_2027h1:p6:x0:r2",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": "0.18%, minimum Rs. 2,500/-",
+     "new": "0.2%, minimum Rs. 2,500/- (Consignment basis)"
+    }
+   ],
+   "from_item": 45,
+   "edited": false
+  },
+  {
+   "old": null,
+   "new": "meezan_2027h1:p9:x0:r23",
+   "align_label": "added",
+   "changes": [
+    {
+     "operation": "row_add",
+     "impact": "A",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 46,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r25",
+   "new": "meezan_2027h1:p4:t0:r25",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 47,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p4:t0:r32",
+   "new": "meezan_2027h1:p4:t0:r32",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 48,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p13:t0:r20",
+   "new": "meezan_2027h1:p13:t0:r20",
+   "align_label": "matched",
+   "changes": [
+    {
+     "operation": "row_rename",
+     "impact": "N",
+     "secondary": [],
+     "column": null,
+     "old": null,
+     "new": null
+    }
+   ],
+   "from_item": 49,
+   "edited": false
+  },
+  {
+   "old": "meezan_2026h2:p19:t1:r2",
+   "new": "meezan_2027h1:p19:t1:r2",
+   "align_label": "matched",
+   "changes": [],
+   "from_item": 50,
+   "edited": false
+  }
+ ]
+}

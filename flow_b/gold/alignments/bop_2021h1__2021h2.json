@@ -4,7 +4,7 @@
  "old_doc": "bop_2021h1",
  "new_doc": "bop_2021h2",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Ali",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,11 +46,18 @@
      "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Early Payment (Unit Purchase Option) | c3: No restrictions on early payment/unit purchase."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p25:t0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "row_move N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -91,9 +98,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -132,11 +144,16 @@
      "text": "Asaan Current Account › BOP Kissan Dost Current Account | c0: 8"
     }
    ],
-   "label": null,
+   "label": "removed",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "r",
+    "changes": "row_remove N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -175,11 +192,18 @@
      "text": "II- › Universal Cheque a) Issuance of Univeral Cheque — Yes | c0: 1) | c3: i) Through A/c Rs. 300/- (Flat) irrespective of current or saving account. ii) Charges for issuance of Universal Cheque for payment of fee/dues in favour of Educational Institutions, HEC/Board etc.0.50% of fee/dues or Rs.25/- per instrument, whichever is less. (Free as per product features of BTA, LCA & YEA if qualified.)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p12:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -218,11 +242,18 @@
      "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Godown Rent — No | c0: a) | c2: 102060103 | c3: Actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p13:t0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -261,11 +292,18 @@
      "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › TRACTOR | c0: 1"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p14:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -306,9 +344,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -347,11 +390,18 @@
      "text": "II- › b) Cancellation of Univeral Cheque for Account Holder For Non account holders — Yes | c3: Rs.350/- (Flat) per UC Rs.600/- (Flat) per UC"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p12:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -390,11 +440,18 @@
      "text": "II- › International Balance inquiry | c2: N/A | c3: Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p20:t0:r9"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -433,11 +490,18 @@
      "text": "II- › II) — | c3: a) Rs.1000/- Flat"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p11:t0:r15"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -476,11 +540,18 @@
      "text": "II- › note | note: The below are standard charges which may be customized/increased/decreased based on individual approval of a loan or terms of MOU/arrangement agreed with particular organization on case to case basis. S- PERSONAL LOANS"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p14:t0:r12"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -519,11 +590,18 @@
      "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Early Payment (Unit Purchase Option) | c3: No restrictions on early payment/unit purchase."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p3:t0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "row_move N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -562,11 +640,18 @@
      "text": "II- › T- SMART ADVANCE CASH › Late Payment Charges — Yes | c2: 102060524 | c3: 2.5% of Loan Availed on Monthly Basis"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p2:t0:r23"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -605,11 +690,18 @@
      "text": "II- › Charges 1-5 may be wavied/negotiated with the approval from the relvant approving authority/committee. › Over Rs. 10(M) to Rs.50(M) | c0: 5"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p13:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "cell_edit C c3 ?"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -648,11 +740,18 @@
      "text": "II- › a) IMPORTS › R- SONEY PE SUHAGA (Financing Against Gold/Gold Ornaments) › ECIB Charges | o mobile banking charges#3: Rs. 50/- per eCIB report"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p21:t0:r22"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "cell_edit C charge"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -691,11 +790,18 @@
      "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Income estimation charges — No | c2: N/A | c3: At Actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p14:t0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -734,11 +840,18 @@
      "text": "E | c1: CHARGES ON MAINTENANCE OF FOREIGN CURRENCY A/Cs"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p2:t0:r6"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -777,11 +890,18 @@
      "text": "A | c1: IMPORTS"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p12:t0:r21"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -820,11 +940,18 @@
      "text": "II- › Insurance & Tracker Cost — No | c2: N/A | c3: At Actual, to be paid by lessee"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p15:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -863,11 +990,18 @@
      "text": "II- › Mobile Banking Subscription/Annual Charges | c2: N/A | c3: Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p21:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "cell_edit V charge"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -906,11 +1040,18 @@
      "text": "II- › SWIFT Charges | c0: 5 | c3: PKR 1000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p12:t0:r6"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none ?"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -949,11 +1090,18 @@
      "text": "8) — Markup on Import Bills under Letter of Credit. (Mark up is to be charged on Daily Product basis from the date of negotiation till the date of payment /retirement of bill.) — No | c3: a) SIGHT BILLS 1) If retired within 10 days from date of negotiation / remittance, Ps.44/ Rs.1000 per day or as per approval"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p2:t0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4?",
+    "changes": "row_move N ?"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -992,11 +1140,18 @@
      "text": "II- › e) — Intercity clearing through NIFT — Yes | c3: Rs.300/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p12:t0:r10"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1037,9 +1192,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1078,11 +1238,18 @@
      "text": "II- › ADC Charges for staff | c0: 16 | c3: FREE"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p11:t0:r9"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1121,11 +1288,18 @@
      "text": "II- › Note: No Provincial Tax / FED for branches operating in Islamabad, AJK, Tribal Areas and Gilgit-Baltistan › Fee and charges in respect of Project Financing in addition to mark- up/return on investment. — Yes | c0: 1 | 3 telegram trunk call charges will be extra if fate of the instrument is asked by telephone fax#3: 1) Application/Evaluation/ Appraisal Fee Negotiable on case to case basis. To be recovered as per terms and conditions negotiated with the customer. 2) Commitment Fee 1.0% of the undisbursed amount at the end of availability period. 3) Legal Documentation Fee At actual 4) Proj"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p16:t0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1164,11 +1338,18 @@
      "text": "II- › X- SESEUY 1.0 › Warehouse charges for repossessed vehicle — No | w women on wheels wow#2: N/A | w women on wheels wow#3: Actual (Max. Rs.500/- per day)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p24:t0:r18"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1207,11 +1388,18 @@
      "text": "II- › U- CONSUMER AUTO LEASE (CarGar) › Early Termination / Pre Payment Penalty — Yes | c2: 102061022 | c3: 5% of Principal outstanding against lease/loan account. (However, if the customer repays in order to obtain finance for new vehicle no penalty shall be charged)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p2:t0:r24"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1250,11 +1438,18 @@
      "text": "II- › Extra Large | c3: Rs.11310/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p17:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1293,11 +1488,18 @@
      "text": "II- › AB- ASHIANA HOUSING FINANCE › Processing Fee (Non Refundable) Including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c2: 102060514 | c3: Rs. 4,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p15:t0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1336,11 +1538,18 @@
      "text": "II- › Registration charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p24:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1381,9 +1590,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1422,11 +1636,18 @@
      "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Muqaddum Charges | c0: e) | c3: At Actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p14:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1465,11 +1686,18 @@
      "text": "II- › 2 (i) Cheque return unpaid in outward clearing same day intercity › (ii) Cheques received in inward clearing and returned unpaid › Note: No Provincial Tax / FED for branches operating in Islamabad, AJK, Tribal Areas and Gilgit-Baltistan › Account closing charges (where the account is being closed at the request of the customer) except PLS deposit accounts, Asaan Accounts and Asaan Remittance Accounts — Yes | c0: 13 | c3: Rs.150/- (Except Govt A/C, Zakat committees, students, Mustehqeen-e- Zakat, Salary A/Cs Of Govt/Semi Govt.employees, Pensioner's account (only for salary/pension purpose"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p19:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1508,11 +1736,18 @@
      "text": "II- › *For back to back guarantee minimum USD 175 plus FED/PST and stamps or as negotiated by FID on case to case basis. › Service Charges for handling claims lodged by beneficiary. a) Guarantee on customer request in Pakistan b) Guarantee issued by Banks abroad at our request c) For back to back guarantees — Yes | c0: IV) | c3: Rs.1800/- Flat To be negotiated by respective business and FID on case to case basis USD 175 PLUS FED/PST and stamps (at actual) or as negotiated by FID on case to case basis."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p18:t0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1551,11 +1786,18 @@
      "text": "II- › SWIFT Charges | c0: 5 | c3: PKR 1000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p8:t0:r13"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1594,11 +1836,18 @@
      "text": "II- › AB- ASHIANA HOUSING FINANCE › Processing Fee (Non Refundable) Including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c3: Rs. 4,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p22:t0:r12"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1637,11 +1886,18 @@
      "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3% of Principal Amount"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p16:t0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1680,11 +1936,18 @@
      "text": "II- › note | note: Note: Key deposit to be taken from BTA account holders, availing lockers facility, regardless of maintaining Monthly Average Balance of Rs.1,000,000/- and above"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p3:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1723,11 +1986,18 @@
      "text": "EXPORT REFINANCE › ii) If retired after 3 days but within 20 days of lodgment — No | c3: Ps. 56/1,000 per day or as per approval"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p9:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1766,11 +2036,18 @@
      "text": "II- › *For back to back guarantee minimum USD 175 plus FED/PST and stamps or as negotiated by FID on case to case basis. › Issuance of SBP/NBP cheques — Yes | c0: 4 | c3: Rs.500/- per cheque No charges if issued to Banks/DFIs & Corporate Customers"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p18:t0:r30"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1809,11 +2086,18 @@
      "text": "II- › Late Payment Penalties — Yes | c2: 102061030 | c3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p22:t0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1852,11 +2136,18 @@
      "text": "II- › Note: No Provincial Tax / FED for branches operating in Islamabad, AJK, Tribal Areas and Gilgit-Baltistan › Marking of Lien on securities issued by the Bank for other Banks — Yes | c0: 17 | c3: Rs. 750/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p19:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1895,11 +2186,18 @@
      "text": "P | c1: CHARGES FOR ON LINE BANKING"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p5:x0:r6"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1938,11 +2236,18 @@
      "text": "B | c1: EXPORTS"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p3:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1983,9 +2288,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2024,11 +2334,18 @@
      "text": "II- › Y- APNA ROZGAR SCHEME › Vehicle Insurance & Tracker Cost — No | w women on wheels wow#2: N/A | w women on wheels wow#3: Actual - charged by insurance company"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p4:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2067,11 +2384,19 @@
      "text": "O- MOBILE BANKING CHARGES › O- MOBILE BANKING CHARGES › Initial Registration fee * (including 1st year subscription) | charge: PKR 400/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "merged",
+   "partners": [
+    "bop_2021h1:p21:x0:r2",
+    "bop_2021h1:p21:x0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "g 5,6",
+    "changes": "6: row_merge N; cell_edit V charge | 5: row_merge N; cell_edit V charge"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2112,9 +2437,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2153,12 +2483,20 @@
      "text": "II- › Y- APNA ROZGAR SCHEME › Late/Non-Payment Penalty — Yes | w women on wheels wow#2: 102061045 | w women on wheels wow#3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p25:t0:r11"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "row_move N"
+   },
+   "edited": false
   }
  ],
- "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)"
+ "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
+ "method": "AI pre-label (Claude) checked and corrected by the labeller against the PDF"
 }

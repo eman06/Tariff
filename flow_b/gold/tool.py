@@ -5,6 +5,7 @@
     python -m flow_b.gold.tool changes --pair meezan_2025h2__2026h1 [--who Ali]      # change labels
     python -m flow_b.gold.tool second  --pair meezan_2025h2__2026h1                  # 20% copy for a 2nd labeller
     python -m flow_b.gold.tool label   --pair ... --second --who Umaima              # 2nd labeller works on the copy
+    python -m flow_b.gold.tool apply-review [--who Ali]                      # import the checked ai_prelabels.md
     python -m flow_b.gold.tool kappa
     python -m flow_b.gold.tool status
 
@@ -16,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import re
 from datetime import date
 from pathlib import Path
 
@@ -205,17 +207,153 @@ def cmd_changes(a) -> None:
     print("done")
 
 
+# ------------------------------------------------------------------ import the checked AI pre-labels
+REVIEW = GOLD / "ai_prelabels.md"
+
+
+def _parse_align(s: str, it: dict) -> dict:
+    s = s.replace("?", "").strip()
+    bad = s.startswith("b ") or s == "b"
+    if bad:
+        s = s[1:].strip()
+    out = {"label": None, "partners": [], "unsure": False, "bad_extraction": bad}
+    if s == "u":
+        out["unsure"] = True
+        return out
+    if s in ("r", "a"):
+        out["label"] = ALIGN_LABELS[s]
+        return out
+    cmd, _, rest = s.partition(" ")
+    if cmd in ("s", "g", "m") and rest:
+        pick = rest
+    elif s[:1].isdigit():
+        cmd, pick = "m", s
+    else:
+        raise ValueError(f"bad align value {s!r}")
+    for tok in pick.replace(" ", "").split(","):
+        if tok.isdigit() and 1 <= int(tok) <= len(it["candidates"]):
+            out["partners"].append(it["candidates"][int(tok) - 1]["id"])
+        elif ":" in tok:
+            out["partners"].append(tok)
+        else:
+            raise ValueError(f"bad partner {tok!r}")
+    out["label"] = {"m": "matched", "s": "split", "g": "merged"}[cmd]
+    return out
+
+
+def _parse_changes(s: str) -> list[dict]:
+    s = s.replace("?", "").strip()
+    if s in ("", "none"):
+        return []
+    out = []
+    for part in s.split(";"):
+        p = part.split()
+        if not p:
+            continue
+        imp = p[1].upper().split("+") if len(p) > 1 else []
+        if p[0] not in OPS or not imp or any(i not in "NVCAS" or len(i) != 1 for i in imp):
+            raise ValueError(f"bad change {part.strip()!r}")
+        out.append({"operation": p[0], "impact": imp[0], "secondary": imp[1:], "column": p[2] if len(p) > 2 else None})
+    return out
+
+
+def _change_groups(s: str, it: dict, partners: list[str]) -> dict[str, list[dict]]:
+    """'5: ...; ... | 3: ...' -> {partner id: changes}; without a prefix all changes go to the first partner."""
+    groups = {}
+    for g in s.split("|"):
+        k, sep, rest = g.partition(":")
+        if sep and k.strip().isdigit():
+            groups[it["candidates"][int(k) - 1]["id"]] = _parse_changes(rest)
+        else:
+            groups[partners[0] if partners else None] = _parse_changes(g)
+    return groups
+
+
+def cmd_apply_review(a) -> None:
+    text = REVIEW.read_text(encoding="utf-8")
+    blocks = re.split(r"^### ", text, flags=re.M)[1:]
+    by_pair: dict[str, dict[int, dict]] = {}
+    errors = []
+    for b in blocks:
+        m = re.match(r"(\S+) #(\d+)", b)
+        ai = re.search(r"^AI: align `([^`]*)` · changes `([^`]*)`", b, re.M)
+        al = re.search(r"^- align: `([^`]*)`", b, re.M)
+        ch = re.search(r"^- changes: `([^`]*)`", b, re.M)
+        if not (m and ai and al and ch):
+            errors.append(f"cannot read block: {b[:60]!r}")
+            continue
+        by_pair.setdefault(m.group(1), {})[int(m.group(2))] = {
+            "ai": (ai.group(1), ai.group(2)), "you": (al.group(1), ch.group(1))}
+    edited, writes = 0, []
+    for pid, rows in by_pair.items():
+        p = _pair(pid)
+        old, new = pair_rows(p)
+        fa = _f(pid, "align")
+        g = _load(fa)
+        g["labeller"] = a.who
+        g["method"] = "AI pre-label (Claude) checked and corrected by the labeller against the PDF"
+        units, seen = [], set()
+        for k, it in enumerate(g["items"], 1):
+            r = rows.get(k)
+            if r is None:
+                errors.append(f"{pid} #{k}: missing in review file")
+                continue
+            edited += r["ai"] != r["you"]
+            try:
+                lab = _parse_align(r["you"][0], it)
+                groups = {} if lab["unsure"] else _change_groups(r["you"][1], it, lab["partners"])
+            except (ValueError, IndexError) as e:
+                errors.append(f"{pid} #{k}: {e}")
+                continue
+            it.update(lab)
+            it["ai_prelabel"] = {"align": r["ai"][0], "changes": r["ai"][1]}
+            it["edited"] = r["ai"] != r["you"]
+            if lab["unsure"] or lab["label"] is None:
+                continue
+            if lab["label"] in ("removed", "added"):
+                pairs = [(it["id"], None)] if it["side"] == "old" else [(None, it["id"])]
+            else:
+                pairs = [((it["id"], q) if it["side"] == "old" else (q, it["id"])) for q in lab["partners"]]
+            for o, n in pairs:
+                if (o, n) in seen:
+                    continue
+                seen.add((o, n))
+                partner = n if it["side"] == "old" else o
+                key = partner if partner in groups else (None if None in groups else partner)
+                chs = groups.get(key, [])
+                ro, rn = old.get(o) if o else None, new.get(n) if n else None
+                for c in chs:
+                    col = c["column"]
+                    c["old"] = ro.values.get(col) if ro and col else None
+                    c["new"] = rn.values.get(col) if rn and col else None
+                units.append({"old": o, "new": n, "align_label": lab["label"], "changes": chs,
+                              "from_item": k, "edited": it["edited"]})
+        writes.append((fa, g, _f(pid, "change"), {"pair": pid, "split": p["split"], "labeller": a.who,
+                                                   "method": g["method"], "items": units}))
+    if errors:
+        print("nothing written; fix these lines in", REVIEW)
+        print("\n".join(errors))
+        raise SystemExit(1)
+    for fa, g, fc, ch in writes:
+        _save(fa, g)
+        _save(fc, ch)
+    print(f"imported {sum(len(v) for v in by_pair.values())} items from {REVIEW.name}; you changed {edited}")
+    cmd_status(a)
+
+
 # ------------------------------------------------------------------ second labeller and kappa
 def cmd_second(a) -> None:
     rng = random.Random(a.seed)
     src = _load(_f(a.pair, "align"))
-    items = [dict(it, label=None, partners=[], unsure=False, comment="") for it in src["items"]]
+    blind = ("ai_prelabel", "edited")
+    items = [{**{k: v for k, v in it.items() if k not in blind}, "label": None, "partners": [], "unsure": False,
+              "bad_extraction": False, "comment": ""} for it in src["items"]]
     k = max(1, round(0.2 * len(items)))
-    _save(_f(a.pair, "align", True), {**src, "labeller": None, "items": rng.sample(items, k)})
+    _save(_f(a.pair, "align", True), {**src, "labeller": None, "method": "blind second labelling", "items": rng.sample(items, k)})
     if _f(a.pair, "change").exists():
         ch = _load(_f(a.pair, "change"))
-        units = [dict(u, changes=None) for u in ch["items"]]
-        _save(_f(a.pair, "change", True), {**ch, "labeller": None, "items": rng.sample(units, max(1, round(0.2 * len(units))))})
+        units = [{"old": u["old"], "new": u["new"], "align_label": u["align_label"], "changes": None} for u in ch["items"]]
+        _save(_f(a.pair, "change", True), {**ch, "labeller": None, "method": "blind second labelling", "items": rng.sample(units, max(1, round(0.2 * len(units))))})
     print("second-labeller copies written (labels blanked)")
 
 
@@ -279,9 +417,10 @@ def main() -> None:
         s.add_argument("--second", action="store_true")
     s = sub.add_parser("second"); s.add_argument("--pair", required=True); s.add_argument("--seed", type=int, default=11)
     sub.add_parser("kappa"); sub.add_parser("status")
+    s = sub.add_parser("apply-review"); s.add_argument("--who", default="Ali")
     a = ap.parse_args()
     {"sample": cmd_sample, "label": cmd_label, "changes": cmd_changes, "second": cmd_second,
-     "kappa": cmd_kappa, "status": cmd_status}[a.cmd](a)
+     "kappa": cmd_kappa, "status": cmd_status, "apply-review": cmd_apply_review}[a.cmd](a)
 
 
 if __name__ == "__main__":

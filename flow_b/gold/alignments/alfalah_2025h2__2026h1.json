@@ -4,7 +4,7 @@
  "old_doc": "alfalah_2025h2",
  "new_doc": "alfalah_2026h1",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Ali",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,11 +46,18 @@
      "text": "Miscellaneous Charges › 17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee ADC SMS Alerts Internet Banking Safe Deposit Lockers Cheque Book Cash Withdrawal b) Above three withdrawals per month by cheque | c1: Rs. 50/- per withdrawal"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p40:t0:r29"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -89,11 +96,18 @@
      "text": "Advances/Finances › EEZEE Finance | c0: 6."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p30:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -132,11 +146,18 @@
      "text": "and Cheque Purchase › 1.d) Demand Draft through Debit of Account | c1: USD 15 or equivalent PKR + SWIFT charges. Additional 0.5% will be applicable only on cash amount deposited in FCY account, if the differential amount that is to be remitted is not maintained with the Bank for minimum period of 15 days."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p49:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -175,11 +196,18 @@
      "text": "Miscellaneous Charges › 24. Bank Alfalah Kashtkaar Current Account Cheque Book Debit Card Alfa Internet Banking E-Statements Online Transactions For PKR Current Accounts Loans | c1: First Cheque Book Free (25 leaves) Free Issuance of PayPak Debit Card Free Free Free Free on average balances above PKR 50,000/ for PKR accounts only Rs. 100/- initial balance and Rs. 10,000 monthly average balance (last 6 months) Rate breakup of up to 1% on Financing (avg balance of Rs 0.05 Mn) Waiver on Loan Processing Fee by up to 25% (avg balance of Rs 0.05 Mn)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p67:t0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "row_merge N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -218,11 +246,18 @@
      "text": "Imports › 6.c) EOL/OTT | c1: Up to Rs. 19.999M - Up to 0.2% or a minimum of PKR 4,700/- From Rs. 20M to Rs. 49.999M - Up to 0.2% or minimum of PKR 7,500/- Above Rs. 50M - Up to 0.2% or a minimum of PKR 10,000/- Or as per arrangement approved by the Bank’s Competent Authority."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p19:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -261,11 +296,18 @@
      "text": "Imports › 1.j) FI Issuance | c1: Rs. 100/- per transaction"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p21:t0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "cell_edit V c1"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -304,11 +346,18 @@
      "text": "Digital Banking › 2. UnionPay Chip Card › ii) Card Replacement Fee* | note fees will be applicable on all branchless banking carded wallet products#1: PKR 1,500/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p62:t0:r15"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6?",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -347,11 +396,18 @@
      "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1.f) Sales Tax FED/Sales Tax Invoice Certificate | c1: Rs. 360/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p23:t0:r26"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -390,11 +446,18 @@
      "text": "Visa/MasterCard/AMEX Card › ii) Annual Fee | c1: Rs. 2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p47:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "row_add A label; row_add A label; row_rename A label ?"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -433,11 +496,18 @@
      "text": "Digital Banking › 1. PayPak Chip Card › vii) IBFT Sending | note fees will be applicable on all branchless banking carded wallet products#1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p64:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3?",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -476,11 +546,18 @@
      "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1.a) Issuance — part thereof. | c1: Minimum Rs. 2,000/- or as per arrangement approved by the Credit and Business authorities."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p20:t0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -519,11 +596,18 @@
      "text": "Miscellaneous Charges › 17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee ADC SMS Alerts Internet Banking Safe Deposit Lockers Cheque Book Cash Withdrawal b) Above three withdrawals per month by cheque | c1: Rs. 50/- per withdrawal"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p59:t0:r0.0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none ?"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -562,11 +646,18 @@
      "text": "Advances/Finances › i) Processing Fee | c2: 1% of approved limit or Min. Rs. 10,000 whichever is higher - for fresh loans or as approved by Approving authority."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p33:t0:r5"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -605,11 +696,18 @@
      "text": "Imports › ii) LCs to be issued against 100% cash margin | c1: As per arrangement with the customer approved by the Credit and Business authorities."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p18:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -648,11 +746,18 @@
      "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1.c) Acceptance Commission | c1: a) Rs. 600 (flat) per bill charged at the time of retirement of bills."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p23:t0:r11"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -691,11 +796,18 @@
      "text": "Visa/MasterCard/AMEX Card › i) Processing Fee Processing Fee (local salaried) Processing Fee (self-employed/businessperson) Processing Fee (expatriate customer) Processing Fee (Bank Alfalah Green Energy / Home Solar Financing) For All Customers and Amounts Low Cost Segment Processing Fee (For all segments) Processing Fee - Roshan Apna Ghar (Home Finance for RDA Customer) Processing Fee - Instant Solar Finance (For All Customers and Amounts) Processing Fee - Mera Ghar Mera Ashiana (MGMA) ii) Evaluation Charges iii) Documentation Charges iv) Late Payment Charges (For All Home Finance Products) v"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p52:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -734,11 +846,18 @@
      "text": "C. Sale/Purchase of Securities, › 1.a) — Fee for Safe Deposit Lockers | c2: (To be recovered in advance or at commencement of the period for a year)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p51:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -777,11 +896,18 @@
      "text": "Exports › 4.n) Issuance of business performance certificate of previous years | c1: Rs. 1,000/- per certificate"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p21:t0:r13"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -822,9 +948,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -863,11 +994,18 @@
      "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 2.b) Clean (including cheques) | c1: 10,000/- Rs. 1,000/- flat on bill equivalent of"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p23:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -906,11 +1044,18 @@
      "text": "Digital Banking › 2. UnionPay Chip Card › viii) Arbitration Charges — 51 | note fees will be applicable on all branchless banking carded wallet products#1: US$ 500"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p63:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -949,11 +1094,18 @@
      "text": "and Safe Deposit Lockers › i) Small | c1: *Rent Rs. 7,000/- per annum"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p51:t0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -994,9 +1146,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1035,11 +1192,18 @@
      "text": "Miscellaneous Charges › 23. Freelancer Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements | c1: Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p62:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3?",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1078,11 +1242,18 @@
      "text": "Advances/Finances › i) Processing Fee (Up-front with LAF) — New facility/enhancement/renewal with enhancement Up to Rs. 4.999M - PKR 4,000/- From Rs. 5M to Rs. 9.999M - PKR 6,500/- From Rs. 10M to Rs. 200M - PKR 10,000/- | c3: 52023"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p28:t0:r12"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6?",
+    "changes": "cell_edit V+C label"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1123,9 +1294,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1166,9 +1342,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1207,11 +1388,18 @@
      "text": "Roshan Digital Account › Inter Bank Fund Transfer (local) | c0: 13 | c2: Free | c3: Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p67:t0:r9"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1252,9 +1440,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1293,11 +1486,18 @@
      "text": "Digital Banking › x) Online Collection of Govt Taxes PKR 0 - 50,000** | note fees will be applicable on all branchless banking carded wallet products#1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p64:t0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1336,11 +1536,18 @@
      "text": "Consumer Banking › i) Basic Card Issuance/Annual Fee | c1: Rs. 3500/- per Classic / AKK Debit Card Per Year Rs. 5,000/- per Gold / AKF Debit Card Per Year Rs. 2,800/- per Unioun Pay Co-badged Classic Debit Card per Year Rs. 3,500/- per Unioun pay Co-badged Gold Debit Card per Year Rs. 7,000/- per Unioun pay Co-badged Platinum Debit Card per Year Rs. 5,000/- per Pehchaan Debit Card Per Year Rs. 10,000/- per Platinum Debit Card Per Year Rs. 22,000/- per Signature Debit Card Per Year Rs. 1,000/- per Gold / digital bundle per year Rs. 2,800/- per PayPak Debit Card Per Year"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p64:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3?",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1379,11 +1586,18 @@
      "text": "Visa/MasterCard/AMEX Card › i) Processing Fee + Tax / Duties ii) Late Payment Fee iii) Early Settlement Penalty iv) Balloon/Partial Payments v) Cheque Return Charges vi) Pay Order Reissuance vii) Enhancement Fee + Tax / Duties viii) Litigation Charges ix) Cheque Collection Charges x) APR xi) Issuance of Duplicate NOC | c1: Rs.6,000 or 1.5% of the loan amount, whichever is higher with CAP of Rs. 30,000/-. Rs.1,200/- per missed installment 1st Year: 10% of the remaining principal 2nd Year: 8% of the remaining principal 3rd Year onwards: 5% of the remaining principal 1st Year: Not Allowed 2nd Yea"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p49:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "row_merge N"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1422,11 +1636,18 @@
      "text": "Exports › 5.b) EOL/OTT | c1: Up to Rs. 19.999M - Up to 0.2% or a minimum of PKR 4,700 From Rs. 20M to Rs. 49.999M - Up to 0.2% or a minimum of PKR 7,500 Above Rs. 50M - Up to 0.2% or a minimum of PKR 10,000 Or as per arrangement approved by the Bank's Competent Authority."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p19:t0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "old",
@@ -1467,9 +1688,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1510,9 +1736,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1551,11 +1782,16 @@
      "text": "D. Miscellaneous Charges › 23. Freelancer Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements | c1: Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "a?",
+    "changes": "row_add A"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1594,11 +1830,18 @@
      "text": "Digital Banking › i) Processing Charges | c1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p66:t0:r10"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1637,11 +1880,18 @@
      "text": "Digital Banking › i) Mark up Rate | c1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p63:t0:r22"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1680,11 +1930,16 @@
      "text": "Digital Banking › R - Personal Financial Management (Financial Analytics) › Personal Financial Management Monthly subscription Charges | c1: PKR 100/= Per month + FED"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "a?",
+    "changes": "row_add A"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1723,11 +1978,18 @@
      "text": "Consumer Banking › A. Visa/MasterCard/AMEX Card › 4b. Payroll › viii) Acquiring Bank Charges | c1: 1% of cash advance amount"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p37:t0:r26"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1766,11 +2028,18 @@
      "text": "Digital Banking › M - Over Draft › Stamp Duty & Legal Charges | c1: Free of Cost"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p66:t0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1811,9 +2080,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1852,11 +2126,18 @@
      "text": "L - Branchless Banking - Agent Network › 16. CDM Digital Cash Management All charges for CDM Digital Cash › between the customer and the Bank. ›  receipt is printed (Off-Us ATMs) | charge: PKR 3.13/- Per transaction when"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p68:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4",
+    "changes": "row_split N"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1895,11 +2176,18 @@
      "text": "Advances/Finances › v) PM Youth Business & Agriculture Loan Scheme (PMYB&ALS) b) Late Payment Charges | c1: Rs. 0.82/- per 1,000/- daily products on the overdue principal amount shall be charged."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p30:t0:r6"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "3",
+    "changes": "cell_edit S+C c1"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1938,11 +2226,18 @@
      "text": "Digital Banking › viii) Raast | c1: Instant Fund Transfers to any bank"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p62:t0:r10"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "1",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -1981,11 +2276,18 @@
      "text": "Advances/Finances › 3. Bank Alfalah Karobar Finance › ii) Documentation Charges — Actual cost of revenue and special adhesive stamps. | c3: Relevant Expense Code"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p25:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "6",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2024,11 +2326,18 @@
      "text": "Digital Banking › x) 1-Link Dispute Charges | c1: Rs. 25/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p59:t0:r11"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "2",
+    "changes": "none"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2069,9 +2378,14 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "u",
+    "changes": ""
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2110,11 +2424,18 @@
      "text": "Digital Banking › ix) IBFT Sending | c1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p57:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "5",
+    "changes": "cell_edit V c1; cell_edit V c1; cell_edit V c1; cell_edit C c1"
+   },
+   "edited": false
   },
   {
    "side": "new",
@@ -2153,12 +2474,20 @@
      "text": "Digital Banking › ix) IBFT Sending | d branchless banking corporate card#1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p61:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "",
+   "ai_prelabel": {
+    "align": "4?",
+    "changes": "none"
+   },
+   "edited": false
   }
  ],
- "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)"
+ "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
+ "method": "AI pre-label (Claude) checked and corrected by the labeller against the PDF"
 }
