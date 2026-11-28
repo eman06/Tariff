@@ -72,10 +72,11 @@ def errors() -> dict:
         missed = [e["entry"] for e in m["entries"] if not e["found"]]
         if missed:
             errs.append({"stage": "E3", "owner": OWNER, "status": "observed", "item": m["pair"],
-                         "cause": "section not extracted",
+                         "cause": "borderless layout not extracted",
                          "detail": f"{len(missed)}/{m['list_entries']} changes in Meezan's published list have no structural record; "
-                                   f"e.g. '{missed[0][:90]}'. The Import/Export sections are not detected as tables by PyMuPDF.",
-                         "planned_fix": "use Docling tables for Meezan; add a text-block fallback for ruled-less tables"})
+                                   f"e.g. '{missed[0][:90]}'. These charges sit on pages laid out without ruled tables "
+                                   f"(e.g. p6 Import charges): neither PyMuPDF nor Docling returns a table there.",
+                         "planned_fix": "add a text-line row builder (label ... amount on one line) for pages with no tables; ask Flow A for layout-based table detection"})
     # 3. alignment output: table match rate and garbled cells
     for p in pairs:
         al = align.align_pair(p, "hungarian")
