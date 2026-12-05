@@ -12,10 +12,10 @@ Output: change records for Flow C (`data/flow_b/changes/<pair>.structural.<impac
 | `align.py` | table → column → row cascade, Hungarian assignment, grey-zone LLM tie-break; methods `exact`, `hungarian`, `hungarian+llm` |
 | `changes.py` | operation + impact (N/V/C/A/S); V and format-only N by rules on `ParsedValue`, the rest by the LLM classifier |
 | `textdiff.py` | B2 baseline: one line per row with the header repeated, difflib line diff |
-| `models.py` | Gemini 2.5 Flash (API) and Qwen3-8B (Ollama) behind one `ask()`; Pydantic-validated JSON, one retry, every call logged |
+| `models.py` | Gemini 2.5 Flash (API, via OpenRouter when `OPENROUTER_API_KEY` is set) and Qwen3-8B (Ollama) behind one `ask()`; Pydantic-validated JSON, one retry, every real call logged to `data/flow_b/llm_calls.jsonl`; valid answers cached in `data/flow_b/llm_cache.jsonl` so re-runs give the same answers (`FLOW_B_NO_CACHE=1` to bypass) |
 | `embed.py` | BGE-small sentence embeddings, or char 3-gram TF-IDF (`FLOW_B_EMBED=tfidf`, used in CI) |
 | `gold/` | `GUIDELINES.md`, labelling tool, labelled alignments and changes |
-| `eval_e2.py`, `eval_e3.py`, `census.py`, `report_b.py` | dashboard JSON; test split only |
+| `eval_e2.py`, `eval_e3.py`, `census.py`, `report_b.py` | dashboard JSON; test split only. E3 also reports `structural_gold_alignment`: the same differ run on the gold links, a diagnostic that separates differ errors from alignment errors |
 | `bench.py` | real LLM calls on the dev pair for latency/cost |
 
 ## Run
@@ -38,6 +38,18 @@ python -m flow_b.gold.tool status
 python -m flow_b.bench --backend local --n 30             # and --backend api with GEMINI_API_KEY in .env
 python -m flow_b.eval_e2 && python -m flow_b.eval_e3 && python -m flow_b.census && python -m flow_b.report_b
 ```
+
+Status of the gold: main labels are AI pre-labels checked by Ali against the PDFs (see `gold/GUIDELINES.md`). Blind 20%
+copies for a second labeller are in `gold/*/<pair>.second.json`; kappa is pending until Umaima or Eman labels them:
+
+```bash
+python -m flow_b.gold.tool label   --pair <id> --second --who Umaima
+python -m flow_b.gold.tool changes --pair <id> --second --who Umaima
+python -m flow_b.gold.tool kappa
+```
+
+The local model needs `ollama serve` running with `qwen3:8b` pulled; on a CPU-only laptop one call takes 20–60 s, so the
+first full `eval_e2` + `eval_e3` run takes about 3 hours (later runs reuse the cache).
 
 Gold ids are row ids from `rows.py` (`<doc>:p<page>:t<k>:r<row>`). Changing the row builder after labelling can
 orphan ids, so freeze `rows.py` before labelling a pair, or resample that pair.
