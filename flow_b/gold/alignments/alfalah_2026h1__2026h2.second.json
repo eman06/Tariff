@@ -1,0 +1,445 @@
+{
+ "pair": "alfalah_2026h1__2026h2",
+ "split": "test",
+ "old_doc": "alfalah_2026h1",
+ "new_doc": "alfalah_2026h2",
+ "parser": "pymupdf",
+ "labeller": null,
+ "guideline": "flow_b/gold/GUIDELINES.md",
+ "seed": 7,
+ "created": "2026-11-28",
+ "items": [
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p62:t0:r12.1",
+   "page": 62,
+   "text": "Digital Banking › x) Receipt Printing Charges b) From 1-Link member bank ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 4.67/- Per transaction when receipt is printed",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p57:t0:r3",
+     "page": 57,
+     "text": "Digital Banking › x) 1-Link Dispute Charges | note fees will be applicable on all branchless banking carded wallet products#1: PKR 25/-"
+    },
+    {
+     "id": "alfalah_2026h2:p56:t0:r12.0",
+     "page": 56,
+     "text": "Digital Banking › x) Receipt Printing Charges a) From Bank Alfalah's ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 5/- Per transaction when receipt is printed"
+    },
+    {
+     "id": "alfalah_2026h2:p57:t0:r16.0",
+     "page": 57,
+     "text": "Digital Banking › x) Receipt Printing Charges a) From Bank Alfalah's ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 5/- Per transaction when receipt is printed"
+    },
+    {
+     "id": "alfalah_2026h2:p57:t0:r16.1",
+     "page": 57,
+     "text": "Digital Banking › x) Receipt Printing Charges b) From 1-Link member bank ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 4.67/- Per transaction when receipt is printed"
+    },
+    {
+     "id": "alfalah_2026h2:p56:t0:r12.1",
+     "page": 56,
+     "text": "Digital Banking › x) Receipt Printing Charges b) From 1-Link member bank ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 4.67/- Per transaction when receipt is printed"
+    },
+    {
+     "id": "alfalah_2026h2:p57:t0:r4",
+     "page": 57,
+     "text": "Digital Banking › 2. UnionPay Chip Card › xi) Receipt Printing Charges a) From Bank Alfalah's ATM b) From 1-Link member bank ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 5/- Per transaction when receipt is printed PKR 4.67/- Per transaction when receipt is printed"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "alfalah_2026h2:p46:t0:r10",
+   "page": 46,
+   "text": "(Laptop ﬁnancing & loans to Prospective oversees workers) › a) Fixed Fees | c1: NIL",
+   "candidates": [
+    {
+     "id": "alfalah_2026h1:p52:t0:r13",
+     "page": 52,
+     "text": "3. Sale/Purchase of Securities › C. Sale/Purchase of Securities, and Safe Deposit Lockers › 4.a) Balance up to Rs. 1 million | c4: NIL"
+    },
+    {
+     "id": "alfalah_2026h1:p40:t0:r10",
+     "page": 40,
+     "text": "Consumer Banking › a) From Bank Alfalah's ATM | c1: NIL"
+    },
+    {
+     "id": "alfalah_2026h1:p67:t0:r9",
+     "page": 67,
+     "text": "Digital Banking › 7. Transfer from Mobile Acount to BAFL Mobile Account and any other Bank Alfalah Account. | c1: Free"
+    },
+    {
+     "id": "alfalah_2026h1:p33:t0:r2.1",
+     "page": 33,
+     "text": "Advances/Finances › iii) Late payment Charges | c2: ii) AFF (Financing Mode): Late Payment Charges to be charged as per SOC"
+    },
+    {
+     "id": "alfalah_2026h1:p48:t0:r10",
+     "page": 48,
+     "text": "Visa/MasterCard/AMEX Card › a) Fixed Fees | c1: NIL"
+    },
+    {
+     "id": "alfalah_2026h1:p40:t0:r17",
+     "page": 40,
+     "text": "Consumer Banking › a) From Bank Alfalah's ATM | c1: NIL"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p18:t0:r4",
+   "page": 18,
+   "text": "Imports › 5.d) Obtaining credit reports on supplier from credit rating agency | c1: Rs.5,000 or at actual whichever is higher.",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p16:t0:r0",
+     "page": 16,
+     "text": "Imports › note | note: 3. Import Collection/Contract Bills 3.a) Handling Charges Rs. 1,250/- (flat) in addition to PL52314 correspondent charges as realised. Rs. 1800/- per case in addition to 3.b) Returned Unpaid 55517 correspondent bank charges + Courier Charges at actual. 4. Import on Consignment Basis 4.a) Contract registration for import 0.10% minimum Rs. 2,000/- or as per 52305 arrangement approved by the Credit and Business authorities. 4.b) Handling Charges Rs. 1,200/- PL52314 4.c) Contract Amendment Rs. 1,200/- 52313 4.d) Extention in maturity of Usance Rs. 1,200/- 52313 bills under c"
+    },
+    {
+     "id": "alfalah_2026h2:p16:t0:r4",
+     "page": 16,
+     "text": "Imports › 5.d) Obtaining credit reports on supplier from credit rating agency | c1: Rs.5,000 or at actual whichever is higher."
+    },
+    {
+     "id": "alfalah_2026h2:p16:t0:r10",
+     "page": 16,
+     "text": "Imports › 5.j) Vendor Charges | c1: At actual"
+    },
+    {
+     "id": "alfalah_2026h2:p16:t0:r1",
+     "page": 16,
+     "text": "Imports › 5.a) Postage | c1: Rs. 175/- or actual, whichever is higher"
+    },
+    {
+     "id": "alfalah_2026h2:p19:t0:r18",
+     "page": 19,
+     "text": "Exports › 4.w) Obtaining credit reports on supplier from credit rating agency | c1: Rs.5,000 or at actual whichever is higher"
+    },
+    {
+     "id": "alfalah_2026h2:p48:t0:r2",
+     "page": 48,
+     "text": "and Cheque Purchase › 3.d) Courier Service | c1: Rs. 2,000/- or actual, whichever is higher"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "alfalah_2026h2:p24:t0:r1",
+   "page": 24,
+   "text": "Advances › 1.e) Legal & Administration Fee (where legal advise is obtained) | c1: As per actual",
+   "candidates": [
+    {
+     "id": "alfalah_2026h1:p26:t1:r0",
+     "page": 26,
+     "text": "2. Charges for Advances Against Pledge/Hypothecation › 2.a) Godown Rent | c1: As per actual"
+    },
+    {
+     "id": "alfalah_2026h1:p26:t0:r1",
+     "page": 26,
+     "text": "Advances › 1.e) Legal & Administration Fee (where legal advise is obtained) | c1: As per actual"
+    },
+    {
+     "id": "alfalah_2026h1:p26:t1:r2",
+     "page": 26,
+     "text": "2. Charges for Advances Against Pledge/Hypothecation › 2.c) i) Godown inspection charges when inspection is carried out by Bank’s staff • Within municipality limits or within a radius of 10 km from Branch • Outside municipality limits ii) Godown inspection charges when inspection is carried out by outside agencies (a) Where inspection is carried o ut within the same city (b) F or inspection of godowns/ stocks located outside the city area (over 35 Km) | c1: As per actual As per actual As per actual As per actual"
+    },
+    {
+     "id": "alfalah_2026h1:p47:t0:r1",
+     "page": 47,
+     "text": "Visa/MasterCard/AMEX Card › i) Processing Fee Processing Fee (local salaried) Processing Fee (self-employed/businessperson) Processing Fee (expatriate customer) Processing Fee (Bank Alfalah Green Energy / Home Solar Financing) For All Customers and Amounts Low Cost Segment Processing Fee (For all segments) Processing Fee - Roshan Apna Ghar (Home Finance for RDA Customer) Processing Fee - Instant Solar Finance (For All Customers and Amounts) Processing Fee - Mera Ghar Mera Ashiana (MGMA) ii) Evaluation Charges iii) Documentation Charges iv) Late Payment Charges (For All Home Finance Products) v"
+    },
+    {
+     "id": "alfalah_2026h1:p30:t0:r0",
+     "page": 30,
+     "text": "Advances/Finances › note | note: 8. Bank Alfalah Bill and Cash Processing Fee (Up-front with LAF) New facility/enhancement/renewal 55595 with enhancement Up to Rs. 4.999M - Up to 0.2% or a minimum of PKR 5,000 From Rs. 5M to Rs. 9.999M - Up to 0.2% or a minimum of PKR 10,000 From Rs. 10M to Rs. 19.999M - Up to 0.2% or a minimum of PKR 15,000 From Rs. 20M to Rs. 50M - Up to 0.2% or a minimum of PKR 20,000 Or as per arrangement approved by the Bank's Competent Authority. Renewal at existing/reduced level 55595 Up to Rs. 4.999M - Up to 0.2% or a minimum of PKR 5,000 From Rs. 5M to Rs. 9.999M - Up"
+    },
+    {
+     "id": "alfalah_2026h1:p30:t0:r6",
+     "page": 30,
+     "text": "Advances/Finances › 6- Legal Documentation Charges | c1: At actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p71:t0:r2",
+   "page": 71,
+   "text": "To qualify as a Premier customer you must maintain quarterly average balance as per the below mentioned grid: › Combination 1: Current Account & Bancassurance | minimum threshold: PKR 2 Million Current Account &",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p11:t1:r0",
+     "page": 11,
+     "text": "Bank Alfalah Premier › Type | c1: Minimum Threshold"
+    },
+    {
+     "id": "alfalah_2026h2:p67:t0:r0",
+     "page": 67,
+     "text": "To qualify as a Premier customer you must maintain quarterly average balance as per the below mentioned grid: › Type | minimum threshold: Minimum Threshold"
+    },
+    {
+     "id": "alfalah_2026h2:p67:t0:r1",
+     "page": 67,
+     "text": "To qualify as a Premier customer you must maintain quarterly average balance as per the below mentioned grid: › Assets Under Management (AUM)* | minimum threshold: 150 Million AUM"
+    },
+    {
+     "id": "alfalah_2026h2:p66:t0:r2",
+     "page": 66,
+     "text": "To qualify as a Premier customer you must maintain quarterly average balance as per the below mentioned grid: › Premier Business | minimum threshold: Current Account : PKR 1.5 Million (Mandatory) with PKR 100 Million SME or Commercial or PKR 250 Million Trade or Business Account (other than above) PKR 100 Million"
+    },
+    {
+     "id": "alfalah_2026h2:p66:t0:r1",
+     "page": 66,
+     "text": "To qualify as a Premier customer you must maintain quarterly average balance as per the below mentioned grid: › Current Account Savings Account Combination 1: Current Account & Bancassurance Combination 2: Assets Under Management (AUM) Mortgage** Salary Credit*** | minimum threshold: PKR 3 Million, or PKR 7 Million, or PKR 2 Million Current Account & PKR 1 Million Bancassurance, or PKR 10 Million AUM* including at least PKR 2 Million in Current Account PKR 30 Million PKR 1 Million"
+    },
+    {
+     "id": "alfalah_2026h2:p11:t1:r2",
+     "page": 11,
+     "text": "Bank Alfalah Premier › Premier Business | c1: Current Account : PKR 1.5 Million (Mandatory) with PKR 100 Million SME or Commercial or PKR 250 Million Trade or Business Account (other than above) PKR 100 Million"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "alfalah_2026h2:p61:t0:r22.0",
+   "page": 61,
+   "text": "Digital Banking › 3. SMS Pull Banking Service* (a) Account Based Subscribers | c1: PKR 60/- per month",
+   "candidates": [
+    {
+     "id": "alfalah_2026h1:p67:t0:r5.1",
+     "page": 67,
+     "text": "Digital Banking › 3. SMS Pull Banking Service* (b) Credit Card Based Subscribers | c1: PKR 60/- per month"
+    },
+    {
+     "id": "alfalah_2026h1:p67:t0:r5.0",
+     "page": 67,
+     "text": "Digital Banking › 3. SMS Pull Banking Service* (a) Account Based Subscribers | c1: PKR 60/- per month"
+    },
+    {
+     "id": "alfalah_2026h1:p60:t0:r1",
+     "page": 60,
+     "text": "Miscellaneous Charges › 23. Freelancer Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements | c1: Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    },
+    {
+     "id": "alfalah_2026h1:p59:t0:r4",
+     "page": 59,
+     "text": "Miscellaneous Charges › 21. Asaan Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements | c1: Rs. 22.5/- per leaf Classic Debit Card - PKR 3,500/- Gold Debit Card - PKR 5,000/- Paypak Debit Card PKR 2,800/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Free"
+    },
+    {
+     "id": "alfalah_2026h1:p39:t0:r1",
+     "page": 39,
+     "text": "Visa/MasterCard/AMEX Card › i) Service Fee ii) Late Fee iii) Cash Withdrawal Fee: (a) Cash Advance Fee (b) Acquiring Bank Charges iv) Cheque/Cash Pickup Fee v) Over-limit Fee vi) Card Replacement Fee vii) Cheque Return Charges/Rejected Autopay Service Fee viii) Utility Bill Payment ix) ADC SMS Alerts x) SMS Pull Banking Services xi) Merchant Cash Advance Incentive xii) Foreign Transactions xiii) Arbitration Charges xiv) Annual Fee xv) Card Renewal Fee xvi) Card Issuance Fee xvii) CIP Lounge Fee xviii) Balance Enquiry: a) From Bank Alfalah’s ATM b) From 1-Link member bank ATM c) From Visa membe"
+    },
+    {
+     "id": "alfalah_2026h1:p43:t0:r0",
+     "page": 43,
+     "text": "Visa/MasterCard/AMEX Card › xviii) Balance Enquiry: a) From Bank Alfalah's ATM without receipt b) From Non Bank Alfalah ATM without receipt c) From International ATMs (Visa member banks) d) Paper Receipt Printing Fee xix) Foreign Transactions xx) Arbitration Charges xxi) CIP Lounge Visit xxii) ADC SMS Alerts xxiii) SMS Pull Banking Service xxiv) 1-Link Charges on declined dispute claims xxv) Adv. Withholding Tax on International Transactions xxvi) Credit Card Bill Payment through ATM xxvii) 1-Bill Credit Card Payment Charges xxviii) Shapes Fee xxix) Educational Institution Payment Fee a) LUMS "
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p17:t0:r5.1",
+   "page": 17,
+   "text": "Imports › 1.i) ii) Amendment involving increase in amount and on extension in period of shipment/negotiation | c1: Rs. 1,800/- per transaction plus commission as per item 1.a) 1.b) 1.f) and above.",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p21:t0:r12",
+     "page": 21,
+     "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1. Letter of Credit › ii) Amendment involving increase in — amendment plus amount and/or extension in period of dispatch/delivery/negotiation | c1: Rs. 1,400/- per commission as per item number 1.a) above"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r5.0",
+     "page": 15,
+     "text": "Imports › 1.i) i) Amendments | c1: Rs. 1,800/- per transaction (flat)"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r5.1",
+     "page": 15,
+     "text": "Imports › 1.i) ii) Amendment involving increase in amount and on extension in period of shipment/negotiation | c1: Rs. 1,800/- per transaction plus commission as per item 1.a) 1.b) 1.f) and above."
+    },
+    {
+     "id": "alfalah_2026h2:p33:t0:r3",
+     "page": 33,
+     "text": "Advance/Finances › 1.g) i) Amendments of Guarantees ii) Increase in amount and or extension in period | c1: Rs. 1,250 per amendment Commission"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r7",
+     "page": 15,
+     "text": "Imports › 1.k) FI BDA | c1: Rs.100/- (Per BDA)"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r6",
+     "page": 15,
+     "text": "Imports › 1.j) FI Issuance | c1: Rs. 100/- per transaction"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p35:t0:r3",
+   "page": 35,
+   "text": "Advances/Finances › 1.g) i) Amendments of Guarantees ii) Increase in amount and or extension in period | c1: Rs. 1,250 per amendment Commission",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p32:t0:r6",
+     "page": 32,
+     "text": "Advance/Finances › 1.b) Guarantees issued to Collector of Customs in lieu of payment of export duty, which remains valid for 6 months 1.c) Guarantees secured against Cash/Cash collaterals (Deposits/Government Securities, etc.) | c1: 0.60% per quarter or part thereof. Minimum Rs. 1,500 or as per arrangement approved by the Credit and Business authorities. Against 100% Deposit Under Lien (Current Account): Negotiable (Minimum. Rs. 1,250/-) per annum\" On account other than 100% cash margin and current account: 1) Minimum 0.15% per quarter having good account turnover. Minimum Rs. 1,250/- or as pe"
+    },
+    {
+     "id": "alfalah_2026h2:p33:t0:r3",
+     "page": 33,
+     "text": "Advance/Finances › 1.g) i) Amendments of Guarantees ii) Increase in amount and or extension in period | c1: Rs. 1,250 per amendment Commission"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r5.0",
+     "page": 15,
+     "text": "Imports › 1.i) i) Amendments | c1: Rs. 1,800/- per transaction (flat)"
+    },
+    {
+     "id": "alfalah_2026h2:p33:t0:r5",
+     "page": 33,
+     "text": "Advance/Finances › 1.i) Cancellation of Guarantees | c1: Against 25% plus cash margin - its NIL, else Rs. 500/-"
+    },
+    {
+     "id": "alfalah_2026h2:p15:t0:r5.1",
+     "page": 15,
+     "text": "Imports › 1.i) ii) Amendment involving increase in amount and on extension in period of shipment/negotiation | c1: Rs. 1,800/- per transaction plus commission as per item 1.a) 1.b) 1.f) and above."
+    },
+    {
+     "id": "alfalah_2026h2:p21:t0:r12",
+     "page": 21,
+     "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1. Letter of Credit › ii) Amendment involving increase in — amendment plus amount and/or extension in period of dispatch/delivery/negotiation | c1: Rs. 1,400/- per commission as per item number 1.a) above"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "alfalah_2026h2:p3:t1:r0",
+   "page": 3,
+   "text": "Visa/MasterCard/AMEX Card › note | note: 1. Credit Card Operations ii) Classic Card Annual Fees Rs. 7,000/- iii) Classic Supplementary Card Annual Fee Rs. 3,500/- iv) Visa Ultra Cash Back Credit Card (Issuance Fee) Rs. 11,000/- v) Visa Ultra Cash Back Credit Card (Annual Fee) Rs. 11,000/- vi) Visa Ultra Cash Back Credit Card Rs. 5,500/- Supplementary (Annual Fee) vii) Gold Card Annual Fee Rs. 14,000/- viii)Gold Supplementary Card Annual Fee Rs. 7,000/- ix) Platinum Card Annual Fee Rs. 23,000/- x) Platinum Supplementary Card Annual Fee Rs. 11,500/- xi) Mastercard Optimus Card Annual Fee Rs. 17,",
+   "candidates": [
+    {
+     "id": "alfalah_2026h1:p48:t0:r10",
+     "page": 48,
+     "text": "Visa/MasterCard/AMEX Card › a) Fixed Fees | c1: NIL"
+    },
+    {
+     "id": "alfalah_2026h1:p45:t0:r3.1",
+     "page": 45,
+     "text": "Visa/MasterCard/AMEX Card › ii) Annual Fee | c1: Rs. 2,000/-"
+    },
+    {
+     "id": "alfalah_2026h1:p36:t0:r0",
+     "page": 36,
+     "text": "Visa/MasterCard/AMEX Card › note | note: 1. Credit Card Operations i) Service Fee Visa Classic Credit Card 3.83% per month (46% Annual Percentage Rate) on Cash Advance 3.83% per month (46% Annual Percentage Rate) on Retail Transactions All Other Cards Including VISA/MasterCard/American Express PL55601 3.75% per month (45% Annual Percentage Rate) on Cash Advance PL55602 3.75% per month (45% Annual Percentage Rate) on Retail Transactions Tenure SBS COP BTF 3 Months - Upto 35.23% 30.38% 26.00% 6 Months - Upto 39.14% 33.53% 26.00% 9 Months - Upto 40.35% 34.59% 26.00% 12 Months - Upto 40.74% 34.98%"
+    },
+    {
+     "id": "alfalah_2026h1:p45:t0:r3.0",
+     "page": 45,
+     "text": "Visa/MasterCard/AMEX Card › i) Processing Fee | c1: Rs. 2,500/-"
+    },
+    {
+     "id": "alfalah_2026h1:p36:t0:r4",
+     "page": 36,
+     "text": "Visa/MasterCard/AMEX Card › ii) Platinum Card Annual Fee (New Acquisition) iii) Platinum Supplementary Card Annual Fee (New Acquisition) iv) Visa Ultra Cash Back Credit Card (Issuance Fee) v) Visa Ultra Cash Back Credit Card (Annual Fee) vi) Visa Ultra Cash Back Credit Card Supplementary (Annual Fee) vii) Bank Alfalah Optimus MasterCard Credit Card a) Basic Card Annual Fee b) Supplementary Card Annual Fee viii) Gold Card Annual Fee (New Acquisition) ix) Gold Supplementary Card Annual Fee (New Acquisition) x) Visa Classic Card Annual Fee (New Acquisitions) xi) Annual Fee for AMEX Gold Card Sign"
+    },
+    {
+     "id": "alfalah_2026h1:p45:t0:r3.2",
+     "page": 45,
+     "text": "Visa/MasterCard/AMEX Card › iii) Cancellation Fee | c1: Rs. 2,000/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "alfalah_2026h1:p36:t0:r4",
+   "page": 36,
+   "text": "Visa/MasterCard/AMEX Card › ii) Platinum Card Annual Fee (New Acquisition) iii) Platinum Supplementary Card Annual Fee (New Acquisition) iv) Visa Ultra Cash Back Credit Card (Issuance Fee) v) Visa Ultra Cash Back Credit Card (Annual Fee) vi) Visa Ultra Cash Back Credit Card Supplementary (Annual Fee) vii) Bank Alfalah Optimus MasterCard Credit Card a) Basic Card Annual Fee b) Supplementary Card Annual Fee viii) Gold Card Annual Fee (New Acquisition) ix) Gold Supplementary Card Annual Fee (New Acquisition) x) Visa Classic Card Annual Fee (New Acquisitions) xi) Annual Fee for AMEX Gold Card Sign",
+   "candidates": [
+    {
+     "id": "alfalah_2026h2:p3:t1:r0",
+     "page": 3,
+     "text": "Visa/MasterCard/AMEX Card › note | note: 1. Credit Card Operations ii) Classic Card Annual Fees Rs. 7,000/- iii) Classic Supplementary Card Annual Fee Rs. 3,500/- iv) Visa Ultra Cash Back Credit Card (Issuance Fee) Rs. 11,000/- v) Visa Ultra Cash Back Credit Card (Annual Fee) Rs. 11,000/- vi) Visa Ultra Cash Back Credit Card Rs. 5,500/- Supplementary (Annual Fee) vii) Gold Card Annual Fee Rs. 14,000/- viii)Gold Supplementary Card Annual Fee Rs. 7,000/- ix) Platinum Card Annual Fee Rs. 23,000/- x) Platinum Supplementary Card Annual Fee Rs. 11,500/- xi) Mastercard Optimus Card Annual Fee Rs. 17,"
+    },
+    {
+     "id": "alfalah_2026h2:p3:t1:r1",
+     "page": 3,
+     "text": "Visa/MasterCard/AMEX Card › ii) Classic Card Annual Fees iii) Classic Supplementary Card Annual Fee iv) Visa Ultra Cash Back Credit Card (Issuance Fee) v) Visa Ultra Cash Back Credit Card (Annual Fee) vi) Visa Ultra Cash Back Credit Card Supplementary (Annual Fee) vii) Gold Card Annual Fee viii)Gold Supplementary Card Annual Fee ix) Platinum Card Annual Fee x) Platinum Supplementary Card Annual Fee xi) Mastercard Optimus Card Annual Fee xii) Mastercard Optimus Supplementary Card Annual Fee xiii) AMEX Gold Card Annual Fees xiv) AMEX Gold Supplementary Card Annual Fee xv) Signature Card Annual F"
+    },
+    {
+     "id": "alfalah_2026h2:p43:t0:r3.2",
+     "page": 43,
+     "text": "Visa/MasterCard/AMEX Card › iii) Cancellation Fee | c1: Rs. 2,000/-"
+    },
+    {
+     "id": "alfalah_2026h2:p34:t0:r4",
+     "page": 34,
+     "text": "Visa/MasterCard/AMEX Card › ii) Classic Card Annual Fees iii) Classic Supplementary Card Annual Fee iv) Visa Ultra Cash Back Credit Card (Issuance Fee) v) Visa Ultra Cash Back Credit Card (Annual Fee) vi) Visa Ultra Cash Back Credit Card Supplementary (Annual Fee) vii) Gold Card Annual Fee viii)Gold Supplementary Card Annual Fee ix) Platinum Card Annual Fee x) Platinum Supplementary Card Annual Fee xi) Mastercard Optimus Card Annual Fee xii) Mastercard Optimus Supplementary Card Annual Fee xiii) AMEX Gold Card Annual Fees xiv) AMEX Gold Supplementary Card Annual Fee xv) Signature Card Annual F"
+    },
+    {
+     "id": "alfalah_2026h2:p43:t0:r3.1",
+     "page": 43,
+     "text": "Visa/MasterCard/AMEX Card › ii) Annual Fee | c1: Rs. 2,000/-"
+    },
+    {
+     "id": "alfalah_2026h2:p43:t0:r3.0",
+     "page": 43,
+     "text": "Visa/MasterCard/AMEX Card › i) Processing Fee | c1: Rs. 2,500/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  }
+ ],
+ "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
+ "method": "blind second labelling"
+}

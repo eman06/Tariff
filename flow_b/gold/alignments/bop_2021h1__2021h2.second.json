@@ -1,0 +1,445 @@
+{
+ "pair": "bop_2021h1__2021h2",
+ "split": "test",
+ "old_doc": "bop_2021h1",
+ "new_doc": "bop_2021h2",
+ "parser": "pymupdf",
+ "labeller": null,
+ "guideline": "flow_b/gold/GUIDELINES.md",
+ "seed": 7,
+ "created": "2026-11-28",
+ "items": [
+  {
+   "side": "old",
+   "id": "bop_2021h1:p17:t0:r28",
+   "page": 17,
+   "text": "II- › note | note: Late Payment Fee Rs. 250/- for Small, Rs. 300/-for Medium, Rs.350/-for Large, Rs.700/-for Extra Large per month with grace period of one Month. GL: 102060102 Yes",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p17:t0:r2",
+     "page": 17,
+     "text": "II- › note | note: Late Payment Fee Rs. 250/- for Small, Rs. 300/-for Medium, Rs.350/-for Large, Rs.700/-for Extra Large per month with grace period of one Month. GL: 102060102 Yes"
+    },
+    {
+     "id": "bop_2021h2:p17:t0:r4",
+     "page": 17,
+     "text": "II- › Medium | c3: Rs.6960/-"
+    },
+    {
+     "id": "bop_2021h2:p17:t0:r0",
+     "page": 17,
+     "text": "II- › Large | c3: Rs.8120/-"
+    },
+    {
+     "id": "bop_2021h2:p17:t0:r5",
+     "page": 17,
+     "text": "II- › Large | c3: Rs.8120/-"
+    },
+    {
+     "id": "bop_2021h2:p17:t0:r6",
+     "page": 17,
+     "text": "II- › Extra Large | c3: Rs.11310/-"
+    },
+    {
+     "id": "bop_2021h2:p17:t0:r1",
+     "page": 17,
+     "text": "II- › Extra Large | c3: Rs.11310/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "bop_2021h2:p7:t0:r7",
+   "page": 7,
+   "text": "EXPORTS › Charges on advance payment — Yes | c0: 3 | c3: 0.20% Min. Rs.1,500/- on realization with no documents handling charges. Handling charges of PKR 1,200/- if we handle documents of other banks.",
+   "candidates": [
+    {
+     "id": "bop_2021h1:p8:t0:r13",
+     "page": 8,
+     "text": "Note: › Charges on advance payment — Yes | c0: 3 | c3: 0.20% Min. Rs.1,500/- on realization with no documents handling charges. Handling charges of PKR 1,200/- if we handle documents of other banks."
+    },
+    {
+     "id": "bop_2021h1:p7:t1:r3",
+     "page": 7,
+     "text": "Note: › 11) — Fee for registration of contract CAD/DA Basis/Amendments — Yes | handling charges#3: 0.20% Min. Rs.1,500/- (Flat)"
+    },
+    {
+     "id": "bop_2021h1:p9:t0:r5",
+     "page": 9,
+     "text": "EXPORT REFINANCE › Inland handling charges — Yes | c0: 1 | c3: Rs.1000/- flat"
+    },
+    {
+     "id": "bop_2021h1:p7:t1:r4",
+     "page": 7,
+     "text": "Note: › 12) — Import against advance payment to Suppliers/ Import against receipt of documents directly by the importers — Yes No | handling charges#3: Rs.1,400/- Per Collection + service charges @0.12% (Minimum Rs.1,200/-) + telephone/Swift Rs. 1000/-"
+    },
+    {
+     "id": "bop_2021h1:p3:t0:r3",
+     "page": 3,
+     "text": "B | c1: EXPORTS"
+    },
+    {
+     "id": "bop_2021h1:p12:t0:r4",
+     "page": 12,
+     "text": "II- › SWIFT Charges | c0: 5 | c3: PKR 1000"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "bop_2021h1:p16:t0:r20",
+   "page": 16,
+   "text": "II- › NON FARM FINANCING Processing Fee/ Renewal/ Enhancement Fee-(Non Refundable) including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c0: 5 | c2: 102060501 | c3: Financing Limit upto Rs.5 M = Rs. 5,000 Financing Limit above Rs.5 M upto Rs.10 M = Rs. 10,000 Financing Limit above Rs. 10 M = Rs.20,000",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p15:t0:r14",
+     "page": 15,
+     "text": "II- › AGRI TERM LOANS Processing Fee (Non Refundable) Including FED The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c0: 4 | c2: 102060501 | c3: Financing Limit upto Rs.5 M = Rs. 5,000 Financing Limit above Rs.5 M upto Rs.10 M = Rs. 10,000 Financing Limit above Rs. 10 M = Rs.20,000"
+    },
+    {
+     "id": "bop_2021h2:p22:t0:r25",
+     "page": 22,
+     "text": "II- › V- BOP HUMRAHI › Processing Fee (Non Refundable) Including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps | c2: 102060511 | c3: Rs. 5,000/- per case"
+    },
+    {
+     "id": "bop_2021h2:p15:t0:r20",
+     "page": 15,
+     "text": "II- › NON FARM FINANCING Processing Fee/ Renewal/ Enhancement Fee-(Non Refundable) including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c0: 5 | c2: 102060501 | c3: Financing Limit upto Rs.5 M = Rs. 5,000 Financing Limit above Rs.5 M upto Rs.10 M = Rs. 10,000 Financing Limit above Rs. 10 M = Rs.20,000"
+    },
+    {
+     "id": "bop_2021h2:p15:t0:r0",
+     "page": 15,
+     "text": "II- › AGRI VEHICLE LEASE Processing Fee - Non Refundable (includes FED) The Bank shall not charge separately for ECIB, NADRA Verisys and Cost of Charge Documents i.e. Government Duties/Fee/Revenue Stamps. — Yes | c0: 2 | c2: 102060501 | c3: Rs. 5,000 per vehicle"
+    },
+    {
+     "id": "bop_2021h2:p15:t0:r9",
+     "page": 15,
+     "text": "II- › AGRI RUNNING FINANCE Processing Fee/ Renewal/ Enhancement Fee (Non Refundable) including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and Cost of Charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c0: 3 | c2: 102060501 | c3: Financing Limit upto Rs.5 M = Rs. 5,000 Financing Limit above Rs.5 M upto Rs.10 M = Rs. 10,000 Financing Limit above Rs. 10 M = Rs.20,000"
+    },
+    {
+     "id": "bop_2021h2:p25:t0:r7",
+     "page": 25,
+     "text": "II- › AB- ASHIANA HOUSING FINANCE › Processing Fee (Non Refundable) Including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c2: 102060514 | c3: Rs. 4,000/-"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "bop_2021h2:p26:t0:r19",
+   "page": 26,
+   "text": "II- › AJ- PUNJAB ROZGAR SCHEME › Late Payment Charges (LPCs) Clean Business Secured Business Secured Logistics Clean Agri Secured Agri Payment is due on 1st of every month, Grace period of 5 days apply. | c3: Re. 1/- per thousand per day on the principal amount to be calculated from monthly installment due date till actual payment",
+   "candidates": [
+    {
+     "id": "bop_2021h1:p24:t0:r31",
+     "page": 24,
+     "text": "II- › AH- KAMYAB JAWAN YOUTH ENTREPRENEURSHIP SCHEME (KJ-YES) › Late Payment Charges (LPCs) Payment is due on 1st of every month, Grace (unsecured) period of 5 days apply. (vehicle) LPCs shall be applicable from 6th of each month. (SME) If 5th of any month is a holiday then grace period shall up till the next working day. — Yes | c3: Re. 1/- per thousand per day on the principal amount due as monthly installment from due date till actual payment date"
+    },
+    {
+     "id": "bop_2021h1:p25:t0:r11",
+     "page": 25,
+     "text": "II- › AI- PUNJAB ROZGAR SCHEME › Late Payment Charges (LPCs) Clean Business Secured Business Secured Logistics Clean Agri Secured Agri Payment is due on 1st of every month, Grace period of 5 days apply. | c3: Re. 1/- per thousand per day on the principal amount to be calculated from monthly installment due date till actual payment"
+    },
+    {
+     "id": "bop_2021h1:p24:t0:r6",
+     "page": 24,
+     "text": "II- › AB- ASHIANA HOUSING FINANCE › Late Payment Penalties — Yes | c3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
+    },
+    {
+     "id": "bop_2021h1:p16:t0:r16",
+     "page": 16,
+     "text": "II- › Late / Non-Payment Penalties (including FED/PST) | c2: 102061032 | c3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
+    },
+    {
+     "id": "bop_2021h1:p16:t0:r3",
+     "page": 16,
+     "text": "II- › Late Payment Penalties — Yes | c2: 102061030 | c3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
+    },
+    {
+     "id": "bop_2021h1:p23:t0:r24",
+     "page": 23,
+     "text": "II- › Y- APNA ROZGAR SCHEME › Late/Non-Payment Penalty — Yes | w women on wheels wow#2: 102061045 | w women on wheels wow#3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "bop_2021h1:p15:t0:r8",
+   "page": 15,
+   "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Deferral/Interim Review (if do not involve any enhancements) charges on Finance — Yes | c0: 1 | c2: 102060501 | c3: NIL or as per approval",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p14:t0:r8",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Deferral/Interim Review (if do not involve any enhancements) charges on Finance — Yes | c0: 1 | c2: 102060501 | c3: NIL or as per approval"
+    },
+    {
+     "id": "bop_2021h2:p14:t0:r3",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Godown Rent — No | c0: a) | c2: 102060103 | c3: Actual"
+    },
+    {
+     "id": "bop_2021h2:p14:t0:r18",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Income estimation charges — No | c2: N/A | c3: At Actual"
+    },
+    {
+     "id": "bop_2021h2:p14:t0:r16",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Registration Charges — No | c2: N/A | c3: At Actual (To be recovered upfront)"
+    },
+    {
+     "id": "bop_2021h2:p14:t0:r13",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › TRACTOR | c0: 1"
+    },
+    {
+     "id": "bop_2021h2:p14:t0:r7",
+     "page": 14,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Muqaddum Charges | c0: e) | c3: At Actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "bop_2021h2:p15:t0:r17",
+   "page": 15,
+   "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3% of Principal Amount",
+   "candidates": [
+    {
+     "id": "bop_2021h1:p24:t0:r0",
+     "page": 24,
+     "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c3: 3% of Principal Amount"
+    },
+    {
+     "id": "bop_2021h1:p15:t0:r20",
+     "page": 15,
+     "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3 % of Principal Payment"
+    },
+    {
+     "id": "bop_2021h1:p24:t0:r15",
+     "page": 24,
+     "text": "II- › AC- Mera Pakistan Mera Ghar (Low Cost Housing) › Pre-Payment (Partial or Full Adjustment) | c3: NIL"
+    },
+    {
+     "id": "bop_2021h1:p22:t0:r18",
+     "page": 22,
+     "text": "II- › U- CONSUMER AUTO LEASE (CarGar) › Balloon Payment — Yes | c2: 102061022 | c3: 5% of Principal adjusted against lease/loan account."
+    },
+    {
+     "id": "bop_2021h1:p16:t0:r6",
+     "page": 16,
+     "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3 % of Principal Payment"
+    },
+    {
+     "id": "bop_2021h1:p16:t0:r17",
+     "page": 16,
+     "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3% of Principal Amount"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "bop_2021h1:p3:t0:r23",
+   "page": 3,
+   "text": "T | c1: SMART ADVANCE CASH",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p2:t0:r18",
+     "page": 2,
+     "text": "O | c1: MOBILE BANKING CHARGES"
+    },
+    {
+     "id": "bop_2021h2:p22:t0:r9",
+     "page": 22,
+     "text": "II- › T- SMART ADVANCE CASH › Processing fee (Non refundable ) Including FED/PST The Bank will not charge separately for ECIB, NADRA Verisys and Cost of Charge Documents i.e. Government Duties/Fee/Revenue Stamps | c2: 102060524 | c3: 2.5% of Amount Availed or Rs. 100 whichever is higher"
+    },
+    {
+     "id": "bop_2021h2:p2:t0:r11",
+     "page": 2,
+     "text": "H | c1: ADVANCES"
+    },
+    {
+     "id": "bop_2021h2:p2:t0:r23",
+     "page": 2,
+     "text": "T | c1: SMART ADVANCE CASH"
+    },
+    {
+     "id": "bop_2021h2:p2:t0:r22",
+     "page": 2,
+     "text": "S | c1: PERSONAL LOANS"
+    },
+    {
+     "id": "bop_2021h2:p22:t0:r10",
+     "page": 22,
+     "text": "II- › T- SMART ADVANCE CASH › Late Payment Charges — Yes | c2: 102060524 | c3: 2.5% of Loan Availed on Monthly Basis"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "bop_2021h1:p4:t0:r6",
+   "page": 4,
+   "text": "AC | women on wheels wow: MERA PAKISTAN MERA GHAR (LOW COST HOUSING)",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p25:t0:r17",
+     "page": 25,
+     "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Processing Fee/Charges (Non-refundable) The bank will not charge separately for eCIB NADRA Verisys. | c3: For all categories: Rs.5,000/- plus FED/PST"
+    },
+    {
+     "id": "bop_2021h2:p25:t0:r18",
+     "page": 25,
+     "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Valuation Charges, Legal Charges, foreclosure charges. All stamp duties, CVT, and any expenses related to property transfer, mortgage and redemption etc. | c3: At Actual"
+    },
+    {
+     "id": "bop_2021h2:p25:t0:r19",
+     "page": 25,
+     "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › External agency charges | c3: Charged at actual"
+    },
+    {
+     "id": "bop_2021h2:p3:t0:r7",
+     "page": 3,
+     "text": "AD | women on wheels wow: MERA PAKISTAN MERA GHAR (LOW COST HOUSING)"
+    },
+    {
+     "id": "bop_2021h2:p25:t0:r21",
+     "page": 25,
+     "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Pre-Payment (Partial or Full Adjustment) | c3: NIL"
+    },
+    {
+     "id": "bop_2021h2:p25:t0:r20",
+     "page": 25,
+     "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Early Payment (Unit Purchase Option) | c3: No restrictions on early payment/unit purchase."
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "new",
+   "id": "bop_2021h2:p27:t0:r2",
+   "page": 27,
+   "text": "II- › Intra-city(Within) | c2: Free | c3: Free",
+   "candidates": [
+    {
+     "id": "bop_2021h1:p13:t0:r2",
+     "page": 13,
+     "text": "II- › iii) — Cancellation of CDR | c3: Free"
+    },
+    {
+     "id": "bop_2021h1:p9:t0:r15",
+     "page": 9,
+     "text": "EXPORT REFINANCE › ii) If retired after 3 days but within 20 days of lodgment — No | c3: Ps. 56/1,000 per day or as per approval"
+    },
+    {
+     "id": "bop_2021h1:p20:t0:r14",
+     "page": 20,
+     "text": "II- › Cash Withdrawal at BOP ATM | c0: 7 | c3: Free"
+    },
+    {
+     "id": "bop_2021h1:p13:t0:r14",
+     "page": 13,
+     "text": "II- › G- BILLS › III — a) Instruments cleared/collected within Local Area of NIFT | c3: NIL"
+    },
+    {
+     "id": "bop_2021h1:p13:t0:r4",
+     "page": 13,
+     "text": "II- › c) — Verification of Payment Instruments (UC, CDR etc) | c3: Free"
+    },
+    {
+     "id": "bop_2021h1:p18:t0:r24",
+     "page": 18,
+     "text": "II- › a) Reactivation of Dormant/Unclaimed Account within branch — Yes | c0: 1 | c3: FREE (FOR RELATION STRENGTHENING)"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  },
+  {
+   "side": "old",
+   "id": "bop_2021h1:p23:t0:r4",
+   "page": 23,
+   "text": "II- › Repossession charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At Actual up to maximum of Rs.25,000/-, whichever is lower",
+   "candidates": [
+    {
+     "id": "bop_2021h2:p24:t0:r4",
+     "page": 24,
+     "text": "II- › Repossession charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At Actual up to maximum of Rs.25,000/-, whichever is lower"
+    },
+    {
+     "id": "bop_2021h2:p24:t0:r21",
+     "page": 24,
+     "text": "II- › Y- APNA ROZGAR SCHEME › Repossession charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual upto maximum of Rs. 100,000/- whichever is lower"
+    },
+    {
+     "id": "bop_2021h2:p24:t0:r12",
+     "page": 24,
+     "text": "II- › X- SESEUY 1.0 › Repossession charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual upto a maximum of Rs. 100,000/- whichever is lower"
+    },
+    {
+     "id": "bop_2021h2:p24:t0:r10",
+     "page": 24,
+     "text": "II- › Legal Charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual"
+    },
+    {
+     "id": "bop_2021h2:p24:t0:r33",
+     "page": 24,
+     "text": "II- › Z- FLEET FINANCING › Repossession Charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At Actual up to maximum of Rs.100,000/-, whichever is lower"
+    },
+    {
+     "id": "bop_2021h2:p24:t0:r3",
+     "page": 24,
+     "text": "II- › Registration charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual"
+    }
+   ],
+   "label": null,
+   "partners": [],
+   "unsure": false,
+   "bad_extraction": false,
+   "comment": ""
+  }
+ ],
+ "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
+ "method": "blind second labelling"
+}

@@ -358,7 +358,9 @@ def cmd_second(a) -> None:
     _save(_f(a.pair, "align", True), {**src, "labeller": None, "method": "blind second labelling", "items": rng.sample(items, k)})
     if _f(a.pair, "change").exists():
         ch = _load(_f(a.pair, "change"))
-        units = [{"old": u["old"], "new": u["new"], "align_label": u["align_label"], "changes": None} for u in ch["items"]]
+        # only the random sample: the changed-rows sample was labelled by the AI alone, so it has no first human label
+        units = [{"old": u["old"], "new": u["new"], "align_label": u["align_label"], "changes": None}
+                 for u in ch["items"] if u.get("sample") != "changed_rows"]
         _save(_f(a.pair, "change", True), {**ch, "labeller": None, "method": "blind second labelling", "items": rng.sample(units, max(1, round(0.2 * len(units))))})
     print("second-labeller copies written (labels blanked)")
 
