@@ -75,7 +75,7 @@ export interface E2Result {
 export interface E3Result {
   component: string; owner: string; flow: "B"; updated: string; status: Status;
   gold_changes: number;
-  detection: { method: "text_diff" | "structural"; precision: number; recall: number; f1: number }[];
+  detection: { method: "text_diff" | "structural" | "structural_gold_alignment"; precision: number; recall: number; f1: number }[];
   operation_accuracy: number | null;
   impact: { method: "rules" | "api_fewshot" | "local_fewshot"; model?: string; macro_f1: number; per_class: Record<"N" | "V" | "C" | "A" | "S", number>; schema_valid_rate: number }[];
   confusion?: { labels: string[]; matrix: number[][]; method: string };
