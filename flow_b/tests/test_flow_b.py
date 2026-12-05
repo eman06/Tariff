@@ -141,3 +141,24 @@ def test_text_line_value_split():
     assert m and m.group().lower() == "rs."
     assert _VALUE_START.search("(ix) Credit Information report At actual").group() == "At actual"
     assert _VALUE_START.search("Freestyle account for nilesh") is None
+
+
+def test_llm_cache_hit_skips_the_model(tmp_path, monkeypatch):
+    from flow_b import models
+    from flow_b.align import TieBreak
+    monkeypatch.setattr(models, "CACHE", tmp_path / "cache.jsonl")
+    monkeypatch.setattr(models, "LOG", tmp_path / "calls.jsonl")
+    monkeypatch.setattr(models, "_CACHE", None)
+    monkeypatch.delenv("FLOW_B_NO_CACHE", raising=False)
+    calls = []
+
+    def fake_post(backend, messages, temperature):
+        calls.append(1)
+        return '{"choice": "2", "reason": "same service"}', {"prompt_tokens": 10, "completion_tokens": 5}
+
+    monkeypatch.setattr(models, "_post", fake_post)
+    first, log1 = models.ask("local", "sys", "user", TieBreak, task="tiebreak")
+    second, log2 = models.ask("local", "sys", "user", TieBreak, task="tiebreak")
+    assert first == second and len(calls) == 1
+    assert log1.attempts == 1 and log2.attempts == 0
+    assert len((tmp_path / "calls.jsonl").read_text().splitlines()) == 1     # only the real call is logged

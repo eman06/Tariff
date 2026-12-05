@@ -13,6 +13,7 @@ One retry on invalid JSON, then the caller's fallback (None is returned).
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -27,6 +28,10 @@ from pydantic import BaseModel, ValidationError
 
 ROOT = Path(__file__).resolve().parents[1]
 LOG = ROOT / "data" / "flow_b" / "llm_calls.jsonl"
+# Valid answers are cached by (model, messages, temperature) so a re-run of an evaluation reuses the same answers
+# instead of calling the model again. Cache hits are not logged as calls, so perf_b only counts real calls.
+CACHE = ROOT / "data" / "flow_b" / "llm_cache.jsonl"
+_CACHE: Optional[dict] = None
 
 # USD per 1M tokens (input, output). Gemini 2.5 Flash list price, paid tier; local models cost 0.
 PRICES = {"gemini-2.5-flash": (0.30, 2.50), "google/gemini-2.5-flash": (0.30, 2.50), "qwen3:8b": (0.0, 0.0)}
@@ -82,16 +87,31 @@ class CallLog:
     error: Optional[str] = None
 
 
+_LIVE: dict[str, bool] = {}
+
+
 def available(backend: str) -> bool:
+    """True only if the backend answers a real one-line request (a listed model that cannot load, or an API key
+    without credit, is not available). Checked once per process."""
+    if backend in _LIVE:
+        return _LIVE[backend]
     cfg = BACKENDS[backend]
-    if cfg["key_env"]:
-        return bool(_key(cfg))
-    try:
-        with urllib.request.urlopen(cfg["base"].replace("/v1", "") + "/api/tags", timeout=3) as r:
-            tags = json.loads(r.read())
-        return any(m.get("name", "").startswith(cfg["model"]) for m in tags.get("models", []))
-    except Exception:
-        return False
+    ok = False
+    if cfg["key_env"] and not _key(cfg):
+        ok = False
+    else:
+        try:
+            if not cfg["key_env"]:
+                with urllib.request.urlopen(cfg["base"].replace("/v1", "") + "/api/tags", timeout=3) as r:
+                    tags = json.loads(r.read())
+                if not any(m.get("name", "").startswith(cfg["model"]) for m in tags.get("models", [])):
+                    raise RuntimeError("model not pulled")
+            _post(backend, [{"role": "user", "content": 'Reply with {"ok": true}'}], 0.0)
+            ok = True
+        except Exception as e:
+            print(f"backend {backend} not available: {str(e)[:120]}")
+    _LIVE[backend] = ok
+    return ok
 
 
 def _post(backend: str, messages: list[dict], temperature: float) -> tuple[str, dict]:
@@ -115,10 +135,35 @@ def _extract_json(text: str) -> str:
     return m.group(0) if m else text
 
 
+def _cache() -> dict:
+    global _CACHE
+    if _CACHE is None:
+        _CACHE = {}
+        if CACHE.exists():
+            for line in CACHE.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    d = json.loads(line)
+                    _CACHE[d["key"]] = d["text"]
+    return _CACHE
+
+
+def _cache_key(model: str, messages: list[dict], temperature: float) -> str:
+    raw = json.dumps({"m": model, "msg": messages, "t": temperature}, sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
 def ask(backend: str, system: str, user: str, schema: type[T], task: str,
         temperature: float = 0.0) -> tuple[Optional[T], CallLog]:
     cfg = BACKENDS[backend]
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    key = _cache_key(cfg["model"], messages, temperature)
+    if os.environ.get("FLOW_B_NO_CACHE") != "1" and key in _cache():
+        try:
+            hit = schema.model_validate_json(_extract_json(_cache()[key]))
+            return hit, CallLog(task=task, backend=backend, model=cfg["model"], seconds=0.0, prompt_tokens=0,
+                                completion_tokens=0, cost_usd=0.0, valid=True, attempts=0, error=None)
+        except ValidationError:
+            pass
     t0 = time.perf_counter()
     pt = ct = 0
     err = None
@@ -131,6 +176,10 @@ def ask(backend: str, system: str, user: str, schema: type[T], task: str,
             ct += usage.get("completion_tokens", 0)
             parsed = schema.model_validate_json(_extract_json(text))
             err = None
+            _cache()[key] = text
+            CACHE.parent.mkdir(parents=True, exist_ok=True)
+            with CACHE.open("a", encoding="utf-8") as f:
+                f.write(json.dumps({"key": key, "task": task, "model": cfg["model"], "text": text}) + "\n")
             break
         except ValidationError as e:
             err = f"schema: {e.errors()[0]['msg']}"
