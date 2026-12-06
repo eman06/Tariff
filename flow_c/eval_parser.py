@@ -3,7 +3,7 @@
     python -m flow_c.eval_parser                # test split; writes parser.json
     python -m flow_c.eval_parser --split dev    # dev split; prints only (prompt and regex work happen on dev)
 
-Methods: "regex" (query.parse_regex) always; "llm" (query.parse_llm, Gemini 2.5 Flash) only when
+Methods: "regex" (query.parse_regex) always; "llm" (query.parse_llm, Gemini 3.5 Flash-Lite; see llm.py) only when
 llm.available(llm.DEFAULT_BACKEND). Only methods that actually ran are written.
 
 Metrics, over the n questions of the split:

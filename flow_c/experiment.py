@@ -231,6 +231,8 @@ def main() -> None:
         return
     qs = load_questions(args.questions)
     if args.limit:
+        import flow_c.llm as llm_mod
+        llm_mod.LOG = RUNS / "smoke" / "llm_calls.jsonl"      # smoke calls never enter the reported call log
         run(qs[: args.limit], args.modes, args.conditions, args.seeds, args.backend, out=RUNS / "smoke",
             workers=args.workers)
     else:

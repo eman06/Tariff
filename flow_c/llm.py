@@ -1,13 +1,20 @@
 """Language-model client for Flow C (query parsing and answer generation).
 
-    openrouter  Gemini 2.5 Flash through OpenRouter (OPENROUTER_API_KEY or OPEN_KEY_MAIN in .env); the default
-    api         Gemini 2.5 Flash through Google's OpenAI-compatible endpoint (GEMINI_API_KEY in .env)
+    api         Gemini 3.5 Flash-Lite through Google's OpenAI-compatible endpoint (GEMINI_API_KEY in .env); the default
+    openrouter  Gemini 3.5 Flash-Lite through OpenRouter (OPENROUTER_API_KEY or OPEN_KEY_MAIN in .env)
     local       Qwen3-8B through Ollama's OpenAI-compatible endpoint
 
+Model history: the proposal and the first runs used Gemini 2.5 Flash. In December 2026 it was retired on OpenRouter
+("no provider serves this model anymore") and closed to new users on Google's API, so Flow C switched to Gemini 3.5
+Flash-Lite through Google's API, the successor Google's error message names. Google's endpoint ignores `seed`, so the
+three runs per condition are independent samples at temperature 0.2.
+
 FLOW_C_BACKEND in .env overrides the default. Same pattern as flow_b/models.py: JSON output validated with
-Pydantic, one retry, then the caller's fallback. Every call is appended to data/flow_c/llm_calls.jsonl, so
-perf_c.json is computed from real calls, never typed in. Cost is the provider's reported cost when it sends
-one (OpenRouter does), otherwise tokens x list price.
+Pydantic, one retry on a schema error, then the caller's fallback. Rate limits (429) and server errors (5xx) are
+retried with backoff (the wait counts in the measured latency). Replies are capped at MAX_TOKENS so a provider never
+reserves the model's full output limit. Every call is appended to LOG (data/flow_c/llm_calls.jsonl; experiment.py
+points smoke runs to their own file), so perf_c.json is computed from real calls, never typed in. Cost is the
+provider's reported cost when it sends one (OpenRouter does), otherwise tokens x list price.
 """
 from __future__ import annotations
 
@@ -26,14 +33,19 @@ from pydantic import BaseModel, ValidationError
 ROOT = Path(__file__).resolve().parents[1]
 LOG = ROOT / "data" / "flow_c" / "llm_calls.jsonl"
 
-# USD per 1M tokens (input, output): Gemini 2.5 Flash list price, paid tier; local models cost 0.
-PRICES = {"gemini-2.5-flash": (0.30, 2.50), "google/gemini-2.5-flash": (0.30, 2.50), "qwen3:8b": (0.0, 0.0)}
+# USD per 1M tokens (input, output), paid-tier list prices (output includes thinking tokens); local models cost 0.
+# A free-tier key is not billed, but cost is still reported at list price so runs are comparable.
+PRICES = {"gemini-3.5-flash-lite": (0.30, 2.50), "google/gemini-3.5-flash-lite": (0.30, 2.50),
+          "gemini-2.5-flash": (0.30, 2.50), "google/gemini-2.5-flash": (0.30, 2.50), "qwen3:8b": (0.0, 0.0)}
+MAX_TOKENS = 4096                               # reply cap (answers are short JSON; thinking tokens count too)
+RETRY_STATUS = (429, 500, 502, 503, 504)
+RETRY_WAITS = (2, 5, 10, 20)                    # seconds between retries of a rate-limited / failed request
 
 BACKENDS = {
-    "openrouter": {"model": "google/gemini-2.5-flash", "base": "https://openrouter.ai/api/v1",
-                   "key_env": ("OPENROUTER_API_KEY", "OPEN_KEY_MAIN"), "where": "Gemini 2.5 Flash via OpenRouter"},
-    "api": {"model": "gemini-2.5-flash", "base": "https://generativelanguage.googleapis.com/v1beta/openai",
-            "key_env": ("GEMINI_API_KEY",), "where": "Gemini 2.5 Flash API"},
+    "openrouter": {"model": "google/gemini-3.5-flash-lite", "base": "https://openrouter.ai/api/v1",
+                   "key_env": ("OPENROUTER_API_KEY", "OPEN_KEY_MAIN"), "where": "Gemini 3.5 Flash-Lite via OpenRouter"},
+    "api": {"model": "gemini-3.5-flash-lite", "base": "https://generativelanguage.googleapis.com/v1beta/openai",
+            "key_env": ("GEMINI_API_KEY",), "where": "Gemini 3.5 Flash-Lite API"},
     "local": {"model": "qwen3:8b", "base": os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434/v1"),
               "key_env": (), "where": "local Qwen3-8B (Ollama)"},
 }
@@ -52,7 +64,7 @@ def _load_env() -> None:
 
 
 _load_env()
-DEFAULT_BACKEND = os.environ.get("FLOW_C_BACKEND", "openrouter")
+DEFAULT_BACKEND = os.environ.get("FLOW_C_BACKEND", "api")
 
 
 def _key(backend: str) -> Optional[str]:
@@ -89,7 +101,7 @@ def available(backend: str) -> bool:
 def _post(backend: str, messages: list[dict], temperature: float, seed: Optional[int]) -> tuple[str, dict]:
     cfg = BACKENDS[backend]
     body = {"model": cfg["model"], "messages": messages, "temperature": temperature,
-            "response_format": {"type": "json_object"}}
+            "response_format": {"type": "json_object"}, "max_tokens": MAX_TOKENS}
     if backend == "local":
         body["reasoning_effort"] = "none"
     # Google's own OpenAI-compatible endpoint rejects "seed" (400), so `api` runs are independent samples at
@@ -100,8 +112,20 @@ def _post(backend: str, messages: list[dict], temperature: float, seed: Optional
     if cfg["key_env"]:
         headers["Authorization"] = f"Bearer {_key(backend)}"
     req = urllib.request.Request(cfg["base"] + "/chat/completions", data=json.dumps(body).encode(), headers=headers)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        out = json.loads(r.read())
+    for i in range(len(RETRY_WAITS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                out = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_STATUS or i == len(RETRY_WAITS):
+                raise
+            wait = RETRY_WAITS[i]
+            try:
+                wait = max(wait, min(60, int(e.headers.get("Retry-After") or 0)))
+            except (TypeError, ValueError):
+                pass
+            time.sleep(wait)
     return out["choices"][0]["message"]["content"] or "", out.get("usage", {})
 
 
