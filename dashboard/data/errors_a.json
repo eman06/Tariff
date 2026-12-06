@@ -1,95 +1,131 @@
 {
  "owner": "Eman",
- "updated": "2026-11-28T09:55:06+00:00",
+ "updated": "2026-12-06T15:46:59+00:00",
  "errors": [
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p034",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 78 labelled cells). Label note: Neither parser's PyMuPDF prefill found this table (empty template); transcribed in full. No horizontal rules, so one row per line item (rule 4).",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "pymupdf: cell F1 0.0 (0 predicted vs 78 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p037",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (2 predicted vs 69 labelled cells). Label note: No horizontal rules: one row per line item (rule 4). Prefill merged the whole upper block into one row and missed the 4b Payroll part.",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "pymupdf: cell F1 0.0 (2 predicted vs 69 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p038",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (2 predicted vs 52 labelled cells). Label note: Docling found no table (empty template); transcribed in full, one row per line item (rule 4). GL codes beside lines a)\u2013d) of 'Basic Card Replacement Fee' are offset; assignment to ",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "pymupdf: cell F1 0.0 (2 predicted vs 52 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p040",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (3 predicted vs 47 labelled cells). Label note: One row per line item (rule 4). Prefill shifted the Off-Us receipt fee and the 1-Bill slabs e)\u2013g) into the wrong rows and split roman numerals into their own column.",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "pymupdf: cell F1 0.0 (3 predicted vs 47 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "meezan_2025h2_p015",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 47 labelled cells). Label note: Column-aligned list (rule 1). Numbering merged into labels (rule 6); items (ix), (xvii), (xviii) split one row per label with its own value (rule 4).",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "pymupdf: cell F1 0.0 (0 predicted vs 47 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p003",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 86 labelled cells). Label note: Index-style page. Nested Service Fee grid is its own table (rule 2). Prefill missed the 'SME Deposit Bonanza' heading row and merged the card block into one cell.",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "docling: cell F1 0.0 (0 predicted vs 86 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p006",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 32 labelled cells). Label note: Prefill duplicated the whole Page 33 block into the heading cell; the heading cell holds only the section title.",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "docling: cell F1 0.0 (0 predicted vs 32 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p017",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 46 labelled cells). Label note: One ruled table with section rows; prefill split it in four and dropped 1.c and 4.d. The GL Account column sits inside the box without row rules; each code is assigned to the row i",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+   "cause": "parse",
+   "detail": "docling: cell F1 0.0 (0 predicted vs 46 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
   },
   {
    "stage": "E1",
    "owner": "Eman",
-   "status": "candidate (unverified)",
+   "status": "verified",
    "item": "alfalah_2025h2_p037",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 69 labelled cells). Label note: No horizontal rules: one row per line item (rule 4). Prefill merged the whole upper block into one row and missed the 4b Payroll part.",
+   "cause": "parse",
+   "detail": "docling: cell F1 0.0 (0 predicted vs 69 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "verified",
+   "item": "alfalah_2025h2_p038",
+   "cause": "parse",
+   "detail": "docling: cell F1 0.0 (0 predicted vs 52 gold cells)",
+   "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "nbp_2026h2_p004",
+   "cause": "pymupdf: low cell F1 vs draft label",
+   "detail": "cell F1 0.0 (0 predicted vs 181 labelled cells). Label note: Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3",
    "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
   },
   {
    "stage": "E1",
    "owner": "Eman",
    "status": "candidate (unverified)",
-   "item": "alfalah_2025h2_p038",
+   "item": "nbp_2026h2_p005",
+   "cause": "pymupdf: low cell F1 vs draft label",
+   "detail": "cell F1 0.0 (0 predicted vs 236 labelled cells). Label note: Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004).",
+   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "nbp_2026h2_p005",
    "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 52 labelled cells). Label note: Docling found no table (empty template); transcribed in full, one row per line item (rule 4). GL codes beside lines a)\u2013d) of 'Basic Card Replacement Fee' are offset; assignment to ",
+   "detail": "cell F1 0.8876 (262 predicted vs 236 labelled cells). Label note: Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004).",
+   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "candidate (unverified)",
+   "item": "nbp_2026h2_p004",
+   "cause": "docling: low cell F1 vs draft label",
+   "detail": "cell F1 0.9016 (205 predicted vs 181 labelled cells). Label note: Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3",
    "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
   },
   {
@@ -181,6 +217,15 @@
    "cause": "parser disagreement",
    "detail": "PyMuPDF 4 cells vs Docling 0 cells, agreement F1 0.00",
    "planned_fix": "add page to the gold sample; decide which parser is wrong"
+  },
+  {
+   "stage": "E1",
+   "owner": "Eman",
+   "status": "observed",
+   "item": "nbp_2026h1",
+   "cause": "scanned / OCR text layer",
+   "detail": "1 of 35 pages flagged for the vision fallback (scanned_ocr=0, ocr_noisy=1, empty=0)",
+   "planned_fix": "T3: send flagged pages to the vision-language model (week 2)"
   },
   {
    "stage": "E1",
