@@ -1,8 +1,18 @@
-// OWNER: Ali Mazhar (Flow B). Reads e2.json, e3.json, census.json (contracts E2Result, E3Result, CensusResult).
+// OWNER: Ali Mazhar (Flow B). Reads e2.json, e3.json, census.json (contracts E2Result, E3Result, CensusResult)
+// and kappa_b.json (written by python -m flow_b.gold.tool kappa; its shape is local to this page).
 // Every number comes from flow_b/eval_e2.py, eval_e3.py and census.py; nothing is typed in here.
 import { Badge, MetricBars, PageHead, Pending, Section, Stat, StatusBadge, Table } from "@/components/ui";
 import { fmt, load } from "@/lib/data";
 import type { CensusResult, E2Result, E3Result } from "@/lib/types";
+
+/** kappa_b.json: Cohen's kappa, main gold labels vs blind second labels (flow_b/gold/tool.py kappa). */
+interface KappaB {
+  updated: string;
+  alignment: { n: number; kappa: number | null };
+  impact: { n: number; kappa: number | null };
+  pairs: { pair: string; labeller: string | null }[];
+  pending_pairs: string[];
+}
 
 const LEVELS = ["table", "column", "row"] as const;
 const METHOD_LABEL: Record<string, string> = {
@@ -29,6 +39,7 @@ function pts(a: number, b: number) {
 
 export default function Alignment() {
   const e2 = load<E2Result>("e2"), e3 = load<E3Result>("e3"), census = load<CensusResult>("census");
+  const kappa = load<KappaB>("kappa_b");
   const goldRows = e2 ? e2.version_pairs.reduce((s, p) => s + p.gold_row_pairs, 0) : 0;
   const det = (m: string) => e3?.detection.find((d) => d.method === m);
   const hRow = e2?.methods.find((m) => m.name === "hungarian" && m.level === "row");
@@ -165,11 +176,31 @@ export default function Alignment() {
         </Section>
       )}
 
+      {!kappa ? (
+        <Pending owner="Ali" files={["kappa_b.json"]} contract="KappaB (page-local)" todo={[
+          "Second labeller labels the blind 20% copies (flow_b/guides/)",
+          "Run python -m flow_b.gold.tool kappa",
+        ]} />
+      ) : (
+        <Section title="Inter-annotator agreement (Cohen's kappa)"
+          note="Main gold labels vs a blind second labeller on a random 20% of each test pair: no first labels and no AI answers shown. Kappa is computed before disagreements were discussed. Target ≥ 0.7.">
+          <div className="grid">
+            <Stat label="Alignment labels" value={fmt.num(kappa.alignment.kappa)} sub={`n = ${kappa.alignment.n} items`} />
+            <Stat label="Impact labels (N/V/C/A/S)" value={fmt.num(kappa.impact.kappa)} sub={`n = ${kappa.impact.n} change units`} />
+            <Stat label="Test pairs covered" value={`${kappa.pairs.length} / ${kappa.pairs.length + kappa.pending_pairs.length}`}
+              sub={kappa.pairs.map((p) => p.labeller).filter((v, i, a) => v && a.indexOf(v) === i).join(", ") || "—"} />
+          </div>
+          {kappa.pending_pairs.length > 0 && (
+            <p className="small">Still waiting for second labels: {kappa.pending_pairs.join(", ")}. The kappa above covers the labelled pairs only.</p>
+          )}
+        </Section>
+      )}
+
       <Section title="What the numbers mean, and their limits">
         <ul className="small">
           <li>Only test pairs are reported. Thresholds (0.5 table, 0.55–0.80 grey zone), weights and the five few-shot examples were set on the dev pair.</li>
           <li>Rows come from PyMuPDF tables. Where the extractor misses a section (Meezan import/export pages) or finds no tables (both NBP files), those changes cannot be aligned at all; this is an E1 limit that shows up here as low recall and is listed on the errors page.</li>
-          <li>Gold is a random sample of rows per pair, not every row, so precision and recall are estimates over the sample. Main labels are AI pre-labels checked by Ali against the PDFs; a blind 20% copy per pair is waiting for a second labeller, so Cohen&rsquo;s kappa is still pending. 99 extra changes (changed-rows sample) are AI-only and are used for impact typing only.</li>
+          <li>Gold is a random sample of rows per pair, not every row, so precision and recall are estimates over the sample. Main labels are AI pre-labels checked by Ali against the PDFs; a blind 20% copy per pair is labelled a second time by another member, and Cohen&rsquo;s kappa is shown above (pairs still waiting for their second labels are listed there). 99 extra changes (changed-rows sample) are AI-only and are used for impact typing only.</li>
           <li>The text diff sees each row as one line with its header repeated. It cannot tell a period change from a value change, and a reworded service shows up as one removed and one added line.</li>
           <li>The API few-shot classifier (Gemini 2.5 Flash) was not run: the free key is refused (402 / model not available to new keys) and no paid credit was used, so E3 compares rules with local Qwen3-8B only and stays partial. Column-level alignment has no gold labels yet, so E2 is reported at table and row level.</li>
           <li>Meezan&rsquo;s own published old/new list for 2027 H1 is used only as a recall check, never as labels.</li>

@@ -1,0 +1,31 @@
+{
+ "alignment": {
+  "n": 30,
+  "kappa": 1.0
+ },
+ "impact": {
+  "n": 30,
+  "kappa": 0.8841698841698842
+ },
+ "updated": "2026-12-06",
+ "pairs": [
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "labeller": "Umaima Zeeshan"
+  },
+  {
+   "pair": "alfalah_2026h1__2026h2",
+   "labeller": "Umaima Zeeshan"
+  },
+  {
+   "pair": "meezan_2025h2__2026h1",
+   "labeller": "Umaima Zeeshan"
+  }
+ ],
+ "pending_pairs": [
+  "nbp_2026h1__2026h2",
+  "bop_2021h1__2021h2",
+  "meezan_2026h2__2027h1"
+ ],
+ "note": "Cohen's kappa between the main labels and the blind second labels, before disagreements were discussed"
+}
