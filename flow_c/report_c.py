@@ -241,7 +241,26 @@ def errors(failures: list[dict], updated: str, per_cause: int = 5) -> dict:
     return {"owner": OWNER, "updated": updated, "errors": out}
 
 
+def kappa_only() -> None:
+    """Refresh only `question_kappa` in the existing experiment.json (kappa is computed before any new run)."""
+    from flow_c.questions.kappa import compute as question_kappa
+    f = OUT / "experiment.json"
+    if not f.exists():
+        print("no experiment.json yet; question_kappa is added on the next full report")
+        return
+    x = json.loads(f.read_text(encoding="utf-8"))
+    x["question_kappa"] = question_kappa()
+    f.write_text(json.dumps(x, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    k = x["question_kappa"]
+    print(f"updated question_kappa in dashboard/data/experiment.json: {k['status']}, qtype {k['qtype_kappa']}, "
+          f"keep {k['keep_kappa']} (n={k['n']})")
+
+
 def main() -> None:
+    import sys
+    if "--kappa-only" in sys.argv[1:]:
+        kappa_only()
+        return
     runs = load_runs()
     if not runs:
         print(f"no runs in {RUNS.relative_to(ROOT)}; nothing written. "

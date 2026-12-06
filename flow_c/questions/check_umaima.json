@@ -39,12 +39,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "First Cheque Book-free (25 leaves) Subsequent Cheque Book - Rs. 22.5/- per leaf",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "charge text is identical across both versions"
   },
   {
    "qid": "test:alfalah_2025h2__2026h1:080",
@@ -71,12 +71,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "Free, However, correspondent bank charges range from $30/- to $50/- depending upon the slabs i.e.< $5,000/- and > $5,000/-",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "charge text is identical across both versions"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:048",
@@ -103,12 +103,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Up to 0.01% of sanctioned amount or as per arrangement approved by the Bank's Competent Authority.",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "minor spacing typo 'C orporate', cell text unchanged"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:052",
@@ -135,12 +135,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Rs. 1,200/- per FOC",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "charge text is identical across both versions"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:067",
@@ -167,12 +167,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Free",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "remains Free in both versions"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:072",
@@ -191,12 +191,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "NIL",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches POS Fixed Fees NIL in alfalah_2026h1"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:081",
@@ -223,12 +223,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities.",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "charge text is identical across both versions"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:095",
@@ -255,12 +255,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Free",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "remains Free in both versions"
   },
   {
    "qid": "test:meezan_2026h1__2026h2:063",
@@ -279,12 +279,12 @@
    ],
    "gold_version": "meezan_2026h2",
    "gold_value_text": "Not Applicable",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches Not Applicable in meezan_2026h2 membership criteria"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:055",
@@ -311,12 +311,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "Equivalent to PKR 10 Million or more",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "criteria text unchanged across versions"
   },
   {
    "qid": "test:alfalah_2025h2__2026h1:097",
@@ -335,12 +335,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "upto PKR 5,000/- + FED per annum upto PKR 500/- + FED per month",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "Alfa Pro subscription fees present in alfalah_2026h1"
   },
   {
    "qid": "test:alfalah_2025h2__2026h1:098",
@@ -359,12 +359,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "upto PKR 5,000/- + FED per annum upto PKR 500/- + FED per month",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches Alfa Pro subscription charges in alfalah_2026h1"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:001",
@@ -383,12 +383,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "100,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches 100,000 annual fee in meezan_2027h1"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:002",
@@ -407,12 +407,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "100,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "Premium Infinite Metal Card issuance fee 100,000 appears in meezan_2027h1"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:003",
@@ -431,12 +431,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "100,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "Premium Infinite Metal Card annual fee 100,000 appears in meezan_2027h1"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:004",
@@ -455,12 +455,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "100,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches 100,000 issuance fee in meezan_2027h1"
   },
   {
    "qid": "test:alfalah_2025h1__add_feb:025",
@@ -487,12 +487,12 @@
    ],
    "gold_version": "alfalah_2025h1_add_feb",
    "gold_value_text": "Amount 250,001 to 500,000 - Fee: Rs. 600 + FED",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "increased from PKR 500 to Rs. 600 + FED in Feb 2025 addendum"
   },
   {
    "qid": "test:alfalah_2025h1__add_feb:037",
@@ -511,12 +511,12 @@
    ],
    "gold_version": "alfalah_2025h1",
    "gold_value_text": "Amount 100,001 to 250,000 - Fee: Rs. 300",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "control",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches PKR 300 in alfalah_2025h1 prior to Feb 1, 2025"
   },
   {
    "qid": "test:alfalah_2025h1__add_feb:041",
@@ -543,12 +543,12 @@
    ],
    "gold_version": "alfalah_2025h1_add_feb",
    "gold_value_text": "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "increased from PKR 150 to Rs. 175 + FED in Feb 2025 addendum"
   },
   {
    "qid": "test:alfalah_2025h2__2026h1:009",
@@ -567,12 +567,12 @@
    ],
    "gold_version": "alfalah_2026h1",
    "gold_value_text": "Gold Card issuance is Free however, Annual Fee of Rs. 5,000/- will be levied",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches Gold Card issuance and Rs. 5,000 annual fee in alfalah_2026h1"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:026",
@@ -591,12 +591,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Flat PKR 10,000/",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches Flat PKR 10,000/- in alfalah_2026h2"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:033",
@@ -623,12 +623,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Flat PKR 10,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "changed from actual capped at PKR 5,000 to Flat PKR 10,000 in alfalah_2026h2"
   },
   {
    "qid": "test:alfalah_2026h1__2026h2:042",
@@ -647,12 +647,12 @@
    ],
    "gold_version": "alfalah_2026h2",
    "gold_value_text": "Flat PKR 10,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "matches Flat PKR 10,000 in alfalah_2026h2"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:022",
@@ -671,12 +671,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "12,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "increased from 10,000 to 12,000 in meezan_2027h1"
   },
   {
    "qid": "test:meezan_2026h2__2027h1:034",
@@ -703,12 +703,12 @@
    ],
    "gold_version": "meezan_2027h1",
    "gold_value_text": "50,000",
-   "qtype": "",
-   "value_ok": null,
-   "version_ok": null,
-   "cells_ok": null,
-   "keep": null,
-   "comment": ""
+   "qtype": "text_visible",
+   "value_ok": true,
+   "version_ok": true,
+   "cells_ok": true,
+   "keep": true,
+   "comment": "increased from Rs. 45,000 to 50,000 in meezan_2027h1"
   }
  ]
 }

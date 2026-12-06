@@ -1,0 +1,30 @@
+{
+ "status": "complete",
+ "sample_size": 25,
+ "checkers": [
+  "Umaima",
+  "Ali Mazhar"
+ ],
+ "answered": {
+  "umaima": 25,
+  "ali": 25
+ },
+ "n": 25,
+ "qtype_kappa": 0.5856,
+ "keep_kappa": 0.0,
+ "computed": "2026-12-06T14:24:09+00:00",
+ "qtype_agreement": 0.76,
+ "keep_agreement": 0.8,
+ "disagreements": [
+  "test:alfalah_2026h1__2026h2:048",
+  "test:alfalah_2026h1__2026h2:072",
+  "test:meezan_2026h1__2026h2:063",
+  "test:meezan_2026h2__2027h1:055",
+  "test:alfalah_2025h2__2026h1:098",
+  "test:meezan_2026h2__2027h1:001",
+  "test:meezan_2026h2__2027h1:002",
+  "test:meezan_2026h2__2027h1:003",
+  "test:meezan_2026h2__2027h1:004",
+  "test:alfalah_2025h1__add_feb:037"
+ ]
+}

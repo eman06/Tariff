@@ -117,4 +117,5 @@ export interface ExperimentResult {
 export interface QuestionKappa {
   status: "pending" | "complete"; sample_size: number; checkers: string[]; n: number;
   qtype_kappa: number | null; keep_kappa: number | null; computed: string;
+  qtype_agreement?: number; keep_agreement?: number;   // raw share of items labelled the same
 }

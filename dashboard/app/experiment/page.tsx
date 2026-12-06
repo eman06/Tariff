@@ -53,7 +53,7 @@ function ExperimentView({ x }: { x: ExperimentFile }) {
           value={x.question_kappa?.status === "complete" && x.question_kappa.qtype_kappa != null
             ? <span>{fmt.num(x.question_kappa.qtype_kappa, 2)}</span> : <span className="muted">pending</span>}
           sub={x.question_kappa?.status === "complete"
-            ? `qtype; keep ${fmt.num(x.question_kappa.keep_kappa, 2)} · n = ${x.question_kappa.n} · ${x.question_kappa.checkers.join(" vs ")}`
+            ? `qtype (agreement ${fmt.pct(x.question_kappa.qtype_agreement)}); keep ${fmt.num(x.question_kappa.keep_kappa, 2)} (agreement ${fmt.pct(x.question_kappa.keep_agreement)}) · n = ${x.question_kappa.n} · ${x.question_kappa.checkers.join(" vs ")}, before discussion`
             : "two checkers, 20% sample, computed before discussion"} />
       </div>
 
