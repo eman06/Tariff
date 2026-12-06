@@ -99,9 +99,9 @@
   },
   "test:alfalah_2025h1__add_feb:025": {
    "qtype": "text_visible",
-   "keep": true,
-   "reason": "both checkers agreed",
-   "source": "agreed (kappa sample)"
+   "keep": false,
+   "reason": "old-version gold cell is the glued CDM row (all slabs in one cell, wrong column header); Ali cells_ok false",
+   "source": "agreed keep in the sample, dropped after kappa (Umaima with Ali), same reason as test:alfalah_2025h1__add_feb:037"
   },
   "test:alfalah_2025h1__add_feb:037": {
    "qtype": "text_visible",
@@ -111,9 +111,9 @@
   },
   "test:alfalah_2025h1__add_feb:041": {
    "qtype": "text_visible",
-   "keep": true,
-   "reason": "both checkers agreed",
-   "source": "agreed (kappa sample)"
+   "keep": false,
+   "reason": "old-version gold cell is the glued CDM row (all slabs in one cell, wrong column header); Ali cells_ok false",
+   "source": "agreed keep in the sample, dropped after kappa (Umaima with Ali), same reason as test:alfalah_2025h1__add_feb:037"
   },
   "test:alfalah_2025h2__2026h1:009": {
    "qtype": "text_visible",
