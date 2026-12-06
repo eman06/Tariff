@@ -2,7 +2,7 @@
  "component": "E1 \u00b7 Table extraction",
  "owner": "Eman Ihsan (23i-0530)",
  "flow": "A",
- "updated": "2026-12-06T15:46:59+00:00",
+ "updated": "2026-12-06T16:13:04+00:00",
  "status": "partial",
  "corpus": [
   {
@@ -25,6 +25,20 @@
    "kind": "base",
    "period": "2025-07-01/2025-12-31",
    "pages": 71
+  },
+  {
+   "doc_id": "bop_2021h1",
+   "bank": "Bank of Punjab",
+   "kind": "base",
+   "period": "2021-01-01/2021-06-30",
+   "pages": 27
+  },
+  {
+   "doc_id": "bop_2021h2",
+   "bank": "Bank of Punjab",
+   "kind": "base",
+   "period": "2021-07-01/2021-12-31",
+   "pages": 29
   },
   {
    "doc_id": "meezan_2025h2",
@@ -70,16 +84,6 @@
   }
  ],
  "missing_documents": [
-  {
-   "doc_id": "bop_2021h1",
-   "bank": "Bank of Punjab",
-   "reason": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
-  },
-  {
-   "doc_id": "bop_2021h2",
-   "bank": "Bank of Punjab",
-   "reason": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
-  },
   {
    "doc_id": "bop_2024h2",
    "bank": "Bank of Punjab",
@@ -132,6 +136,24 @@
    "scanned_ocr": 0,
    "ocr_noisy": 0,
    "empty": 0,
+   "needs_vlm": 0
+  },
+  {
+   "doc_id": "bop_2021h1",
+   "pages": 27,
+   "ok": 27,
+   "scanned_ocr": 0,
+   "ocr_noisy": 0,
+   "empty": 0,
+   "needs_vlm": 0
+  },
+  {
+   "doc_id": "bop_2021h2",
+   "pages": 29,
+   "ok": 28,
+   "scanned_ocr": 0,
+   "ocr_noisy": 0,
+   "empty": 1,
    "needs_vlm": 0
   },
   {
@@ -232,6 +254,26 @@
      "sec_per_page": 0.328
     },
     {
+     "doc_id": "bop_2021h1",
+     "pages": 27,
+     "tables": 30,
+     "cells": 2300,
+     "parsed_values": 697,
+     "pages_with_tables": 24,
+     "seconds": 61.181,
+     "sec_per_page": 2.266
+    },
+    {
+     "doc_id": "bop_2021h2",
+     "pages": 29,
+     "tables": 37,
+     "cells": 2396,
+     "parsed_values": 719,
+     "pages_with_tables": 26,
+     "seconds": 85.962,
+     "sec_per_page": 2.964
+    },
+    {
      "doc_id": "meezan_2025h2",
      "pages": 23,
      "tables": 9,
@@ -283,11 +325,11 @@
     }
    ],
    "totals": {
-    "pages": 179,
-    "tables": 131,
-    "cells": 5182,
-    "parsed_values": 3543,
-    "seconds": 141.057
+    "pages": 235,
+    "tables": 198,
+    "cells": 9878,
+    "parsed_values": 4959,
+    "seconds": 288.2
    }
   },
   {
@@ -324,6 +366,26 @@
      "pages_with_tables": 54,
      "seconds": 573.057,
      "sec_per_page": 8.071
+    },
+    {
+     "doc_id": "bop_2021h1",
+     "pages": 27,
+     "tables": 48,
+     "cells": 1969,
+     "parsed_values": 664,
+     "pages_with_tables": 25,
+     "seconds": 687.435,
+     "sec_per_page": 25.461
+    },
+    {
+     "doc_id": "bop_2021h2",
+     "pages": 29,
+     "tables": 48,
+     "cells": 1993,
+     "parsed_values": 744,
+     "pages_with_tables": 27,
+     "seconds": 524.382,
+     "sec_per_page": 18.082
     },
     {
      "doc_id": "meezan_2025h2",
@@ -367,30 +429,30 @@
     }
    ],
    "totals": {
-    "pages": 168,
-    "tables": 196,
-    "cells": 10169,
-    "parsed_values": 4123,
-    "seconds": 3532.452
+    "pages": 224,
+    "tables": 292,
+    "cells": 14131,
+    "parsed_values": 5531,
+    "seconds": 4744.269
    }
   }
  ],
  "agreement": {
-  "pages_compared": 115,
-  "mean_cell_f1": 0.2598,
-  "median_cell_f1": 0.0,
-  "pages_below_0_5": 92,
+  "pages_compared": 167,
+  "mean_cell_f1": 0.4304,
+  "median_cell_f1": 0.3265,
+  "pages_below_0_5": 96,
   "histogram": [
-   61,
+   64,
    5,
    9,
    13,
-   4,
+   5,
    1,
-   3,
-   1,
-   3,
-   15
+   5,
+   15,
+   13,
+   37
   ]
  },
  "gold": {
