@@ -121,13 +121,11 @@ def apply_fallback(base: CanonicalDocument, pdf: Path, flagged: list[int], key: 
             try:
                 vp, meta = call_gemini(png, key)
             except RuntimeError as e:
-                lg.write(json.dumps({"page": pg, "error": str(e)}) + "
-")
+                lg.write(json.dumps({"page": pg, "error": str(e)}) + "\n")
                 print(f"  p{pg}: FAILED ({e}); keeping Docling's tables")
                 continue
             done[pg] = [vtable_to_table(base.doc_id, pg, k, vt) for k, vt in enumerate(vp.tables)]
-            lg.write(json.dumps({"page": pg, "tables": len(vp.tables), **meta}) + "
-")
+            lg.write(json.dumps({"page": pg, "tables": len(vp.tables), **meta}) + "\n")
             print(f"  p{pg}: {len(vp.tables)} tables  {meta['seconds']}s  ${meta['cost_usd']}")
     tables = [t for t in base.tables if t.page not in done] + [t for ts in done.values() for t in ts]
     out = CanonicalDocument(doc_id=base.doc_id, parser="docling_vlm",
