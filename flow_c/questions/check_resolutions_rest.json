@@ -2,10 +2,10 @@
  "note": "Final labels for the 73 questions outside the kappa sample, checked by Umaima alone (protocol step 5). Applied with apply_checks.py.",
  "items": {
   "test:alfalah_2026h1__2026h2:005": {
-   "qtype": "structure_only",
+   "qtype": "text_visible",
    "keep": true,
-   "reason": "checked against PDF, kept",
-   "source": "single checker (protocol step 5)"
+   "reason": "charge changed (capped Rs. 5,000 -> flat PKR 10,000); corrected from structure_only on review, consistent with :007/:028",
+   "source": "single checker, corrected on review"
   },
   "test:alfalah_2025h2__2026h1:006": {
    "qtype": "text_visible",
@@ -128,10 +128,10 @@
    "source": "single checker (protocol step 5)"
   },
   "test:alfalah_2025h2__2026h1:030": {
-   "qtype": "control",
+   "qtype": "text_visible",
    "keep": true,
-   "reason": "checked against PDF, kept",
-   "source": "single checker (protocol step 5)"
+   "reason": "annual fee Rs. 4,400 -> Rs. 5,000; corrected from control on review, same cell as :009",
+   "source": "single checker, corrected on review"
   },
   "test:alfalah_2026h1__2026h2:031": {
    "qtype": "text_visible",
@@ -351,9 +351,9 @@
   },
   "test:meezan_2026h2__2027h1:079": {
    "qtype": "control",
-   "keep": true,
-   "reason": "checked against PDF, kept",
-   "source": "single checker (protocol step 5)"
+   "keep": false,
+   "reason": "membership criteria, not a charge (dropped on review, as :055/:063 in the kappa sample)",
+   "source": "single checker, dropped on review"
   },
   "test:alfalah_2026h1__2026h2:082": {
    "qtype": "control",
@@ -375,9 +375,9 @@
   },
   "test:meezan_2026h1__2026h2:085": {
    "qtype": "control",
-   "keep": true,
-   "reason": "checked against PDF, kept",
-   "source": "single checker (protocol step 5)"
+   "keep": false,
+   "reason": "membership criteria, not a charge (dropped on review, as :055/:063 in the kappa sample)",
+   "source": "single checker, dropped on review"
   },
   "test:alfalah_2026h1__2026h2:086": {
    "qtype": "control",
