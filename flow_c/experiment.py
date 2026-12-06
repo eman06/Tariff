@@ -163,16 +163,18 @@ def diagnose(q: QAQuestion, condition: str, cells: dict, changes: Optional[list]
     }
 
 
-def _ask(pipeline, q: QAQuestion, condition: str, backend: str, seed: int, source: str) -> tuple[Answer, Optional[list[str]]]:
-    """pipeline.ask fills `trace["hits"]` with the retrieved cells, so E4 and E5 can be separated."""
+def _ask(pipeline, q: QAQuestion, condition: str, backend: str, seed: int, source: str) -> tuple[Answer, Optional[list[str]], dict]:
+    """pipeline.ask fills `trace["hits"]` with the retrieved cells, so E4 and E5 can be separated, and
+    `trace["stages"]` with seconds per stage (parse, dates, validity, retrieve, changes, answer, verify)."""
     trace: dict = {}
     a = pipeline.ask(question=q.question, condition=condition, today=q.today, family=q.family, backend=backend,
                      seed=seed, source=source, trace=trace)
     hits = trace.get("hits")
-    return a, None if hits is None else [h["cell_id"] for h in hits]
+    return a, None if hits is None else [h["cell_id"] for h in hits], trace.get("stages", {})
 
 
-def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out: Path = RUNS) -> list[Path]:
+def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out: Path = RUNS,
+        workers: int = WORKERS) -> list[Path]:
     from flow_c import pipeline, query
     # The three conditions must share the parser output: parse each question once (temperature 0) and reuse it.
     query.parse_llm = functools.lru_cache(maxsize=None)(query.parse_llm)
@@ -189,21 +191,22 @@ def run(questions: list[QAQuestion], modes, conditions, seeds, backend: str, out
             for seed in seeds:
                 def one(q: QAQuestion) -> dict:
                     t0 = time.perf_counter()
-                    a, retrieved = _ask(pipeline, q, condition, backend, seed, source)
+                    a, retrieved, stages = _ask(pipeline, q, condition, backend, seed, source)
                     item = {"qid": q.qid, "qtype": q.qtype, "template": q.template,
-                            "seconds": round(time.perf_counter() - t0, 3),
+                            "seconds": round(time.perf_counter() - t0, 3), "stages": stages,
                             "answer": a.model_dump(mode="json"), "score": score(q, a, eff),
                             "retrieved": retrieved}
                     if mode == "pipeline":
                         item["diag"] = diagnose(q, condition, cells, changes_by_pair[pair_of(q)], retrieved)
                     return item
-                with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+                with ThreadPoolExecutor(max_workers=workers) as pool:
                     items = list(pool.map(one, questions))
                 f = out / f"{mode}__{condition}__s{seed}.json"
                 f.write_text(json.dumps({
                     "mode": mode, "condition": condition, "seed": seed, "backend": backend,
                     "model": next((i["answer"]["model"] for i in items if i["answer"].get("model")), None),
-                    "temperature": TEMPERATURE, "finished": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                    "temperature": TEMPERATURE, "workers": workers,
+                    "finished": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                     "questions": len(items), "items": items}, indent=1), encoding="utf-8")
                 print(f"{f.name}: {sum(i['score']['answer_correct'] for i in items)}/{len(items)} correct")
                 written.append(f)
@@ -218,6 +221,9 @@ def main() -> None:
     ap.add_argument("--seeds", nargs="+", type=int, default=list(SEEDS))
     ap.add_argument("--backend", default=DEFAULT_BACKEND, choices=list(BACKENDS))
     ap.add_argument("--limit", type=int, help="first N questions only; written to runs/smoke/, never reported")
+    ap.add_argument("--workers", type=int, default=WORKERS,
+                    help="questions answered at once (default 16); 1 measures latency without API contention. "
+                         "Does not change the answers.")
     args = ap.parse_args()
     from flow_c.llm import available
     if not available(args.backend):
@@ -225,9 +231,10 @@ def main() -> None:
         return
     qs = load_questions(args.questions)
     if args.limit:
-        run(qs[: args.limit], args.modes, args.conditions, args.seeds, args.backend, out=RUNS / "smoke")
+        run(qs[: args.limit], args.modes, args.conditions, args.seeds, args.backend, out=RUNS / "smoke",
+            workers=args.workers)
     else:
-        run(qs, args.modes, args.conditions, args.seeds, args.backend)
+        run(qs, args.modes, args.conditions, args.seeds, args.backend, workers=args.workers)
 
 
 if __name__ == "__main__":
