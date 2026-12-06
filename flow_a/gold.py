@@ -193,6 +193,25 @@ def cmd_status() -> None:
           f"AI-drafted awaiting check: {len(draft_pages('test'))}  dev verified: {len(verified_pages('dev'))}")
 
 
+def cmd_verify(keys: list[str], who: str, undo: bool = False) -> None:
+    """Mark pages as checked by a person (or undo it). Cells must already be corrected in the JSON file."""
+    for key in keys:
+        f = GOLD / "pages" / f"{key.removesuffix('.json')}.json"
+        if not f.exists():
+            print(f"no such page: {key}")
+            continue
+        g = json.loads(f.read_text(encoding="utf-8"))
+        if undo:
+            g["verified"] = False
+        else:
+            if g.get("draft") and "drafted by" not in (g.get("notes") or ""):
+                g["notes"] = ((g.get("notes") or "") + f" [Label drafted by: {g.get('annotator')}; checked by {who}.]").strip()
+            g.update(verified=True, draft=False, annotator=who)
+        f.write_text(json.dumps(g, indent=1, ensure_ascii=False), encoding="utf-8")
+        print(f"{f.stem}: {'unverified' if undo else 'verified by ' + who}")
+    cmd_status()
+
+
 def _cell_html(x: str) -> str:
     import html
     return f"<td>{html.escape(x)}</td>" if x else "<td class=e></td>"
@@ -208,9 +227,9 @@ def cmd_review() -> None:
              "table{border-collapse:collapse;margin:6px 0 14px}td{border:1px solid #bbb;padding:2px 4px;"
              "vertical-align:top;max-width:380px}td.e{background:#f3f3f3}h2{margin:0 0 4px;font-size:15px}"
              ".v{color:#1f7a4d}.d{color:#a15c00}.grid{max-height:95vh;overflow:auto}</style>"
-             "<p style='padding:10px'>Open <code>gold/pages/&lt;page&gt;.json</code> next to this view. Fix any cell, "
-             "then set <code>\"verified\": true</code>, <code>\"draft\": false</code> and your name in "
-             "<code>annotator</code>. Re-run <code>python -m flow_a.gold review</code> to refresh.</p>"]
+             "<p style='padding:10px'>For each page: compare the grid with the image. If a cell is wrong, fix it in "
+             "<code>gold/pages/&lt;page&gt;.json</code>. Then mark the page checked with the command shown under its title. "
+             "Re-run <code>python -m flow_a.gold review</code> to refresh this view.</p>"]
     for f in pages:
         g = json.loads(f.read_text(encoding="utf-8"))
         key = f.stem
@@ -218,6 +237,7 @@ def cmd_review() -> None:
         grids = "".join("<table>" + "".join("<tr>" + "".join(_cell_html(c) for c in r) + "</tr>" for r in t["rows"])
                         + "</table>" for t in g["tables"])
         parts.append(f"<section id='{key}'><div><h2>{key} · {g['split']} · {state}</h2>"
+                     f"<p><code>python -m flow_a.gold verify {key} --who \"Eman Ihsan\"</code></p>"
                      f"<p>{html.escape(g.get('notes') or '')}</p><img loading=lazy src='img/{key}.png'></div>"
                      f"<div class=grid>{grids or '<p>(no table)</p>'}</div></section>")
     (GOLD / "review.html").write_text("".join(parts), encoding="utf-8")
@@ -231,6 +251,7 @@ def main() -> None:
     b = sub.add_parser("init"); b.add_argument("--dpi", type=int, default=110)
     sub.add_parser("status")
     sub.add_parser("review")
+    v = sub.add_parser("verify"); v.add_argument("keys", nargs="+"); v.add_argument("--who", required=True); v.add_argument("--undo", action="store_true")
     args = ap.parse_args()
     if args.cmd == "sample":
         cmd_sample(args.n, args.dev, args.seed)
@@ -238,6 +259,8 @@ def main() -> None:
         cmd_init(args.dpi)
     elif args.cmd == "review":
         cmd_review()
+    elif args.cmd == "verify":
+        cmd_verify(args.keys, args.who, args.undo)
     else:
         cmd_status()
 
