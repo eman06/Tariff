@@ -62,10 +62,10 @@
    "source": "settled after kappa (Umaima with Ali)"
   },
   "test:alfalah_2025h2__2026h1:097": {
-   "qtype": "text_visible",
+   "qtype": "structure_only",
    "keep": true,
-   "reason": "both checkers agreed",
-   "source": "agreed (kappa sample)"
+   "reason": "both checkers said text_visible; changed after kappa: no matched old cell (new Alfa Pro row), structure_only by the README definition and consistent with :098",
+   "source": "agreed in the sample, relabelled after kappa (Umaima)"
   },
   "test:alfalah_2025h2__2026h1:098": {
    "qtype": "structure_only",
