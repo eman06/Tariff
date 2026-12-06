@@ -17,6 +17,7 @@ Output: change records for Flow C (`data/flow_b/changes/<pair>.structural.<impac
 | `gold/` | `GUIDELINES.md`, labelling tool, labelled alignments and changes |
 | `eval_e2.py`, `eval_e3.py`, `census.py`, `report_b.py` | dashboard JSON; test split only. E3 also reports `structural_gold_alignment`: the same differ run on the gold links, a diagnostic that separates differ errors from alignment errors |
 | `bench.py` | real LLM calls on the dev pair for latency/cost |
+| `guides/` | what is left for teammates: [`GUIDE_UMAIMA.md`](guides/GUIDE_UMAIMA.md), [`GUIDE_EMAN.md`](guides/GUIDE_EMAN.md) (blind second labelling for kappa, shared-file review) |
 
 ## Run
 
