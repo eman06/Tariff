@@ -1,8 +1,50 @@
 # Flow C question set (E5, RQ2, RQ3)
 
-`qa_test.json` and `qa_dev.json` are lists of `QAQuestion` (`flow_c/contracts.py`). They are **drafts**: every item
-has `draft: true` and `annotator: "auto-generated from extracted tables, unchecked"`. Nothing computed on them may be
-reported as a result until the checks below are done; the dashboard labels such results "draft labels".
+`qa_test.json` and `qa_dev.json` are lists of `QAQuestion` (`flow_c/contracts.py`). **The test set is checked**: every
+one of its 71 questions was checked against the PDF by a person (`draft: false`, `annotator: "Umaima, checked against
+PDF"`); 27 questions were dropped and are kept, with the reason for each, in `qa_test_dropped.json`. The dev set
+(`qa_dev.json`, prompt work only, never reported) is still the generated draft.
+
+## Checking results (December 2026)
+
+| | control | text_visible | structure_only | total |
+|---|---|---|---|---|
+| generated (`build.py` 96 + `add_structure.py` 2) | 50 | 42 | 6 | 98 |
+| dropped after checking | 15 | 12 | 0 | 27 |
+| **final test set** | **35** | **30** | **6** | **71** |
+
+(Type corrections made while checking move items between columns: the final column counts are the checked labels.)
+
+- **Kappa (protocol steps 1–3).** 25-question sample (`check_sample.json`: 20% of control and text_visible drawn with
+  `random.Random(7)` per qtype, plus all 6 structure_only items), checked independently by Umaima and Ali Mazhar
+  (`check_umaima.json`, `check_ali.json`; Ali's sheet had no generator qtype, `gold_changed` or template). Before any
+  discussion: **qtype κ = 0.59** (19/25 = 76% agreement, below the 0.7 target); **keep κ = 0.00** with 80% agreement:
+  one checker kept every item, so kappa cannot rise above 0 whatever the overlap (`kappa.json`,
+  `python -m flow_c.questions.kappa`).
+- **Settling (step 4).** The 10 disagreements were settled after kappa (`check_resolutions.json`): 5 new-row questions
+  are structure_only under the definition above (Premium Infinite Metal Card ×4, Alfa Pro); 5 were dropped. Three
+  agreed items were then revisited: `:097` relabelled structure_only (no matched old cell, same row as `:098`) and the
+  two cash-deposit items `:025`/`:041` dropped for the glued row.
+- **The rest (step 5).** The other 73 questions were checked by Umaima alone (`check_umaima_rest.json`,
+  `check_resolutions_rest.json`); on review two type slips were corrected (`:005`, `:030` → text_visible) and two
+  membership-criteria items dropped for consistency with the sample.
+- **Why 27 were dropped:** 9 use Alfalah 2025H1's glued cash-deposit-machine row (all slabs in one cell under a wrong
+  header), 7 have a garbled or ambiguous row or label, 6 a truncated cell or row label, 4 are membership criteria
+  rather than charges, 1 has a wrong column header. Dropping the cash-deposit rows removes **every** question on the
+  1 February 2025 Alfalah addendum, so the final set has no addendum questions.
+- **Applied by** `python -m flow_c.questions.apply_checks` (run by the checker; it alone sets `draft: false`).
+- Evidence pages for checking come from `python -m flow_c.questions.evidence` (the PDF page of every gold cell).
+
+## Parser test set (`parser_test.json`)
+
+The 65 parser questions, their first labels and the regex patterns were drafted together, so the regex baseline was
+suspected of being inflated. Eman re-labelled the set blind from the question text alone (`parser_test_blind.json`,
+`python -m flow_c.questions.parser_relabel`): **58/65 agreed fully** with the old labels. Of the 7 differences, 6 kept
+the old label (4 service wordings, where the parser's convention is a short noun phrase; 3 date questions where the
+blind sheet's instructions had left out two rules of `dates.py`) and pt058 kept Eman's label (1–31 January 2027;
+`dates.py` resolves "from January 2027" asked in November 2026 to 1 January only, so every method misses that item).
+The labels were therefore confirmed rather than corrected: the regex baseline still scores high because the questions
+were written with its patterns, not because of label errors.
 
 ## How they were made
 
