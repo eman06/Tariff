@@ -2,53 +2,102 @@
  "component": "E2 · Cross-version alignment",
  "owner": "Ali Mazhar (23i-0796)",
  "flow": "B",
- "updated": "2026-11-28T14:36:41+00:00",
- "status": "not_run",
+ "updated": "2026-12-05T23:25:24+00:00",
+ "status": "partial",
  "version_pairs": [
   {
    "family": "alfalah_soc",
    "old": "alfalah_2025h2",
    "new": "alfalah_2026h1",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 50
   },
   {
    "family": "alfalah_soc",
    "old": "alfalah_2026h1",
    "new": "alfalah_2026h2",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 50
   },
   {
    "family": "nbp_soc",
    "old": "nbp_2026h1",
    "new": "nbp_2026h2",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 43
   },
   {
    "family": "bop_soc",
    "old": "bop_2021h1",
    "new": "bop_2021h2",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 50
   },
   {
    "family": "meezan_soc",
    "old": "meezan_2025h2",
    "new": "meezan_2026h1",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 50
   },
   {
    "family": "meezan_soc",
    "old": "meezan_2026h2",
    "new": "meezan_2027h1",
-   "gold_row_pairs": 0
+   "gold_row_pairs": 50
   }
  ],
- "methods": [],
+ "methods": [
+  {
+   "name": "exact",
+   "level": "table",
+   "precision": 0.3684,
+   "recall": 0.3684,
+   "f1": 0.3684,
+   "n": 133
+  },
+  {
+   "name": "exact",
+   "level": "row",
+   "precision": 0.5563,
+   "recall": 0.5525,
+   "f1": 0.5544,
+   "n": 295
+  },
+  {
+   "name": "hungarian",
+   "level": "table",
+   "precision": 0.594,
+   "recall": 0.594,
+   "f1": 0.594,
+   "n": 133
+  },
+  {
+   "name": "hungarian",
+   "level": "row",
+   "precision": 0.6656,
+   "recall": 0.6746,
+   "f1": 0.67,
+   "n": 295
+  },
+  {
+   "name": "hungarian+llm",
+   "level": "table",
+   "precision": 0.594,
+   "recall": 0.594,
+   "f1": 0.594,
+   "n": 133
+  },
+  {
+   "name": "hungarian+llm",
+   "level": "row",
+   "precision": 0.66,
+   "recall": 0.6712,
+   "f1": 0.6655,
+   "n": 295
+  }
+ ],
  "grey_zone": {
   "thresholds": [
    0.55,
    0.8
   ],
-  "pairs_sent_to_llm": 0,
-  "llm_accuracy": null
+  "pairs_sent_to_llm": 159,
+  "llm_accuracy": 0.1667
  }
 }

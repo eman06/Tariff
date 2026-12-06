@@ -2,10 +2,102 @@
  "component": "E3 · Change detection and impact typing",
  "owner": "Ali Mazhar (23i-0796)",
  "flow": "B",
- "updated": "2026-11-28T07:40:33+00:00",
- "status": "not_run",
- "gold_changes": 0,
- "detection": [],
- "operation_accuracy": null,
- "impact": []
+ "updated": "2026-12-06T01:57:17+00:00",
+ "status": "partial",
+ "gold_changes": 169,
+ "detection": [
+  {
+   "method": "text_diff",
+   "precision": 0.1748,
+   "recall": 0.6207,
+   "f1": 0.2727
+  },
+  {
+   "method": "structural",
+   "precision": 0.1176,
+   "recall": 0.4483,
+   "f1": 0.1864
+  },
+  {
+   "method": "structural_gold_alignment",
+   "precision": 0.6786,
+   "recall": 0.6552,
+   "f1": 0.6667
+  }
+ ],
+ "operation_accuracy": 0.7766,
+ "impact": [
+  {
+   "method": "rules",
+   "macro_f1": 0.3602,
+   "per_class": {
+    "N": 0.1081,
+    "V": 0.8289,
+    "C": 0.1053,
+    "A": 0.7586,
+    "S": 0.0
+   },
+   "schema_valid_rate": 1.0
+  },
+  {
+   "method": "local_fewshot",
+   "macro_f1": 0.4704,
+   "per_class": {
+    "N": 0.5361,
+    "V": 0.8555,
+    "C": 0.1818,
+    "A": 0.6452,
+    "S": 0.1333
+   },
+   "schema_valid_rate": 1.0,
+   "model": "qwen3:8b"
+  }
+ ],
+ "confusion": {
+  "labels": [
+   "N",
+   "V",
+   "C",
+   "A",
+   "S"
+  ],
+  "matrix": [
+   [
+    26,
+    8,
+    7,
+    7,
+    6
+   ],
+   [
+    8,
+    74,
+    2,
+    0,
+    1
+   ],
+   [
+    6,
+    2,
+    2,
+    0,
+    1
+   ],
+   [
+    1,
+    2,
+    0,
+    10,
+    1
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    1
+   ]
+  ],
+  "method": "local_fewshot"
+ }
 }

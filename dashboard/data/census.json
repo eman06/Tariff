@@ -1,0 +1,44 @@
+{
+ "owner": "Ali Mazhar (23i-0796)",
+ "updated": "2026-11-28T20:54:58+00:00",
+ "status": "complete",
+ "pairs": 6,
+ "vcas_changes": 41,
+ "structural": 16,
+ "misattributed_by_text_diff": 14,
+ "share": 0.6341,
+ "ci95": [
+  0.4812,
+  0.7641
+ ],
+ "by_pattern": [
+  {
+   "pattern": "period/unit change",
+   "count": 3
+  },
+  {
+   "pattern": "new sub-row",
+   "count": 8
+  },
+  {
+   "pattern": "removed row",
+   "count": 3
+  },
+  {
+   "pattern": "renamed service",
+   "count": 1
+  },
+  {
+   "pattern": "column added",
+   "count": 0
+  },
+  {
+   "pattern": "header scope",
+   "count": 0
+  },
+  {
+   "pattern": "footnote moved",
+   "count": 1
+  }
+ ]
+}
