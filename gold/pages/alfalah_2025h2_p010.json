@@ -3,9 +3,9 @@
  "page": 10,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill matches the printed grid. The printed savings-account table itself is misaligned by one row (e.g. 'Features | Rs. 43'); gold follows the print, which is a real source-data problem for Flow B/C.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill matches the printed grid. The printed savings-account table itself is misaligned by one row (e.g. 'Features | Rs. 43'); gold follows the print, which is a real source-data problem for Flow B/C. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -138,5 +138,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

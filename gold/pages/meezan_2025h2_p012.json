@@ -3,9 +3,9 @@
  "page": 12,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "The two ruled fee tables match the prefill. The F and G item/charge lists are column-aligned and count as tables (rule 1); neither parser found them.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "The two ruled fee tables match the prefill. The F and G item/charge lists are column-aligned and count as tables (rule 1); neither parser found them. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -164,5 +164,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

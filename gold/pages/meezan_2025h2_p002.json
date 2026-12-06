@@ -3,9 +3,9 @@
  "page": 2,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill split the 'Revision/New Charges' header over two rows and added empty spacer columns.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill split the 'Revision/New Charges' header over two rows and added empty spacer columns. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -72,5 +72,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

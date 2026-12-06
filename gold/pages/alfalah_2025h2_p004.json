@@ -3,9 +3,9 @@
  "page": 4,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "One cell per bordered region (rule 4). Prefill had scrambled word order in the Page 23 receipt-fee lines and 'Page 2 6'.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "One cell per bordered region (rule 4). Prefill had scrambled word order in the Page 23 receipt-fee lines and 'Page 2 6'. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -68,5 +68,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

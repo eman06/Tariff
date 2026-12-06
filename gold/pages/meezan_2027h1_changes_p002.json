@@ -3,9 +3,9 @@
  "page": 2,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill matched apart from a spurious empty row under the title. Bullet glyphs in the Premium Banking cells do not render in the PDF font.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill matched apart from a spurious empty row under the title. Bullet glyphs in the Premium Banking cells do not render in the PDF font. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -36,5 +36,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

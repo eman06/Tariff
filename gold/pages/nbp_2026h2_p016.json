@@ -3,9 +3,9 @@
  "page": 16,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Scanned bilingual page; no prefill. English table transcribed; late-payment and early-payment grids are nested tables (rule 2). Small print at 175 dpi; worth a careful human check. Urdu table not transcribed (X3).",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed; late-payment and early-payment grids are nested tables (rule 2). Small print at 175 dpi; worth a careful human check. Urdu table not transcribed (X3). [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -228,5 +228,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

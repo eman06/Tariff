@@ -3,9 +3,9 @@
  "page": 68,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Eligibility grid has no horizontal rules: one row per line item (rule 4). The boxed waiver list below is a single-column list, not a table.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Eligibility grid has no horizontal rules: one row per line item (rule 4). The boxed waiver list below is a single-column list, not a table. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -32,5 +32,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

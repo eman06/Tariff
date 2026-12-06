@@ -3,9 +3,9 @@
  "page": 16,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Column-aligned list (rule 1). POS and E-Commerce acquiring split one row per label (rule 4); numbering merged into labels.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Column-aligned list (rule 1). POS and E-Commerce acquiring split one row per label (rule 4); numbering merged into labels. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -72,5 +72,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

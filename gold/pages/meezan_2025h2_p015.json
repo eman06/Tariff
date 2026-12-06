@@ -3,9 +3,9 @@
  "page": 15,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Column-aligned list (rule 1). Numbering merged into labels (rule 6); items (ix), (xvii), (xviii) split one row per label with its own value (rule 4).",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Column-aligned list (rule 1). Numbering merged into labels (rule 6); items (ix), (xvii), (xviii) split one row per label with its own value (rule 4). [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -108,5 +108,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

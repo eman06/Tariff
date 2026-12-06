@@ -3,9 +3,9 @@
  "page": 1,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill merged 'International Courier Charges' with 'Assignment of Proceeds…' and left their values on separate rows.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill merged 'International Courier Charges' with 'Assignment of Proceeds…' and left their values on separate rows. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -168,5 +168,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

@@ -3,9 +3,9 @@
  "page": 40,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "One row per line item (rule 4). Prefill shifted the Off-Us receipt fee and the 1-Bill slabs e)–g) into the wrong rows and split roman numerals into their own column.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "One row per line item (rule 4). Prefill shifted the Off-Us receipt fee and the 1-Bill slabs e)–g) into the wrong rows and split roman numerals into their own column. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -112,5 +112,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

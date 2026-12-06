@@ -3,9 +3,9 @@
  "page": 53,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill put the first value cell's paragraphs in the wrong order; numbering merged into labels (rule 6).",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill put the first value cell's paragraphs in the wrong order; numbering merged into labels (rule 6). [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -72,5 +72,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

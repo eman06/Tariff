@@ -3,9 +3,9 @@
  "page": 37,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "No horizontal rules: one row per line item (rule 4). Prefill merged the whole upper block into one row and missed the 4b Payroll part.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "No horizontal rules: one row per line item (rule 4). Prefill merged the whole upper block into one row and missed the 4b Payroll part. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -152,5 +152,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

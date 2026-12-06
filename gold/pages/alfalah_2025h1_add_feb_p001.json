@@ -3,9 +3,9 @@
  "page": 1,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Existing fees are printed struck through. Merged Section/Charge Type/To Accounts/Page No. cells: text in the top-left cell.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Existing fees are printed struck through. Merged Section/Charge Type/To Accounts/Page No. cells: text in the top-left cell. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -75,5 +75,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

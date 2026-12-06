@@ -3,9 +3,9 @@
  "page": 3,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Index-style page. Nested Service Fee grid is its own table (rule 2). Prefill missed the 'SME Deposit Bonanza' heading row and merged the card block into one cell.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Index-style page. Nested Service Fee grid is its own table (rule 2). Prefill missed the 'SME Deposit Bonanza' heading row and merged the card block into one cell. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -204,5 +204,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

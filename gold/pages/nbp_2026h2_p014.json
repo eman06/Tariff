@@ -3,9 +3,9 @@
  "page": 14,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged into labels, rule 6); Urdu table not transcribed (X3).",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Scanned bilingual page; no prefill. English table transcribed (numbering merged into labels, rule 6); Urdu table not transcribed (X3). [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -84,5 +84,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

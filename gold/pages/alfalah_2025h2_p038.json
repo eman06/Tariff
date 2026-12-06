@@ -3,9 +3,9 @@
  "page": 38,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Docling found no table (empty template); transcribed in full, one row per line item (rule 4). GL codes beside lines a)–d) of 'Basic Card Replacement Fee' are offset; assignment to a), c), d) is a best reading — check.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Docling found no table (empty template); transcribed in full, one row per line item (rule 4). GL codes beside lines a)–d) of 'Basic Card Replacement Fee' are offset; assignment to a), c), d) is a best reading — check. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -132,5 +132,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

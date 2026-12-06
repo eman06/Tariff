@@ -3,9 +3,9 @@
  "page": 7,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Prefill missed the '5. Issuance, Retrieval…' row and moved the end of the Page 43 text into the SnaPack cell.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Prefill missed the '5. Issuance, Retrieval…' row and moved the end of the Page 43 text into the SnaPack cell. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -107,5 +107,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

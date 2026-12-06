@@ -3,9 +3,9 @@
  "page": 13,
  "split": "test",
  "prefilled_from": "pymupdf",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "H – Branch Banking item/charge list is a column-aligned table (rule 1); the two cheque-book grids are nested tables (rule 2). Prefill found only the grids, joined into one.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "H – Branch Banking item/charge list is a column-aligned table (rule 1); the two cheque-book grids are nested tables (rule 2). Prefill found only the grids, joined into one. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -124,5 +124,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }
