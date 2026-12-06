@@ -84,6 +84,8 @@ class CallLog:
     attempts: int
     seed: Optional[int] = None
     error: Optional[str] = None
+    http_retries: int = 0                     # 429/5xx retries inside _post
+    wait_s: float = 0.0                       # seconds spent waiting between those retries (included in `seconds`)
 
 
 def available(backend: str) -> bool:
@@ -112,6 +114,7 @@ def _post(backend: str, messages: list[dict], temperature: float, seed: Optional
     if cfg["key_env"]:
         headers["Authorization"] = f"Bearer {_key(backend)}"
     req = urllib.request.Request(cfg["base"] + "/chat/completions", data=json.dumps(body).encode(), headers=headers)
+    retries, waited = 0, 0.0
     for i in range(len(RETRY_WAITS) + 1):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -126,7 +129,10 @@ def _post(backend: str, messages: list[dict], temperature: float, seed: Optional
             except (TypeError, ValueError):
                 pass
             time.sleep(wait)
-    return out["choices"][0]["message"]["content"] or "", out.get("usage", {})
+            retries, waited = retries + 1, waited + wait
+    usage = dict(out.get("usage", {}))
+    usage["_http_retries"], usage["_wait_s"] = retries, waited      # rate-limit waits, logged apart from model time
+    return out["choices"][0]["message"]["content"] or "", usage
 
 
 def _extract_json(text: str) -> str:
@@ -142,6 +148,7 @@ def ask(backend: str, system: str, user: str, schema: type[T], task: str,
     t0 = time.perf_counter()
     pt = ct = 0
     reported: Optional[float] = None
+    retries, waited = 0, 0.0
     err = None
     parsed: Optional[T] = None
     attempts = 0
@@ -149,6 +156,8 @@ def ask(backend: str, system: str, user: str, schema: type[T], task: str,
     for attempts in (1, 2):
         try:
             text, usage = _post(backend, messages, temperature, seed)
+            retries += usage.get("_http_retries", 0)
+            waited += usage.get("_wait_s", 0.0)
             pt += usage.get("prompt_tokens", 0)
             ct += usage.get("completion_tokens", 0)
             if usage.get("cost") is not None:
@@ -166,7 +175,8 @@ def ask(backend: str, system: str, user: str, schema: type[T], task: str,
     cost = reported if reported is not None else (pt * pin + ct * pout) / 1e6
     log = CallLog(task=task, backend=backend, model=cfg["model"], seconds=round(time.perf_counter() - t0, 3),
                   prompt_tokens=pt, completion_tokens=ct, cost_usd=cost,
-                  valid=parsed is not None, attempts=attempts, seed=seed, error=err)
+                  valid=parsed is not None, attempts=attempts, seed=seed, error=err,
+                  http_retries=retries, wait_s=round(waited, 3))
     LOG.parent.mkdir(parents=True, exist_ok=True)
     with LOG.open("a", encoding="utf-8") as f:
         f.write(json.dumps(asdict(log)) + "\n")

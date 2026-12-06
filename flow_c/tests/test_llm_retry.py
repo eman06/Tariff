@@ -48,6 +48,7 @@ def test_429_is_retried_then_succeeds(fake):
     calls = fake(_http(429), _http(503), _ok())
     text, usage = llm._post("api", [{"role": "user", "content": "q"}], 0.2, 0)
     assert text == '{"a": 1}' and usage["prompt_tokens"] == 3 and len(calls) == 3
+    assert usage["_http_retries"] == 2 and usage["_wait_s"] == 0
     assert calls[0]["max_tokens"] == llm.MAX_TOKENS and "seed" not in calls[0]     # Google's endpoint rejects seed
 
 

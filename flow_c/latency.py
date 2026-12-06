@@ -18,7 +18,7 @@ import math
 from collections import defaultdict
 from pathlib import Path
 
-from flow_c.experiment import RUNS
+from flow_c.experiment import ROOT, RUNS
 
 STAGES = ("parse", "dates", "validity", "retrieve", "changes", "answer", "verify")
 
@@ -63,6 +63,17 @@ def main() -> None:
             xs = [it["seconds"] for r in rs if r["condition"] == cond for it in r["items"]]
             if xs:
                 print(f"  {cond}: n={len(xs)} p50 {pct(xs, .5):.2f}s p95 {pct(xs, .95):.2f}s")
+    log = d / "llm_calls.jsonl" if a.smoke else ROOT / "data" / "flow_c" / "llm_calls.jsonl"
+    if log.exists():
+        calls = [json.loads(x) for x in log.read_text(encoding="utf-8").splitlines() if x.strip()]
+        logged = [c for c in calls if "wait_s" in c]
+        waited = [c for c in logged if c["wait_s"] > 0]
+        print(f"\nLLM calls in {log.name}: {len(calls)}; rate-limit retries logged for {len(logged)}: "
+              f"{len(waited)} calls waited, {sum(c['wait_s'] for c in logged):.0f}s in total")
+        if logged:
+            model = [c["seconds"] - c["wait_s"] for c in logged]
+            print(f"  call time without rate-limit waits: p50 {pct(model, .5):.2f}s p95 {pct(model, .95):.2f}s "
+                  f"(with waits: p95 {pct([c['seconds'] for c in logged], .95):.2f}s)")
 
 
 if __name__ == "__main__":
