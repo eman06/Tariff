@@ -105,3 +105,26 @@ def test_ask_without_a_model_abstains_but_still_retrieves(stubs, monkeypatch):
     trace = {}
     a = pipeline.ask("Meezan card annual fee?", "P", today=date(2026, 3, 1), trace=trace)
     assert a.abstained and "GEMINI_API_KEY" in a.abstain_reason and trace["hits"][0]["cell_id"] == CELL.cell_id
+
+
+def test_flow_b_pair_names_map_to_the_new_doc():
+    # Flow B names pairs '<old doc>__<new period>' (flow_b/pairs.json); doc ids are '<bank>_<period>'
+    assert pipeline.new_doc_of("alfalah_2026h1__2026h2") == "alfalah_2026h2"
+    assert pipeline.new_doc_of("meezan_2026h2__2027h1") == "meezan_2027h1"
+    assert pipeline.new_doc_of("meezan_2025h2__meezan_2026h1") == "meezan_2026h1"
+    assert pipeline.new_doc_of("no_pair_here") is None
+
+
+def test_ask_finds_change_files_named_the_flow_b_way(stubs):
+    seen, d = stubs
+    pair = "meezan_2025h2__2026h1"                     # exactly how data/flow_b/changes/ names the committed files
+    rec = {"change_id": "c1", "pair": pair, "source": "structural", "operation": "cell_edit", "impact": "V",
+           "new_rid": f"{TID}:r4", "delta_pct": 12.0, "note": "annual fee up"}
+    (d / f"{pair}.structural.rules.json").write_text(json.dumps([rec]), encoding="utf-8")
+    (d / f"{pair}.text_diff.json").write_text(json.dumps([{**rec, "source": "text_diff", "impact": None}]), encoding="utf-8")
+    trace = {}
+    pipeline.ask("Meezan card annual fee?", "P", today=date(2026, 3, 1), trace=trace)
+    assert trace["change_files"] == [f"{pair}.structural.rules.json"] and "change_note" not in trace
+    assert "annual fee up" in seen["user"]
+    recs, files = pipeline.load_changes({NEW}, "text_diff")
+    assert len(recs) == 1 and files == [f"{pair}.text_diff.json"]

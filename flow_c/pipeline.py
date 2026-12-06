@@ -34,6 +34,25 @@ def _index(source: str):
     return _INDEX[source]
 
 
+PAIRS = ROOT / "flow_b" / "pairs.json"
+
+
+def new_doc_of(pair: str) -> Optional[str]:
+    """Doc id of the newer version of a Flow B pair id. Flow B names pairs '<old doc>__<new period>'
+    (e.g. 'alfalah_2026h1__2026h2' -> 'alfalah_2026h2'); flow_b/pairs.json is read when it lists the pair,
+    otherwise the bank prefix of the old doc is put in front of the new part. A pair already written as
+    '<old doc>__<new doc>' is returned unchanged."""
+    if "__" not in pair:
+        return None
+    if PAIRS.exists():
+        for p in json.loads(PAIRS.read_text(encoding="utf-8")).get("pairs", []):
+            if p.get("id") == pair:
+                return p["new"]
+    old, new = pair.split("__", 1)
+    prefix = old.split("_", 1)[0] + "_"
+    return new if new.startswith(prefix) else prefix + new
+
+
 def load_changes(docs: set[str], kind: str) -> tuple[Optional[list[ChangeRecord]], list[str]]:
     """Change records of `kind` ("structural" | "text_diff") for every pair whose new version is in `docs`.
     Returns (None, []) when no such file exists. With several structural variants (Flow B writes
@@ -43,7 +62,7 @@ def load_changes(docs: set[str], kind: str) -> tuple[Optional[list[ChangeRecord]
         pair, rest = f.name.split(".", 1)
         if rest != f"{kind}.json" and not rest.startswith(f"{kind}."):
             continue
-        if "__" in pair and pair.split("__", 1)[1] in docs:
+        if new_doc_of(pair) in docs:
             files.setdefault(pair, f)
     if not files:
         return None, []

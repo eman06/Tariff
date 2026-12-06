@@ -128,22 +128,27 @@ def _cell_index() -> dict:
     return {c.cell_id: c for c in index.build_cells(source="canonical")}
 
 
-def _change_records(pair: str, source: str) -> list:
+def _change_records(pair: str, source: str) -> Optional[list]:
+    """Flow B records of `source` for one pair; None when Flow B has no file for that pair (then E2/E3 cannot be
+    judged and are not attributed, instead of blaming alignment for a pair Flow B never processed)."""
     from flow_c.contracts import ChangeRecord
-    out = []
+    out, found = [], False
     for f in sorted(CHANGES.glob(f"{pair}.*.json")):
-        out += [r for r in (ChangeRecord.model_validate(x) for x in json.loads(f.read_text(encoding="utf-8")))
+        recs = [r for r in (ChangeRecord.model_validate(x) for x in json.loads(f.read_text(encoding="utf-8")))
                 if r.source == source]
-    return out
+        found = found or bool(recs) or f.name.split(".", 1)[1].startswith(source)
+        out += recs
+    return out if found else None
 
 
-def diagnose(q: QAQuestion, condition: str, cells: dict, changes: list, retrieved: Optional[list[str]]) -> dict:
+def diagnose(q: QAQuestion, condition: str, cells: dict, changes: Optional[list], retrieved: Optional[list[str]]) -> dict:
     in_index = all(c in cells for c in q.gold_cells)
     value_ok = None
     if in_index and q.template in VALUE_TEMPLATES and q.gold_value_text is not None:
         value_ok = any(values_match(cells[c].value_text, q.gold_value_text) for c in q.gold_cells)
     rows = {row_of(c) for c in q.gold_cells}
-    touching = [r for r in changes if r.old_rid in rows or r.new_rid in rows] if condition != "B1" else []
+    judged = condition != "B1" and changes is not None
+    touching = [r for r in changes if r.old_rid in rows or r.new_rid in rows] if judged else []
     impact_ok = None
     if condition == "P" and touching and q.gold_changed is not None:
         meaningful = any(r.impact in ("V", "C", "A", "S") for r in touching)
@@ -151,7 +156,8 @@ def diagnose(q: QAQuestion, condition: str, cells: dict, changes: list, retrieve
     return {
         "gold_cells_in_index": in_index,
         "gold_value_extracted_ok": value_ok,
-        "gold_rows_have_change": bool(touching) if condition != "B1" else None,
+        "gold_rows_have_change": bool(touching) if judged else None,
+        "flow_b_pair_covered": None if condition == "B1" else changes is not None,
         "change_impact_ok": impact_ok,
         "gold_cell_retrieved": None if retrieved is None else any(c in q.gold_cells for c in retrieved),
     }
