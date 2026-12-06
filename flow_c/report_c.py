@@ -182,10 +182,18 @@ def perf(scored, runs, updated) -> dict:
             by[(c["task"], c["backend"], c["model"])].append(c)
         for (task, backend, model), cs in sorted(by.items()):
             secs = [c["seconds"] for c in cs]
+            note = "n = logged LLM calls in data/flow_c/llm_calls.jsonl"
+            logged = [c for c in cs if "wait_s" in c]
+            if logged:
+                waited = [c for c in logged if c["wait_s"] > 0]
+                net = [c["seconds"] - c["wait_s"] for c in logged]
+                note += (f"; {len(waited)} of {len(logged)} calls waited on the provider's rate limit "
+                         f"({sum(c['wait_s'] for c in logged):.0f} s in total); without those waits median "
+                         f"{statistics.median(net):.2f} s, p95 {_pct(net, 0.95):.2f} s")
             rows.append({"component": f"LLM call: {task}", "owner": OWNER, "unit": "seconds per request", "n": len(cs),
                          "median": round(statistics.median(secs), 3), "p95": round(_pct(secs, 0.95), 3),
                          "cost_usd_per_request": round(_mean(c["cost_usd"] for c in cs), 6),
-                         "where": f"{model} ({backend})", "note": "n = logged LLM calls in data/flow_c/llm_calls.jsonl"})
+                         "where": f"{model} ({backend})", "note": note})
     for mode in MODES:
         secs = [it["seconds"] for (m, _, _), items in scored.items() if m == mode for it in items.values()]
         costs = [it["answer_obj"].cost_usd for (m, _, _), items in scored.items() if m == mode for it in items.values()
@@ -195,7 +203,8 @@ def perf(scored, runs, updated) -> dict:
                    "n": len(secs), "median": round(statistics.median(secs), 3), "p95": round(_pct(secs, 0.95), 3),
                    "where": "local CPU + " + ", ".join(sorted({f"{r.get('model')} ({r['backend']})"
                                                                 for r in runs if r["mode"] == mode})),
-                   "note": "n = answered requests in data/flow_c/runs (questions x conditions x seeds)"}
+                   "note": "n = answered requests in data/flow_c/runs (questions x conditions x seeds); wall time "
+                           "includes any waits on the LLM provider's rate limit (see the LLM call rows)"}
             if costs:
                 row["cost_usd_per_request"] = round(_mean(costs), 6)
             rows.append(row)
