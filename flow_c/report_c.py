@@ -251,11 +251,14 @@ def main() -> None:
     scored = rescore(runs, qs)
     seeds = sorted({s for _, _, s in scored})
     expected = {(m, c, s) for m in MODES for c in CONDITIONS for s in SEEDS}
-    status = "complete" if expected <= set(scored) else "partial"
     draft = any(q.draft for q in qs.values())
+    # complete only with every (mode, condition, seed) run AND every question checked against the PDF
+    status = "complete" if expected <= set(scored) and not draft else "partial"
     updated = datetime.now(timezone.utc).isoformat(timespec="seconds")
     OUT.mkdir(parents=True, exist_ok=True)
     x, failures = experiment(scored, qs, runs, seeds, updated, status, draft)
+    from flow_c.questions.kappa import compute as question_kappa
+    x["question_kappa"] = question_kappa()       # "pending" until both check sheets are answered
     files = {"e5": e5(scored, qs, seeds, updated, status, draft), "experiment": x, "perf_c": perf(scored, runs, updated),
              "errors_c": errors(failures, updated)}
     for name, data in files.items():

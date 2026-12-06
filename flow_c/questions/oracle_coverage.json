@@ -1,0 +1,252 @@
+{
+ "gold_pages": 60,
+ "gold_pages_verified": 0,
+ "per_qtype": {
+  "structure_only": {
+   "questions": 4,
+   "covered": 0,
+   "covered_verified": 0,
+   "partly": 0
+  },
+  "text_visible": {
+   "questions": 42,
+   "covered": 0,
+   "covered_verified": 0,
+   "partly": 7
+  },
+  "control": {
+   "questions": 50,
+   "covered": 0,
+   "covered_verified": 0,
+   "partly": 1
+  }
+ },
+ "covered_qids": [],
+ "uncovered_pages": [
+  {
+   "doc": "alfalah_2025h1",
+   "page": 61,
+   "questions": 9
+  },
+  {
+   "doc": "alfalah_2025h2",
+   "page": 70,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2025h2",
+   "page": 71,
+   "questions": 4
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 12,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 17,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 20,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 21,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 23,
+   "questions": 3
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 24,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 25,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 26,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 29,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 30,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 31,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 40,
+   "questions": 4
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 48,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 52,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 74,
+   "questions": 13
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 75,
+   "questions": 8
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 11,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 15,
+   "questions": 2
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 18,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 19,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 21,
+   "questions": 2
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 22,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 23,
+   "questions": 2
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 24,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 27,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 28,
+   "questions": 2
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 29,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 50,
+   "questions": 2
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 61,
+   "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 68,
+   "questions": 17
+  },
+  {
+   "doc": "alfalah_2026h2",
+   "page": 69,
+   "questions": 3
+  },
+  {
+   "doc": "meezan_2026h1",
+   "page": 4,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2026h1",
+   "page": 14,
+   "questions": 5
+  },
+  {
+   "doc": "meezan_2026h2",
+   "page": 4,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2026h2",
+   "page": 14,
+   "questions": 17
+  },
+  {
+   "doc": "meezan_2026h2",
+   "page": 17,
+   "questions": 4
+  },
+  {
+   "doc": "meezan_2026h2",
+   "page": 19,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2026h2",
+   "page": 21,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2027h1",
+   "page": 14,
+   "questions": 14
+  },
+  {
+   "doc": "meezan_2027h1",
+   "page": 17,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2027h1",
+   "page": 19,
+   "questions": 1
+  },
+  {
+   "doc": "meezan_2027h1",
+   "page": 21,
+   "questions": 1
+  }
+ ]
+}

@@ -110,4 +110,11 @@ export interface ExperimentResult {
   conditions: { condition: "B1" | "B2" | "P"; mode: "pipeline" | "oracle"; qtype: string; mean_acc: number; ci95: [number, number] }[];
   tests: { comparison: string; qtype: string; test: "mcnemar" | "bootstrap"; statistic: number; p_value: number; p_holm: number; delta: number }[];
   attribution: { stage: "E1" | "E2" | "E3" | "E4" | "E5"; wrong_answers: number }[];
+  question_kappa?: QuestionKappa;
+}
+/** Agreement of the two question checkers (flow_c/questions/kappa.py, copied into experiment.json by report_c.py).
+ *  Computed before any discussion; "pending" until every sampled item is answered in both check sheets. */
+export interface QuestionKappa {
+  status: "pending" | "complete"; sample_size: number; checkers: string[]; n: number;
+  qtype_kappa: number | null; keep_kappa: number | null; computed: string;
 }

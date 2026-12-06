@@ -1,0 +1,1208 @@
+{
+ "instructions": [
+  "Blind re-labelling of the Flow C parser test set. Fill in `gold` and `gold_interval` for every item from the",
+  "question text and `today` ONLY. Do not open parser_test.json, flow_c/query.py, flow_c/dates.py or any earlier labels.",
+  "Write your name in `labeller` (top of this file). Use `comment` for anything unclear; do not skip items.",
+  "",
+  "Slots (exactly as the parser is asked to extract them; write null when the question does not say):",
+  "  service          the bank service or charge asked about, short, lower case, without the bank name, without the",
+  "                   customer/account type and without the time phrase. Scoring tolerates small wording differences.",
+  "  customer_type    one of: individual, corporate, sme, senior citizen, student, non-resident, freelancer; or null.",
+  "  account_type     one of: current, savings, asaan, roshan digital, basic banking, foreign currency; or null.",
+  "  time_expression  the words of the question that say when, copied exactly, without a leading in / on / during / for /",
+  "                   as of / the; null if the question says nothing about time.",
+  "  family           meezan_soc (Meezan Bank), alfalah_soc (Bank Alfalah), nbp_soc (NBP), bop_soc (Bank of Punjab), or null.",
+  "",
+  "gold_interval: the closed date range [start, end] (YYYY-MM-DD) the question asks about, worked out by hand from `today`:",
+  "  no time phrase / today / now / currently / as of today      -> today .. today",
+  "  a day -> that day (01/03/2025 is day first: 1 March 2025); a day without a year -> the latest such day on or before today",
+  "  a month -> the whole month; a month without a year -> the latest such month that has started on or before today;",
+  "     'last March' -> the latest March before the current month",
+  "  a year -> 1 Jan .. 31 Dec; FY2025 / FY 2024-25 -> 1 Jul 2024 .. 30 Jun 2025 (Pakistan's fiscal year)",
+  "  first half / H1 / Jan-Jun -> 1 Jan .. 30 Jun; second half / H2 / Jul-Dec -> 1 Jul .. 31 Dec; quarters are calendar quarters;",
+  "     without a year -> the latest such half/quarter that has started on or before today",
+  "  ranges 'A to B', 'between A and B', 'A - B' -> A.start .. B.end",
+  "  last / previous month, quarter, half-year, year, week -> the previous COMPLETE calendar period (weeks Monday..Sunday)",
+  "  this / current month, quarter, half-year, year, week; so far this year -> start of the current period .. today",
+  "  next month / quarter / half-year / year -> the whole next calendar period",
+  "  N days/weeks ago -> that single day; N months/years ago -> that whole calendar month/year",
+  "  last / past N days, weeks, months, years; 'past year' -> rolling window [today - N units + 1 day, today];",
+  "     note 'last year' is the calendar year, 'past year' the rolling one",
+  "  start / beginning of X -> first day of X; end of X -> last day of X",
+  "  before X / prior to X -> the single day before X starts; after X -> day after X ends .. today; since X / from X -> X.start .. today",
+  "  'the 2025 change' / 'the March 2025 changes' -> assumed to take effect on 1 Jan of that year / the 1st of that month"
+ ],
+ "labeller": "",
+ "items": [
+  {
+   "qid": "pt001",
+   "question": "What did Meezan Bank charge for issuing a pay order last half-year?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt002",
+   "question": "How much was Bank Alfalah's debit card annual fee in the last half year?",
+   "today": "2025-09-10",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt003",
+   "question": "What is NBP charging for SMS alerts this half-year?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt004",
+   "question": "What was the cheque book fee at Bank of Punjab last year?",
+   "today": "2025-03-20",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt005",
+   "question": "How much did Meezan charge for IBFT two months ago?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt006",
+   "question": "What was the rent for a small locker at Alfalah 3 months ago?",
+   "today": "2025-08-05",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt007",
+   "question": "Over the last 6 months, what has NBP charged for account maintenance on current accounts?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt008",
+   "question": "What was BOP's pay order charge before the 2021 change?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt009",
+   "question": "Did Meezan's debit card fee go up after the 2027 changes?",
+   "today": "2027-02-10",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt010",
+   "question": "What is Alfalah's current charge for a duplicate bank statement?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt011",
+   "question": "How much does NBP charge right now for a demand draft?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt012",
+   "question": "What were Meezan's cash withdrawal charges at other banks' ATMs in the first half of this year?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt013",
+   "question": "Since last month, what is BOP charging for interbank funds transfer?",
+   "today": "2024-09-15",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt014",
+   "question": "What was the stop payment fee at Bank Alfalah last month?",
+   "today": "2025-03-20",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt015",
+   "question": "What did a cheque return cost at Meezan in the previous quarter?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt016",
+   "question": "How much was the balance certificate fee at NBP four months ago?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt017",
+   "question": "What was the Roshan Digital Account maintenance charge at Meezan in the past 3 months?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt018",
+   "question": "For senior citizens, what was Alfalah's pay order fee earlier this year?",
+   "today": "2025-09-10",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt019",
+   "question": "What's the LC opening commission at Bank of Punjab these days?",
+   "today": "2024-09-15",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt020",
+   "question": "What did NBP charge corporate customers for IBFT last quarter?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt021",
+   "question": "What will Meezan charge for SMS alerts next half-year?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt022",
+   "question": "What was Alfalah's cheque book charge for current accounts before the March 2025 change?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt023",
+   "question": "How much has BOP charged for account closure since January?",
+   "today": "2024-09-15",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt024",
+   "question": "What was the debit card replacement fee at Meezan last March?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt025",
+   "question": "In the last 30 days, what has NBP charged students for SMS alerts?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt026",
+   "question": "What was Bank Alfalah charging SMEs for LC opening in the previous half-year?",
+   "today": "2025-03-20",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt027",
+   "question": "What is the current fee for an Asaan account cheque book at Meezan?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt028",
+   "question": "What was the internet banking fee at BOP at the end of last year?",
+   "today": "2025-03-20",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt029",
+   "question": "What did Meezan charge for pay orders this year so far?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt030",
+   "question": "What has Bank Alfalah charged for IBFT over the past year?",
+   "today": "2025-09-10",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt031",
+   "question": "Was NBP's locker rent different six months ago?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt032",
+   "question": "What did BOP charge non-residents for foreign remittance in the second half of last year?",
+   "today": "2025-03-20",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt033",
+   "question": "Before the 2025 change, what was Meezan's ATM card annual fee?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt034",
+   "question": "What is Alfalah's demand draft fee as of today?",
+   "today": "2025-08-05",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt035",
+   "question": "How much does Meezan Bank charge for a pay order?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt036",
+   "question": "What is Bank Alfalah's SMS alert fee for savings accounts?",
+   "today": "2025-09-10",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt037",
+   "question": "NBP cheque book charges for a 25-leaf book?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt038",
+   "question": "What does BOP charge for issuing a duplicate debit card?",
+   "today": "2024-09-15",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt039",
+   "question": "Locker rent for a large locker at Meezan?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt040",
+   "question": "How much is the account maintenance fee if my balance falls below the minimum at Alfalah?",
+   "today": "2025-08-05",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt041",
+   "question": "What's the IBFT charge for freelancers?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt042",
+   "question": "What does it cost to get a bank statement from NBP?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt043",
+   "question": "Pay order cancellation charges at Bank of Punjab",
+   "today": "2021-10-01",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt044",
+   "question": "What is the LC amendment fee for corporate clients at Meezan?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt045",
+   "question": "What was Meezan Bank's pay order fee on 1 September 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt046",
+   "question": "How much did Bank Alfalah charge for SMS alerts in March 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt047",
+   "question": "What was BOP's cheque book charge in the first half of 2021?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt048",
+   "question": "What did NBP charge for IBFT during July–December 2026?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt049",
+   "question": "What was the debit card annual fee at Alfalah on 2025-02-15?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt050",
+   "question": "What was Bank of Punjab's locker rent in H2 2024?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt051",
+   "question": "Alfalah LC opening charges for SMEs on 17.03.2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt052",
+   "question": "What was Meezan's SMS alert fee in 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt053",
+   "question": "How much did NBP charge for a demand draft in Q3 2026?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt054",
+   "question": "What was the stop payment charge at BOP for January to June 2021?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt055",
+   "question": "Meezan cheque return charges in December 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt056",
+   "question": "What was Alfalah's pay order fee for individual customers on 1st Feb 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt057",
+   "question": "What did BOP charge for account maintenance on current accounts as on 30/06/2024?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt058",
+   "question": "What will Meezan charge for debit cards from January 2027?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt059",
+   "question": "What was NBP's SMS alert charge between August and October 2026?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt060",
+   "question": "What was Alfalah's IBFT fee before 1 July 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt061",
+   "question": "Was BOP's pay order fee higher after June 2021?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt062",
+   "question": "What was the cheque book fee for Roshan Digital accounts at Meezan in the second half of 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt063",
+   "question": "What did NBP charge for a balance certificate on March 5, 2026?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt064",
+   "question": "What was the Asaan account maintenance fee at Alfalah in Feb 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  },
+  {
+   "qid": "pt065",
+   "question": "How much did Meezan charge for locker rent in the third quarter of 2025?",
+   "today": "2026-11-28",
+   "gold": {
+    "service": null,
+    "customer_type": null,
+    "account_type": null,
+    "time_expression": null,
+    "family": null
+   },
+   "gold_interval": {
+    "start": null,
+    "end": null
+   },
+   "comment": "",
+   "settled": false
+  }
+ ]
+}

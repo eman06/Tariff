@@ -49,6 +49,12 @@ function ExperimentView({ x }: { x: ExperimentFile }) {
         {x.n_questions != null && <Stat label="Test questions" value={x.n_questions}
           sub={x.questions_per_type ? Object.entries(x.questions_per_type).map(([k, v]) => `${v} ${QTYPE_LABEL[k] ?? k}`).join(", ") : undefined} />}
         <Stat label="Status" value={<StatusBadge status={x.status} />} sub={`last run ${fmt.date(x.updated)}`} />
+        <Stat label="Question-label kappa"
+          value={x.question_kappa?.status === "complete" && x.question_kappa.qtype_kappa != null
+            ? <span>{fmt.num(x.question_kappa.qtype_kappa, 2)}</span> : <span className="muted">pending</span>}
+          sub={x.question_kappa?.status === "complete"
+            ? `qtype; keep ${fmt.num(x.question_kappa.keep_kappa, 2)} · n = ${x.question_kappa.n} · ${x.question_kappa.checkers.join(" vs ")}`
+            : "two checkers, 20% sample, computed before discussion"} />
       </div>
 
       <Section title="How much this experiment can show">
