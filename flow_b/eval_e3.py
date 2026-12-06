@@ -8,6 +8,10 @@ detects a unit when it emits a record with exactly that (old, new) key; records 
 under a different key (e.g. the text diff reporting a matched row as removed + added) are false
 positives, which is how mis-attribution shows up.
 
+`structural_gold_alignment` runs the same structural differ on the gold alignment of the sampled units. It is a
+diagnostic, not a system: it shows how much of the structural differ's detection error comes from alignment
+mistakes (E2) rather than from the differ itself. The text diff has no alignment, so it has no such row.
+
 Impact typing is scored separately and independently of detection: every gold change is given to
 each classifier (rules / API few-shot / local few-shot) with its gold operation and old/new text,
 so a detection miss does not hide a classification error.
@@ -16,7 +20,7 @@ from __future__ import annotations
 
 import argparse
 
-from flow_b.align import align_pair, pair_rows
+from flow_b.align import Alignment, Link, align_pair, pair_rows
 from flow_b.changes import RULES_DEFAULT, llm_impact, records, rule_impact
 from flow_b.evalcommon import OWNER, gold_changes, now, prf, test_pairs, write
 from flow_b.models import BACKENDS, available
@@ -43,6 +47,16 @@ def classify(method: str, ch: dict, unit: dict, old_rows, new_rows) -> tuple[str
     return (res.impact, True) if res else (RULES_DEFAULT.get(op, RULES_DEFAULT["text"]), False)
 
 
+GOLD_KIND = {"matched": "matched", "added": "added", "removed": "removed", "split": "split", "merged": "merged"}
+
+
+def gold_alignment_of(pair_id: str, units: list[dict]) -> Alignment:
+    """An Alignment holding only the gold links of the sampled change units."""
+    rows = [Link(old=u["old"], new=u["new"], kind=GOLD_KIND.get(u["align_label"], "matched"), score=1.0, method="gold")
+            for u in units]
+    return Alignment(pair=pair_id, method="gold", embed_backend="", config={}, tables=[], columns=[], rows=rows, grey=[])
+
+
 def f1_per_class(gold: list[str], pred: list[str]) -> dict[str, float]:
     out = {}
     for c in LABELS:
@@ -63,7 +77,7 @@ def main() -> None:
                      "status": "not_run", "gold_changes": 0, "detection": [], "operation_accuracy": None, "impact": []})
         return
     methods = [m for m in args.methods if m == "rules" or available({"api_fewshot": "api", "local_fewshot": "local"}[m])]
-    det = {"text_diff": [0, 0, 0], "structural": [0, 0, 0]}
+    det = {"text_diff": [0, 0, 0], "structural": [0, 0, 0], "structural_gold_alignment": [0, 0, 0]}
     op_hit = op_n = 0
     gold_labels: list[str] = []
     preds: dict[str, list[str]] = {m: [] for m in methods}
@@ -80,7 +94,8 @@ def main() -> None:
         al = align_pair(p, "hungarian")
         struct = records(al, old_rows, new_rows) if al else []
         text = diff(p) or []
-        for name, recs in (("structural", struct), ("text_diff", text)):
+        oracle = records(gold_alignment_of(p["id"], rnd), old_rows, new_rows)
+        for name, recs in (("structural", struct), ("text_diff", text), ("structural_gold_alignment", oracle)):
             keys = {(r.old_rid, r.new_rid) for r in recs if (r.old_rid in olds) or (r.new_rid in news)}
             a = det[name]; a[0] += len(keys & gold_changed); a[1] += len(keys); a[2] += len(gold_changed)
         by_key: dict[tuple, list] = {}
