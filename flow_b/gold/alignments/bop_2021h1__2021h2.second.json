@@ -4,7 +4,7 @@
  "old_doc": "bop_2021h1",
  "new_doc": "bop_2021h2",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Claude Opus 5.5",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,8 +46,10 @@
      "text": "II- › Extra Large | c3: Rs.11310/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p17:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -89,8 +91,10 @@
      "text": "II- › SWIFT Charges | c0: 5 | c3: PKR 1000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p8:t0:r13"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -132,8 +136,10 @@
      "text": "II- › AB- ASHIANA HOUSING FINANCE › Processing Fee (Non Refundable) Including FED/PST The Bank shall not charge separately for ECIB, NADRA Verisys and cost of charge Documents i.e. Government Duties/Fee/Revenue Stamps. | c2: 102060514 | c3: Rs. 4,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p15:t0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -175,8 +181,10 @@
      "text": "II- › Y- APNA ROZGAR SCHEME › Late/Non-Payment Penalty — Yes | w women on wheels wow#2: 102061045 | w women on wheels wow#3: Re. 1/- per thousand per day of installment amount from due date till actual payment"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p25:t0:r11"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -218,8 +226,10 @@
      "text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › Muqaddum Charges | c0: e) | c3: At Actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p14:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -261,8 +271,10 @@
      "text": "II- › Pre Payment (Partial or Full Adjustment) — Yes | c2: 102061007 | c3: 3% of Principal Amount"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h1:p16:t0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -304,8 +316,10 @@
      "text": "II- › T- SMART ADVANCE CASH › Late Payment Charges — Yes | c2: 102060524 | c3: 2.5% of Loan Availed on Monthly Basis"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p2:t0:r23"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -347,8 +361,10 @@
      "text": "II- › AD- Mera Pakistan Mera Ghar (Low Cost Housing) › Early Payment (Unit Purchase Option) | c3: No restrictions on early payment/unit purchase."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p3:t0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -390,7 +406,7 @@
      "text": "II- › a) Reactivation of Dormant/Unclaimed Account within branch — Yes | c0: 1 | c3: FREE (FOR RELATION STRENGTHENING)"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
@@ -433,13 +449,16 @@
      "text": "II- › Registration charges — No | w women on wheels wow#2: N/A | w women on wheels wow#3: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "bop_2021h2:p24:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
- "method": "blind second labelling"
+ "method": "blind second labelling",
+ "disclosure": "done by claude opus 5.5"
 }

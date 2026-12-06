@@ -4,7 +4,7 @@
  "old_doc": "nbp_2026h1",
  "new_doc": "nbp_2026h2",
  "parser": "docling",
- "labeller": null,
+ "labeller": "Claude Opus 5.5",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,10 +46,12 @@
      "text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › 7.2 | Delivery Charges › If a godown keeper is not posted Conveyance Charges will be recovered. | july to december 2026#2: Actual."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p12:t1:r8"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -89,8 +91,10 @@
      "text": "DOMESTIC BANKING › ..§;P | 3: 1 | id: 2"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p4:t0:r31"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -132,10 +136,12 @@
      "text": "July to December 2026 › ) Nil — or | c2: BN 17.14"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p31:t1:r4"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -175,10 +181,12 @@
      "text": "January to June 2026 › (b) — applicable on NBP Asaan Current First cheque book (25 leaves) will be issued free of cost in case ofNBP Asaan Current and NBP Asaan Savings Account ca) The Folowing Free Services Will Be Availabale To NBP Choice Business Current A/C Custumers. a PO/DD/CD & Bankers Cheque Free Unlimited b Free 25-Leaf Cheque Book per Free ATM / Debit Card Free Unlimited Free | c3: Account."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p22:t1:r24"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -220,7 +228,7 @@
    ],
    "label": null,
    "partners": [],
-   "unsure": false,
+   "unsure": true,
    "bad_extraction": false,
    "comment": ""
   },
@@ -261,8 +269,11 @@
      "text": "January to June 2026 › General Terms & Condition lllllllllllll › Verification Charges | c0: 13.2 | c2: at actual to verification agency"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p11:t0:r2",
+    "nbp_2026h1:p11:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -304,10 +315,12 @@
      "text": "July to December 2026 › E ive vip ost We pie hited £md bp 21 | c3: (e)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p17:t0:r20"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -347,8 +360,10 @@
      "text": "July to December 2026 › 23.6.6 — Transfer of Export Proceeds to other Banks | for usance export bills negotiation after maturity date till the date of realization in#3: UPTO Rs. 1500/- (Flat) or as per DCA/Charges Negotiable as per arrangement with customer & business. (RCH/RGH)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p29:t0:r18"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -390,10 +405,12 @@
      "text": "January to June 2026 › >~.J'=1 | c2: 5.5"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h1:p22:t0:r8"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -433,13 +450,16 @@
      "text": "July to December 2026 › 351 — 5 a flan | c2: 17.3"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "nbp_2026h2:p32:t0:r10"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
- "method": "blind second labelling"
+ "method": "blind second labelling",
+ "disclosure": "done by claude opus 5.5"
 }

@@ -1,14 +1,14 @@
 {
  "pair": "nbp_2026h1__2026h2",
  "split": "test",
- "labeller": null,
+ "labeller": "Claude Opus 5.5",
  "method": "blind second labelling",
  "items": [
   {
    "old": "nbp_2026h1:p28:t1:r2",
    "new": "nbp_2026h2:p28:t1:r2",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › 22.4.2 — Consignments. | c2: UPTO 0.20% Flat Min PKR 2000/- Irrespective of Annual Import Volumes.***",
    "new_text": "July to December 2026 › 24 — Consignments. | c2: UPTO 0.20% Flat Min PKR 2000/- Irrespective of Annual Import Volumes.***"
   },
@@ -16,7 +16,7 @@
    "old": "nbp_2026h1:p22:t0:r8",
    "new": "nbp_2026h2:p22:t0:r8",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › _i1¢~» — 7/.lg b J. 6 _ JU'-{12o&,vJ::w'¢»g%uL2£ » No' ; _»/!150/ ,glUm»;¢,~L!PLS/NIDA,Z£ No' | c2: 18",
    "new_text": "rary › - 1 — 9125= | c2: 18"
   },
@@ -24,7 +24,7 @@
    "old": "nbp_2026h1:p14:t0:r10",
    "new": "nbp_2026h2:p14:t1:r12",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › ¢Jg$(&!)J | c3: 10.2",
    "new_text": "rey › 10 SAFE CUSTODY ARTICLES IN SAFE-DEPOSIT › 10.2 Key Deposit › (ii) — | Medium | c2: Rs.5,000/-"
   },
@@ -32,7 +32,7 @@
    "old": "nbp_2026h1:p30:t0:r2",
    "new": "nbp_2026h2:p30:t1:r2",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › (RCH/RGH)-W££LUfJ,Y=Z,1,£ '»l.}v./1¢~;l¢_l6s\\l./¢=.>.,§,,,,1li/1+¢~.LLI€°IJI/1. FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS J; P.A 25 A=L}>>u;l12.'1J ' , IJJ§j.wsl L 3 V +KIBOR»L1 I3w;»#;6»P | c3: 23.6.4",
    "new_text": "July to December 2026 › note | note: 23.6.4 FAFB/FAPC/PCF/ERF/LTFF/FATR LOANS Overdue Loans Overdue Rate of 25% P.A. Or As Per Sanction Advice / 1 Month KIBOR + 3% Or"
   },
@@ -40,7 +40,24 @@
    "old": "nbp_2026h1:p17:t0:r7",
    "new": "nbp_2026h2:p17:t1:r7",
    "align_label": "matched",
-   "changes": null,
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c2",
+     "old": null,
+     "new": "760/- 2000/-"
+    },
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "c4",
+     "old": "1",
+     "new": "| 1000/-"
+    }
+   ],
    "old_text": "January to June 2026 › Jr?\" (»/»»id/.e»,¢7) 7/pUb ,TLC =/we /f£Qd»l%4' ,'T. › 900/ — 1800/ — 760/ — u'~L~;~»6/6=é'6».cv< A/l¢l(3l.L»»:.5L.§\"1~°' M | c4: 1",
    "new_text": "July to December 2026 › At actual General Terms & Conditions: › PayPak-Classic EMV /Contactless, Aitemaad, Supplementary Debit ATM Cards | c0: 1 | c2: 760/- 2000/- | c4: | 1000/-"
   },
@@ -48,7 +65,7 @@
    "old": "nbp_2026h1:p25:t1:r1",
    "new": "nbp_2026h2:p25:t1:r4",
    "align_label": "split",
-   "changes": null,
+   "changes": [],
    "old_text": "6/dlI › . 5 of \" b , II 5-/ 00 a b c d e 0.20% 0.30% O.20% 0.20% O.10% 0.40% *Qno,/d§'20 0.40% ~.»€d:-)JLj\"+50 0.30% .69-g§'100 0.30% ~..5A.,:/J~'2L2OO 0.20% .»@._:/gJ~'il'5OO o of mu; ..s¢», f g 0.05% 0.05% 0.10%..5%'/4.j 1000 0.10% ,.'u@1\"1000 ,j/ Rs.2000/ .s .' J I .I | c2: 22.1 22.1.1 22.1.2",
    "new_text": "INTERNATIONAL BANKING › 0.05%—0.10%1000g #Rs.2000/- — oi | c2: 22.1.2"
   },
@@ -56,7 +73,7 @@
    "old": "nbp_2026h1:p12:t1:r3",
    "new": "nbp_2026h2:p12:t1:r4",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › Salaries of Godown Keepers / Chowkidars | c0: (ii) | c2: Actual",
    "new_text": "(©) Haron Bank of Fakes › 7 GODOWN CHARGES › | (ii) — Salaries of Godown Keepers / Chowkidars | july to december 2026#2: Actual"
   },
@@ -64,7 +81,7 @@
    "old": "nbp_2026h1:p13:t0:r7",
    "new": "nbp_2026h2:p13:t0:r7",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "January to June 2026 › Withdrawal fee on shares and securities held in Safe custody (to be recovered at the time of withdrawal.) | c0: 9.3 | c2: a. 0.2500 upto Rs.10,000/ of the paid up or face value, Minlmum Rs.50/ b. 0. 125% on amount exceeding Rs.10,000/",
    "new_text": "July to December 2026 › | Withdrawal fee on shares and securities held in Safe custody (to be recovered at the time of withdrawal.) | c0: | 9.3 | c2: a. 0.25% upto Rs.10,000/- of the paid up or face value, Minimum Rs.50/- b. 0.125% on amount exceeding Rs.10,000/-"
   },
@@ -72,9 +89,10 @@
    "old": "nbp_2026h1:p5:t1:r14",
    "new": "nbp_2026h2:p5:t1:r14",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "DOMESTIC BANKING › -*§}£}LF | 3: 14 | hj: 17.17",
    "new_text": "Sogn : › SUn | c0: 14 | c2: 17.17"
   }
- ]
+ ],
+ "disclosure": "done by claude opus 5.5"
 }

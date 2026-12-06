@@ -4,7 +4,7 @@
  "old_doc": "meezan_2026h2",
  "new_doc": "meezan_2027h1",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Claude Opus 5.5",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,8 +46,10 @@
      "text": "P - Ijarah › (v) MasterCard Debit Card Fees › 1 Correspondent banking charges will apply, in case if remittance is being sent through SWIFT › P - Ijarah › Fee | charge: Free for Women First Segment"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p13:t0:r7"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -89,8 +91,10 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (xvii) Correspondence / SWIFT charges | charge: Rs. 1,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h2:p9:x0:r31"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -132,8 +136,10 @@
      "text": "B - Inland Letter of Credit › 3,500,001 — 4,000,000 | per quarter or part thereof: 33,750 | subsequent quarter or part thereof: 16,875"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p7:t0:r52"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -175,8 +181,10 @@
      "text": "average balance of Rs.200,000 or above**: › Meezan Plus Accounts SMS Alert (all transactions) | c1: Free"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h2:p19:t1:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -218,10 +226,12 @@
      "text": "For SME/Commercial Customers: › 10 — 40 | fee pkr actual: 5,000 | fee pkr actual#4: 20,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p11:t0:r9"
+   ],
    "unsure": false,
-   "bad_extraction": false,
+   "bad_extraction": true,
    "comment": ""
   },
   {
@@ -261,8 +271,10 @@
      "text": "P - Ijarah › (x) Roshan Apna Ghar Upfront Processing Fees – | charge: Rs. 4,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h2:p21:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -304,8 +316,10 @@
      "text": "c. Premium Financing Benefits (For customers maintaining Premium Criteria for last 6 months) › 1. Easy Home ›  Preferential Pricing with  Processing charges waiver 1 | charge: 1% discount on rental rates 2"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p18:x0:r29"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -347,8 +361,10 @@
      "text": "B - Inland Letter of Credit › 3,000,001 — 3,500,000 | per quarter or part thereof: 29,250 | subsequent quarter or part thereof: 14,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p7:t0:r2"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -390,7 +406,7 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (iv) Collections › Min | charge: Rs.2,000/-"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
@@ -433,13 +449,16 @@
      "text": "B - Inland Letter of Credit › 9,500,001 — 10,000,000 | per quarter or part thereof: 87,750 | subsequent quarter or part thereof: 43,875"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2027h1:p7:t0:r56"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",
- "method": "blind second labelling"
+ "method": "blind second labelling",
+ "disclosure": "done by claude opus 5.5"
 }

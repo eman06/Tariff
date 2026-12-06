@@ -1,14 +1,14 @@
 {
  "pair": "meezan_2026h2__2027h1",
  "split": "test",
- "labeller": null,
+ "labeller": "Claude Opus 5.5",
  "method": "blind second labelling",
  "items": [
   {
    "old": "meezan_2026h2:p18:x0:r5",
    "new": "meezan_2027h1:p18:x0:r14",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "c. Premium Financing Benefits (For customers maintaining Premium Criteria for last 6 months) › Processing fee is | charge: waived on the following Consumer Banking products",
    "new_text": "c. Premium Financing Benefits (For customers maintaining Premium Criteria for last 6 months) › Processing fee is | charge: waived on the following Consumer Banking products"
   },
@@ -16,7 +16,7 @@
    "old": "meezan_2026h2:p20:x0:r3",
    "new": "meezan_2027h1:p20:x0:r3",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "P - Ijarah › (v) MasterCard Debit Card Fees › (vii) Account Maintenance Certificate | charge: Free",
    "new_text": "P - Ijarah › (v) MasterCard Debit Card Fees › (vii) Account Maintenance Certificate | charge: Free"
   },
@@ -24,7 +24,7 @@
    "old": "meezan_2026h2:p7:t0:r2",
    "new": "meezan_2027h1:p7:t0:r2",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "B - Inland Letter of Credit › 200,001 — 500,000 | per quarter or part thereof: 3,150 | subsequent quarter or part thereof: 1,575",
    "new_text": "B - Inland Letter of Credit › 200,001 — 500,000 | per quarter or part thereof: 3,150 | subsequent quarter or part thereof: 1,575"
   },
@@ -32,7 +32,7 @@
    "old": "meezan_2026h2:p7:t0:r33",
    "new": "meezan_2027h1:p7:t0:r33",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "B - Inland Letter of Credit › 35,000,001 — 37,500,000 | per quarter or part thereof: 326,250 | subsequent quarter or part thereof: 163,125",
    "new_text": "B - Inland Letter of Credit › 35,000,001 — 37,500,000 | per quarter or part thereof: 326,250 | subsequent quarter or part thereof: 163,125"
   },
@@ -40,7 +40,7 @@
    "old": "meezan_2026h2:p13:t0:r10",
    "new": "meezan_2027h1:p13:t0:r7",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "cases › (xx) — Cash Management Transactions Banking Collection / Disbursement / Electronic Banking | c2: All charges for Cash Management Products (Collection & Payment) will be decided on a case- to-case basis through agreement between the customer and the bank.",
    "new_text": "cases › (xx) — Cash Management Transactions Banking Collection / Disbursement / Electronic Banking | c2: All charges for Cash Management Products (Collection & Payment) will be decided on a case- to-case basis through agreement between the customer and the bank."
   },
@@ -48,7 +48,7 @@
    "old": "meezan_2026h2:p13:t0:r7",
    "new": "meezan_2027h1:p13:t0:r4",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Multiple Credit Transfer - MT 102 | c2: Free*",
    "new_text": "cases › (xix) Settlement of 3rd Party Fund Transfer through PRISM (RTGS) › Multiple Credit Transfer - MT 102 | c2: Free*"
   },
@@ -56,7 +56,7 @@
    "old": "meezan_2026h2:p7:t0:r55",
    "new": "meezan_2027h1:p7:t0:r55",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "B - Inland Letter of Credit › 90,000,001 — 92,500,000 | per quarter or part thereof: 821,250 | subsequent quarter or part thereof: 410,625",
    "new_text": "B - Inland Letter of Credit › 90,000,001 — 92,500,000 | per quarter or part thereof: 821,250 | subsequent quarter or part thereof: 410,625"
   },
@@ -64,7 +64,7 @@
    "old": "meezan_2026h2:p13:t0:r17",
    "new": "meezan_2027h1:p13:t0:r14",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument",
    "new_text": "cases › (v) — Issuance of Duplicate Pay order | c2: Rs.300/- (Flat) per instrument"
   },
@@ -72,7 +72,7 @@
    "old": "meezan_2026h2:p4:t0:r29",
    "new": "meezan_2027h1:p4:t0:r29",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "Amount in PKR › 25,000,001 — 27,500,000 | 1st quarter or part thereof: 131,250 | subsequent quarters or part thereof: 65,625",
    "new_text": "Amount in PKR › 25,000,001 — 27,500,000 | 1st quarter or part thereof: 131,250 | subsequent quarters or part thereof: 65,625"
   },
@@ -80,9 +80,10 @@
    "old": "meezan_2026h2:p19:t1:r2",
    "new": "meezan_2027h1:p19:t1:r2",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "average balance of Rs.200,000 or above**: › Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c1: Free Free Free Free",
    "new_text": "average balance of Rs.200,000 or above**: › Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c1: Free Free Free Free"
   }
- ]
+ ],
+ "disclosure": "done by claude opus 5.5"
 }
