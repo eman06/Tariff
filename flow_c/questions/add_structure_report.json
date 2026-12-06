@@ -1,0 +1,152 @@
+{
+ "seed": 4010,
+ "considered": 16,
+ "facts": 1,
+ "questions_added": 2,
+ "changes": [
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": "alfalah_2025h2:p44:t0:r1",
+   "new": "alfalah_2026h1:p47:t0:r1",
+   "used": false,
+   "reason": "no value cell passes build.py's charge/label filter (garbled row)"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": "alfalah_2025h2:p44:t0:r1",
+   "new": "alfalah_2026h1:p47:t0:r1",
+   "used": false,
+   "reason": "same row pair as an earlier change (one fact per row pair)"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "renamed service",
+   "operation": "row_rename",
+   "old": "alfalah_2025h2:p44:t0:r1",
+   "new": "alfalah_2026h1:p47:t0:r1",
+   "used": false,
+   "reason": "same row pair as an earlier change (one fact per row pair)"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "removed row",
+   "operation": "row_remove",
+   "old": "alfalah_2025h2:p31:t0:r6",
+   "new": null,
+   "used": false,
+   "reason": "Claude's best guess on an unsure item, not checked by Flow B's labeller"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": null,
+   "new": "alfalah_2026h1:p68:t0:r5.1",
+   "used": true,
+   "subtype": "row_added_under_existing_service"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": null,
+   "new": "alfalah_2026h1:p68:t0:r5.0",
+   "used": false,
+   "reason": "same row pair as an earlier change (one fact per row pair)"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "period/unit change",
+   "operation": "cell_edit",
+   "old": "alfalah_2025h2:p30:t0:r6",
+   "new": "alfalah_2026h1:p33:t0:r6",
+   "used": false,
+   "reason": "cell text changed: text_visible under the README rule, not structure_only"
+  },
+  {
+   "pair": "alfalah_2025h2__2026h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": null,
+   "new": "alfalah_2026h1:p26:t1:r0",
+   "used": false,
+   "reason": "Claude's best guess on an unsure item, not checked by Flow B's labeller"
+  },
+  {
+   "pair": "alfalah_2026h1__2026h2",
+   "pattern": "period/unit change",
+   "operation": "cell_edit",
+   "old": "alfalah_2026h1:p74:t0:r11",
+   "new": "alfalah_2026h2:p68:t0:r9",
+   "used": false,
+   "reason": "cell text changed: text_visible under the README rule, not structure_only"
+  },
+  {
+   "pair": "alfalah_2026h1__2026h2",
+   "pattern": "period/unit change",
+   "operation": "cell_edit",
+   "old": "alfalah_2026h1:p74:t0:r11",
+   "new": "alfalah_2026h2:p68:t0:r9",
+   "used": false,
+   "reason": "same row pair as an earlier change (one fact per row pair)"
+  },
+  {
+   "pair": "bop_2021h1__2021h2",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": null,
+   "new": "bop_2021h2:p27:t0:r4",
+   "used": false,
+   "reason": "Claude's best guess on an unsure item, not checked by Flow B's labeller"
+  },
+  {
+   "pair": "meezan_2025h2__2026h1",
+   "pattern": "removed row",
+   "operation": "row_remove",
+   "old": "meezan_2025h2:p16:x0:r3",
+   "new": null,
+   "used": false,
+   "reason": "Claude's best guess on an unsure item, not checked by Flow B's labeller"
+  },
+  {
+   "pair": "meezan_2026h2__2027h1",
+   "pattern": "footnote moved",
+   "operation": "footnote_change",
+   "old": "meezan_2026h2:p15:x0:r30",
+   "new": "meezan_2027h1:p16:x0:r1",
+   "used": false,
+   "reason": "new row not in the PyMuPDF index Flow C retrieves from"
+  },
+  {
+   "pair": "meezan_2026h2__2027h1",
+   "pattern": "removed row",
+   "operation": "row_remove",
+   "old": "meezan_2026h2:p13:t0:r1",
+   "new": null,
+   "used": false,
+   "reason": "removed row: no cell in the new version, no structure_only template"
+  },
+  {
+   "pair": "meezan_2026h2__2027h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": "meezan_2026h2:p15:x0:r11",
+   "new": "meezan_2027h1:p15:t0:r5",
+   "used": false,
+   "reason": "old row not in the PyMuPDF index"
+  },
+  {
+   "pair": "meezan_2026h2__2027h1",
+   "pattern": "new sub-row",
+   "operation": "row_add",
+   "old": null,
+   "new": "meezan_2027h1:p9:x0:r23",
+   "used": false,
+   "reason": "new row not in the PyMuPDF index Flow C retrieves from"
+  }
+ ]
+}

@@ -2449,5 +2449,57 @@
   "rewritten_by_hand": false,
   "draft": true,
   "annotator": "auto-generated from extracted tables, unchecked"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:097",
+  "split": "test",
+  "qtype": "structure_only",
+  "template": "what_changed",
+  "question": "Did Bank Alfalah introduce a separate charge for Alfa Pro a) Annual Subscription b) Monthly Subscription between Jul–Dec 2025 and Jan–Jun 2026?",
+  "family": "alfalah_soc",
+  "today": "2026-11-28",
+  "gold_interval": {
+   "start": "2025-07-01",
+   "end": "2026-06-30",
+   "expression": "between Jul–Dec 2025 and Jan–Jun 2026",
+   "assumed_today": false,
+   "note": ""
+  },
+  "gold_value_text": "upto PKR 5,000/- + FED per annum upto PKR 500/- + FED per month",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p68:t0:r5:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from Flow B gold changes, unchecked",
+  "added_by": "add_structure.py"
+ },
+ {
+  "qid": "test:alfalah_2025h2__2026h1:098",
+  "split": "test",
+  "qtype": "structure_only",
+  "template": "fee_no_date",
+  "question": "What is the charge for Alfa Pro a) Annual Subscription b) Monthly Subscription at Bank Alfalah?",
+  "family": "alfalah_soc",
+  "today": "2026-03-17",
+  "gold_interval": {
+   "start": "2026-03-17",
+   "end": "2026-03-17",
+   "expression": null,
+   "assumed_today": true,
+   "note": "No date in the question; answered as of today."
+  },
+  "gold_value_text": "upto PKR 5,000/- + FED per annum upto PKR 500/- + FED per month",
+  "gold_version": "alfalah_2026h1",
+  "gold_cells": [
+   "alfalah_2026h1:p68:t0:r5:c1"
+  ],
+  "gold_changed": true,
+  "rewritten_by_hand": false,
+  "draft": true,
+  "annotator": "auto-generated from Flow B gold changes, unchecked",
+  "added_by": "add_structure.py"
  }
 ]

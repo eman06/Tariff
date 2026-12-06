@@ -5,8 +5,8 @@
     python -m flow_c.questions.check_sheets sheet --name umaima --checker "Umaima"
 
 Sample: 20% of the test questions per qtype, drawn with random.Random(7) separately for each qtype (qtypes in sorted
-order, qids sorted before drawing, so the draw is reproducible). Every structure_only item that build.py generated is
-kept in the sample; any structure_only items added later (add_structure.py) fill the rest of that stratum's 20%.
+order, qids sorted before drawing, so the draw is reproducible). structure_only is rare (6 items), so every
+structure_only item is in the sample (the 4 from build.py and those add_structure.py appended).
 Draw the sample only after all questions exist, so new items can be included.
 
 Sheet: one entry per sampled qid with the question, today, the pair, the gold cells (doc, page, cell text from the
@@ -53,11 +53,11 @@ def sample(force: bool) -> None:
     for qt in sorted(by):
         items = sorted(by[qt], key=lambda q: q["qid"])
         k = max(1, math.ceil(SHARE * len(items))) if items else 0
-        must = [q["qid"] for q in items if qt == "structure_only" and not q.get("added_by")]
+        must = [q["qid"] for q in items] if qt == "structure_only" else []
         rest = [q["qid"] for q in items if q["qid"] not in must]
         extra = random.Random(SEED).sample(rest, max(0, k - len(must))) if rest else []
         chosen = sorted(must + extra)
-        per[qt] = {"available": len(items), "sampled": len(chosen), "forced_original_structure_only": len(must)}
+        per[qt] = {"available": len(items), "sampled": len(chosen), "all_included": qt == "structure_only"}
         picked += chosen
     SAMPLE.write_text(json.dumps({"seed": SEED, "share": SHARE, "per_qtype": per, "n": len(picked),
                                   "qids": picked}, indent=1) + "\n", encoding="utf-8")

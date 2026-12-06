@@ -44,7 +44,16 @@ by the seeded generator, **not** from a person, so `rewritten_by_hand` is `false
 - `structure_only` is far below the target of 50: with unambiguous one-to-one matching on PyMuPDF output only a
   handful of real structure-only changes exist (see `summary.json`). Header detection on these PDFs is noisy, so the
   column-header rule found only false positives and was tightened until none remained; no footnote change, row split or
-  label-condition change survived the uniqueness filter. More will come from Flow B's gold alignments once labelled.
+  label-condition change survived the uniqueness filter.
+- Flow B's gold added only **2** more (`add_structure.py`, report in `add_structure_report.json`), so the test set has
+  **6** structure_only items, not 50, and H2 cannot be tested on it. Of the 16 gold changes the RQ1 census counts as
+  structural, one (the new "Alfa Pro" subscription row in Alfalah Jan–Jun 2026) fits the structure_only definition and
+  is retrievable. The other 15: 4 repeat a row pair already counted; 4 are Claude's best guesses on items Flow B's
+  labeller left unsure and did not check; 3 involve rows not in the PyMuPDF index (Meezan `x0` text rows); 2 are
+  period/unit edits that change the cell text (text_visible under the rule above); 1 is a removed row with no cell in
+  the new version; 1 (the Home Finance processing-fee row) is too garbled for build.py's label filter. Ali's extra
+  "changed_rows" sample was not used (unchecked labels); even with it, about 4 more moved rows would qualify, and
+  moved rows are not in the structure_only definition.
 - NBP has no tables PyMuPDF can read (scanned), and `meezan_2025h2` is no longer on Meezan's site, so the NBP pair and
   `meezan_2025h2__2026h1` contribute nothing. `meezan_2026h1__2026h2` is used even though it is not one of Flow B's pairs.
 - Dev questions come only from the dev pair `alfalah_2025h1__2025h2`; test questions never reuse a dev gold cell.

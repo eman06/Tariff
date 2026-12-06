@@ -46,10 +46,16 @@ def test_files_parse_and_ids_are_unique(test_qs, dev_qs):
     assert all(q.qid.startswith(f"{q.split}:") and q.qid.count(":") == 2 for q in test_qs + dev_qs)
 
 
-def test_every_item_is_an_unchecked_draft(test_qs, dev_qs):
+GENERATED = {"auto-generated from extracted tables, unchecked",      # build.py
+             "auto-generated from Flow B gold changes, unchecked"}   # add_structure.py
+
+
+def test_drafts_and_checked_items_are_marked(test_qs, dev_qs):
     for q in test_qs + dev_qs:
-        assert q.draft is True and q.rewritten_by_hand is False
-        assert q.annotator == "auto-generated from extracted tables, unchecked"
+        if q.draft:
+            assert q.annotator in GENERATED and q.rewritten_by_hand is False, q.qid
+        else:                                   # set only by a person after checking the PDF
+            assert q.annotator.endswith("checked against PDF"), q.qid
 
 
 def test_dev_and_test_are_separate(test_qs, dev_qs):
@@ -88,6 +94,12 @@ def test_value_questions_cite_the_version_in_force(test_qs, dev_qs, periods):
 
 
 def test_summary_matches_files(test_qs, dev_qs):
+    """summary.json records what build.py generated; add_structure.py's appended items are in its own report."""
+    raw = json.loads((QDIR / "qa_test.json").read_text(encoding="utf-8"))
+    added = {q["qid"] for q in raw if q.get("added_by") == "add_structure.py"}
+    rep = QDIR / "add_structure_report.json"
+    assert len(added) == (json.loads(rep.read_text(encoding="utf-8"))["questions_added"] if rep.exists() else 0)
+    test_qs = [q for q in test_qs if q.qid not in added]
     s = json.loads((QDIR / "summary.json").read_text(encoding="utf-8"))["questions"]
     for split, qs in (("test", test_qs), ("dev", dev_qs)):
         assert s[split]["total"] == len(qs)
