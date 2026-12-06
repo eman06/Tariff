@@ -33,8 +33,10 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 CANON = ROOT / "data" / "canonical"
 
-MODEL = os.environ.get("VLM_MODEL", "gemini-2.5-flash")
-PRICE_IN, PRICE_OUT = 0.30, 2.50          # USD per 1M tokens, Gemini 2.5 Flash list price (proposal ref [28])
+# Gemini 2.5 Flash was retired (closed to new keys, 404 on new calls) in December 2026; Flow C moved to
+# Gemini 3.5 Flash-Lite at the same time, so Flow A uses the same model. Override with VLM_MODEL.
+MODEL = os.environ.get("VLM_MODEL", "gemini-3.5-flash-lite")
+PRICE_IN, PRICE_OUT = 0.30, 2.50          # USD per 1M tokens, Gemini 3.5 Flash-Lite list price (output includes thinking)
 DPI = 150
 
 PROMPT = """You are transcribing one page of a Pakistani bank's Schedule of Charges.
