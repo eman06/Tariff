@@ -13,6 +13,51 @@ AI-4009 Generative AI, FAST-NUCES Islamabad. Group: Umaima (23i-0790), Eman Ihsa
 | Slides / dashboard of AI evaluation results | The dashboard above. Every number on it is produced by a script in this repository from `dashboard/data/*.json` |
 | AI tool declaration | `AI_USAGE.md` (one row per member) |
 
+## Flow B results at submission (Ali)
+
+Gold labels are AI pre-labels that Ali checked against the PDFs, and a blind 20% of each pair was labelled again by
+Umaima or Eman. E2 and E3 have status `partial` for the two reasons given at the end of this section. The census is
+`complete`. Every number comes from the file named in brackets and can be regenerated with the command shown.
+
+- **Gold** (6 test pairs: Alfalah ×2, NBP, BOP, Meezan ×2; dev pair Alfalah 2025 H1 → H2 kept apart for tuning):
+  293 gold row pairs (target 300; NBP has 43) and 169 gold changes.
+- **Agreement** (`kappa_b.json`, `python -m flow_b.gold.tool kappa`): Cohen's kappa is 0.95 on alignment (n = 57)
+  and 0.94 on impact labels (n = 59), against blind second labels on all 6 pairs. It was computed before disagreements
+  were discussed. Target ≥ 0.7.
+- **Alignment, E2** (`e2.json`, `python -m flow_b.eval_e2`): Hungarian assignment gets row F1 0.670, against 0.554 for
+  exact matching, and table F1 0.594 against 0.368. The Qwen3-8B tie-break on the 159 grey-zone pairs picks the gold
+  match only 16.7% of the time and gives row F1 0.666, so the scores alone are the better choice.
+- **Change detection, E3** (`e3.json`, `python -m flow_b.eval_e3`), on the 169 gold changes:
+  - The text diff (B2) gets F1 0.273 (precision 0.175, recall 0.621).
+  - The structural differ (P) gets F1 0.186 (precision 0.118, recall 0.448), which is lower than the text diff.
+  - Given the gold alignment, the same differ reaches F1 0.667, so most of its error comes from alignment mistakes
+    and not from comparing aligned cells.
+  - Operation type is right for 77.7% of the gold changes it finds.
+- **Impact typing, E3** (N/V/C/A/S): local Qwen3-8B few-shot gets macro-F1 0.470, against 0.360 for rules only.
+  100% of its outputs are schema-valid. C (0.18) and S (0.13) stay weak.
+- **RQ1 census** (`census.json`, `python -m flow_b.census`): 26 of the 41 gold V/C/A/S changes (63.4%, 95% Wilson CI
+  48.1–76.4%) are structural or mis-attributed by a text diff. 16 are structural, and 14 are mis-attributed by the
+  text diff (a change can be both).
+- **Latency and cost** (`perf_b.json`, `python -m flow_b.report_b`, from `data/flow_b/llm_calls.jsonl`): local
+  Qwen3-8B on CPU, $0. The impact classifier takes a median of 28.6 s per call (p95 109 s, n = 78), and the tie-break
+  52.4 s (p95 105 s, n = 159).
+- **Errors** (`errors_b.json`), largest first:
+  - Near-identical rows left unmatched after table matching (for example 83 of 446 removed rows in Alfalah 2025 H2 →
+    2026 H1).
+  - The extractor cuts the two versions into different tables (Alfalah: 32 of 60 old tables matched; NBP: 15 of 53).
+  - NBP has no tables PyMuPDF can read, so it is aligned on Docling output.
+  - 2 of the 26 changes in Meezan's own published list for 2027 H1 have no structural record. That list is used only
+    as a recall check.
+- **Change records for Flow C** are committed in `data/flow_b/changes/`: `text_diff` (B2) and `structural.rules` (P)
+  for all 7 pairs.
+
+Not done:
+- The API few-shot impact classifier (Gemini 2.5 Flash) was not run, because the free key was refused and no paid
+  credit was used.
+- Column-level alignment has no gold labels, so E2 is reported at table and row level only.
+- 34 items first marked unsure and an extra changed-rows sample (99 changes, used for impact typing only) are AI labels
+  that no member checked. Both are flagged in the data.
+
 ## Flow C results at submission (Umaima)
 
 All labels are drafts generated from extracted tables and not yet checked by a member, so every file has status `partial`.
