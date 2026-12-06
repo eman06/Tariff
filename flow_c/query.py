@@ -1,7 +1,7 @@
 """Question parser: a customer's question -> ParsedQuery slots (service, customer type, account type, the raw
 time expression, bank family).
 
-    parse_llm    the language model fills the slots using the versioned prompt prompts/query_v1.txt, whose
+    parse_llm    the language model fills the slots using the versioned prompt prompts/query_v2.txt, whose
                  few-shot examples are taken only from questions/parser_dev.json. It copies the time expression
                  word for word and never sees or produces a date.
     parse_regex  baseline without a model: bank keyword -> family, keyword lists for customer and account type,
@@ -20,7 +20,7 @@ from flow_c import llm
 from flow_c.contracts import ParsedQuery
 from flow_c.dates import MONTHS
 
-PROMPT_VERSION = "query_v1"
+PROMPT_VERSION = "query_v2"                      # v2 (Dec 2026): keeps before/after/since/from in the time phrase
 PROMPT = Path(__file__).resolve().parent / "prompts" / f"{PROMPT_VERSION}.txt"
 
 FAMILY_PATTERNS = {

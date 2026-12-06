@@ -56,13 +56,13 @@ def test_parse_llm_uses_prompt_and_returns_slots(monkeypatch):
     parsed, log = query.parse_llm("What did Meezan charge for a pay order last half-year?", TODAY)
     assert parsed.time_expression == "last half-year" and parsed.family == "meezan_soc"
     assert log.valid and seen["backend"] == llm.DEFAULT_BACKEND and seen["schema"] is ParsedQuery
-    assert seen["task"] == "parse:query_v1"
+    assert seen["task"] == f"parse:{query.PROMPT_VERSION}"
     assert "last half-year?" in seen["user"]
     assert TODAY.isoformat() not in seen["user"] + seen["system"]
 
 
 def test_parse_llm_passes_through_failure(monkeypatch):
-    log = llm.CallLog(task="parse:query_v1", backend="api", model="stub", seconds=0.0, prompt_tokens=0,
+    log = llm.CallLog(task=f"parse:{query.PROMPT_VERSION}", backend="api", model="stub", seconds=0.0, prompt_tokens=0,
                       completion_tokens=0, cost_usd=0.0, valid=False, attempts=2, error="schema: bad")
     monkeypatch.setattr(llm, "ask", lambda *a, **k: (None, log))
     parsed, out = query.parse_llm("anything", TODAY)
