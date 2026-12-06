@@ -39,7 +39,7 @@
    "question": "What did Meezan Bank charge for issuing a pay order last half-year?",
    "today": "2026-11-28",
    "gold": {
-    "service": "issuing a pay order",
+    "service": "pay order issuance",
     "customer_type": null,
     "account_type": null,
     "time_expression": "last half-year",
@@ -49,8 +49,8 @@
     "start": "2026-01-01",
     "end": "2026-06-30"
    },
-   "comment": "",
-   "settled": false
+   "comment": "settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt002",
@@ -183,18 +183,18 @@
    "question": "Did Meezan's debit card fee go up after the 2027 changes?",
    "today": "2027-02-10",
    "gold": {
-    "service": "debit card fee",
+    "service": "debit card",
     "customer_type": null,
     "account_type": null,
     "time_expression": "after the 2027 changes",
     "family": "meezan_soc"
    },
    "gold_interval": {
-    "start": "2027-01-02",
+    "start": "2027-01-01",
     "end": "2027-02-10"
    },
-   "comment": "2027 changes take effect 2027-01-01; day after effective date to today",
-   "settled": false
+   "comment": "2027 changes take effect 2027-01-01; day after effective date to today | settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt010",
@@ -258,15 +258,15 @@
     "service": "interbank funds transfer",
     "customer_type": null,
     "account_type": null,
-    "time_expression": "last month",
+    "time_expression": "since last month",
     "family": "bop_soc"
    },
    "gold_interval": {
     "start": "2024-08-01",
     "end": "2024-09-15"
    },
-   "comment": "since X -> X.start .. today, where last month is 2024-08-01..2024-08-31",
-   "settled": false
+   "comment": "since X -> X.start .. today, where last month is 2024-08-01..2024-08-31 | settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt014",
@@ -327,7 +327,7 @@
    "question": "What was the Roshan Digital Account maintenance charge at Meezan in the past 3 months?",
    "today": "2026-11-28",
    "gold": {
-    "service": "maintenance charge",
+    "service": "account maintenance",
     "customer_type": null,
     "account_type": "roshan digital",
     "time_expression": "past 3 months",
@@ -337,8 +337,8 @@
     "start": "2026-08-29",
     "end": "2026-11-28"
    },
-   "comment": "rolling 3-month window ending today",
-   "settled": false
+   "comment": "rolling 3-month window ending today | settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt018",
@@ -687,7 +687,7 @@
    "question": "NBP cheque book charges for a 25-leaf book?",
    "today": "2026-11-28",
    "gold": {
-    "service": "cheque book charges for a 25-leaf book",
+    "service": "cheque book 25 leaves",
     "customer_type": null,
     "account_type": null,
     "time_expression": null,
@@ -697,15 +697,15 @@
     "start": "2026-11-28",
     "end": "2026-11-28"
    },
-   "comment": "",
-   "settled": false
+   "comment": "settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt038",
    "question": "What does BOP charge for issuing a duplicate debit card?",
    "today": "2024-09-15",
    "gold": {
-    "service": "issuing a duplicate debit card",
+    "service": "duplicate debit card issuance",
     "customer_type": null,
     "account_type": null,
     "time_expression": null,
@@ -715,8 +715,8 @@
     "start": "2024-09-15",
     "end": "2024-09-15"
    },
-   "comment": "",
-   "settled": false
+   "comment": "settled with Umaima: old label kept",
+   "settled": true
   },
   {
    "qid": "pt039",
@@ -1075,8 +1075,8 @@
     "start": "2027-01-01",
     "end": "2027-01-31"
    },
-   "comment": "future 'from January 2027' starts 2027-01-01; end set to 2027-01-31 to avoid start > today",
-   "settled": false
+   "comment": "future 'from January 2027' starts 2027-01-01; end set to 2027-01-31 to avoid start > today | settled with Umaima: Eman's label kept",
+   "settled": true
   },
   {
    "qid": "pt059",

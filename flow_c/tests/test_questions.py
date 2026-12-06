@@ -68,7 +68,9 @@ def test_dev_and_test_are_separate(test_qs, dev_qs):
 def test_test_split_has_at_most_50_per_type(test_qs):
     counts = {t: sum(q.qtype == t for q in test_qs) for t in ("structure_only", "text_visible", "control")}
     assert all(n <= 50 for n in counts.values())
-    assert counts["control"] == 50
+    dropped = QDIR / "qa_test_dropped.json"
+    n_drop_ctrl = sum(q["qtype"] == "control" for q in json.loads(dropped.read_text(encoding="utf-8"))) if dropped.exists() else 0
+    assert counts["control"] + n_drop_ctrl == 50          # build.py made 50; checking may drop some (qa_test_dropped.json)
 
 
 def test_gold_fields_are_consistent(test_qs, dev_qs, periods):
@@ -100,11 +102,18 @@ def test_summary_matches_files(test_qs, dev_qs):
     rep = QDIR / "add_structure_report.json"
     assert len(added) == (json.loads(rep.read_text(encoding="utf-8"))["questions_added"] if rep.exists() else 0)
     test_qs = [q for q in test_qs if q.qid not in added]
+    dp = QDIR / "qa_test_dropped.json"
+    dropped = [QAQuestion.model_validate(q) for q in json.loads(dp.read_text(encoding="utf-8"))] if dp.exists() else []
+    assert not {q.qid for q in dropped} & {q.qid for q in test_qs}
+    assert all(json.loads(dp.read_text(encoding="utf-8"))[i]["dropped_reason"] for i in range(len(dropped)))
+    built = test_qs + [q for q in dropped if q.qid not in added]
     s = json.loads((QDIR / "summary.json").read_text(encoding="utf-8"))["questions"]
-    for split, qs in (("test", test_qs), ("dev", dev_qs)):
+    for split, qs in (("test", built), ("dev", dev_qs)):
         assert s[split]["total"] == len(qs)
-        for t in ("structure_only", "text_visible", "control"):
-            assert s[split]["by_qtype"].get(t, 0) == sum(q.qtype == t for q in qs)
+        # qtype counts are build.py's; a checked item's qtype may since have been corrected by the checkers
+        if split == "dev" or not any(not q.draft for q in test_qs):
+            for t in ("structure_only", "text_visible", "control"):
+                assert s[split]["by_qtype"].get(t, 0) == sum(q.qtype == t for q in qs)
         assert set(s[split]["natural_phrasing"]) <= {q.qid for q in qs}
 
 

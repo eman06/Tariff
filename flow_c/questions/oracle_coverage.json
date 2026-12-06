@@ -1,9 +1,9 @@
 {
  "gold_pages": 60,
- "gold_pages_verified": 0,
+ "gold_pages_verified": 50,
  "per_qtype": {
   "structure_only": {
-   "questions": 4,
+   "questions": 6,
    "covered": 0,
    "covered_verified": 0,
    "partly": 0
@@ -107,6 +107,11 @@
    "doc": "alfalah_2026h1",
    "page": 52,
    "questions": 1
+  },
+  {
+   "doc": "alfalah_2026h1",
+   "page": 68,
+   "questions": 2
   },
   {
    "doc": "alfalah_2026h1",

@@ -1,0 +1,155 @@
+{
+ "note": "Final labels for the kappa sample: agreed items as both checkers labelled them; the 10 disagreements as settled after kappa was computed. Applied with apply_checks.py.",
+ "items": {
+  "test:alfalah_2025h2__2026h1:071": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2025h2__2026h1:080": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:048": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "garbled label 'C orporate'; parent service (1.c facility initiation) missing",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:alfalah_2026h1__2026h2:052": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:067": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:072": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "ambiguous: 'Fixed Fees' exists under both POS and Internet Payment Gateway",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:alfalah_2026h1__2026h2:081": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:095": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:meezan_2026h1__2026h2:063": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "membership criteria, not a charge; customer-category column missing",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:meezan_2026h2__2027h1:055": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "membership criteria, not a charge; customer-category column missing",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:alfalah_2025h2__2026h1:097": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2025h2__2026h1:098": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "settled: new row under an existing service",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:meezan_2026h2__2027h1:001": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "settled: new card sub-row under Meezan VISA Debit Card",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:meezan_2026h2__2027h1:002": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "settled: new card sub-row under Meezan VISA Debit Card",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:meezan_2026h2__2027h1:003": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "settled: new card sub-row under Meezan VISA Debit Card",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:meezan_2026h2__2027h1:004": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "settled: new card sub-row under Meezan VISA Debit Card",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:alfalah_2025h1__add_feb:025": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2025h1__add_feb:037": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "only gold cell is the glued CDM row with a wrong column header",
+   "source": "settled after kappa (Umaima with Ali)"
+  },
+  "test:alfalah_2025h1__add_feb:041": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2025h2__2026h1:009": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:026": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:033": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:alfalah_2026h1__2026h2:042": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:meezan_2026h2__2027h1:022": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  },
+  "test:meezan_2026h2__2027h1:034": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "both checkers agreed",
+   "source": "agreed (kappa sample)"
+  }
+ }
+}
