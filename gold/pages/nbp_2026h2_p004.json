@@ -3,9 +3,9 @@
  "page": 4,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3) — a human Urdu reader should fill them or the page should be scored on the English table only.",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3) — a human Urdu reader should fill them or the page should be scored on the English table only. [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -376,5 +376,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

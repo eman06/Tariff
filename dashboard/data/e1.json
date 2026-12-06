@@ -2,8 +2,8 @@
  "component": "E1 \u00b7 Table extraction",
  "owner": "Eman Ihsan (23i-0530)",
  "flow": "A",
- "updated": "2026-12-06T16:13:04+00:00",
- "status": "partial",
+ "updated": "2026-12-06T16:16:50+00:00",
+ "status": "complete",
  "corpus": [
   {
    "doc_id": "alfalah_2025h1_add_feb",
@@ -459,17 +459,17 @@
   "target_pages": 50,
   "sampled_test": 50,
   "sampled_dev": 10,
-  "verified_test": 48,
+  "verified_test": 50,
   "verified_dev": 0,
   "metrics": [
    {
     "parser": "pymupdf",
-    "pages": 48,
-    "gold_cells": 2218,
+    "pages": 50,
+    "gold_cells": 2635,
     "precision": 0.9503,
-    "recall": 0.4225,
-    "cell_f1": 0.5849,
-    "table_count_acc": 0.4792,
+    "recall": 0.3556,
+    "cell_f1": 0.5175,
+    "table_count_acc": 0.46,
     "shape_acc": 0.2333,
     "per_page": [
      {
@@ -665,6 +665,18 @@
       "pred_cells": 13
      },
      {
+      "page": "nbp_2026h2_p004",
+      "f1": 0.0,
+      "gold_cells": 181,
+      "pred_cells": 0
+     },
+     {
+      "page": "nbp_2026h2_p005",
+      "f1": 0.0,
+      "gold_cells": 236,
+      "pred_cells": 0
+     },
+     {
       "page": "nbp_2026h2_p007",
       "f1": 0.0,
       "gold_cells": 128,
@@ -764,13 +776,13 @@
    },
    {
     "parser": "docling",
-    "pages": 48,
-    "gold_cells": 2218,
-    "precision": 0.3867,
-    "recall": 0.4734,
-    "cell_f1": 0.4257,
-    "table_count_acc": 0.5,
-    "shape_acc": 0.1778,
+    "pages": 50,
+    "gold_cells": 2635,
+    "precision": 0.4541,
+    "recall": 0.5484,
+    "cell_f1": 0.4968,
+    "table_count_acc": 0.52,
+    "shape_acc": 0.2245,
     "per_page": [
      {
       "page": "alfalah_2025h1_add_feb_p001",
@@ -965,6 +977,18 @@
       "pred_cells": 9
      },
      {
+      "page": "nbp_2026h2_p004",
+      "f1": 0.9016,
+      "gold_cells": 181,
+      "pred_cells": 205
+     },
+     {
+      "page": "nbp_2026h2_p005",
+      "f1": 0.8876,
+      "gold_cells": 236,
+      "pred_cells": 262
+     },
+     {
       "page": "nbp_2026h2_p007",
       "f1": 0.0936,
       "gold_cells": 128,
@@ -1063,49 +1087,9 @@
     ]
    }
   ],
-  "draft_test": 2,
-  "provisional_metrics": [
-   {
-    "parser": "pymupdf",
-    "pages": 2,
-    "gold_cells": 417,
-    "precision": 0.0,
-    "recall": 0.0,
-    "cell_f1": 0.0,
-    "table_count_acc": 0.0,
-    "shape_acc": null
-   },
-   {
-    "parser": "docling",
-    "pages": 2,
-    "gold_cells": 417,
-    "precision": 0.8458,
-    "recall": 0.9472,
-    "cell_f1": 0.8937,
-    "table_count_acc": 1.0,
-    "shape_acc": 0.75
-   }
-  ],
-  "provisional_by_bank": [
-   {
-    "bank": "National Bank of Pakistan",
-    "parser": "pymupdf",
-    "pages": 2,
-    "gold_cells": 417,
-    "precision": 0.0,
-    "recall": 0.0,
-    "cell_f1": 0.0
-   },
-   {
-    "bank": "National Bank of Pakistan",
-    "parser": "docling",
-    "pages": 2,
-    "gold_cells": 417,
-    "precision": 0.8458,
-    "recall": 0.9472,
-    "cell_f1": 0.8937
-   }
-  ],
+  "draft_test": 0,
+  "provisional_metrics": [],
+  "provisional_by_bank": [],
   "provisional_note": "Scored against labels drafted by an AI assistant from the page images and NOT yet checked by a person. Indicative only; not a reported result.",
   "protocol": "Templates pre-filled from a randomly chosen parser per page; annotator corrects against the page image and sets verified=true. Only verified test pages are scored."
  },

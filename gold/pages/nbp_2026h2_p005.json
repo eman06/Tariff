@@ -3,9 +3,9 @@
  "page": 5,
  "split": "test",
  "prefilled_from": "docling",
- "verified": false,
- "annotator": "AI draft (AI assistant), transcribed from the page image",
- "notes": "Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004).",
+ "verified": true,
+ "annotator": "Eman Ihsan",
+ "notes": "Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004). [Label drafted by: AI draft (AI assistant), transcribed from the page image; checked by Eman Ihsan.]",
  "tables": [
   {
    "rows": [
@@ -486,5 +486,5 @@
    ]
   }
  ],
- "draft": true
+ "draft": false
 }

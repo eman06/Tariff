@@ -1,6 +1,6 @@
 {
  "owner": "Eman",
- "updated": "2026-12-06T16:13:04+00:00",
+ "updated": "2026-12-06T16:16:50+00:00",
  "errors": [
   {
    "stage": "E1",
@@ -91,42 +91,6 @@
    "cause": "parse",
    "detail": "docling: cell F1 0.0 (0 predicted vs 52 gold cells)",
    "planned_fix": "inspect page image; route to vision fallback if the text layer is the cause"
-  },
-  {
-   "stage": "E1",
-   "owner": "Eman",
-   "status": "candidate (unverified)",
-   "item": "nbp_2026h2_p004",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 181 labelled cells). Label note: Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
-  },
-  {
-   "stage": "E1",
-   "owner": "Eman",
-   "status": "candidate (unverified)",
-   "item": "nbp_2026h2_p005",
-   "cause": "pymupdf: low cell F1 vs draft label",
-   "detail": "cell F1 0.0 (0 predicted vs 236 labelled cells). Label note: Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004).",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
-  },
-  {
-   "stage": "E1",
-   "owner": "Eman",
-   "status": "candidate (unverified)",
-   "item": "nbp_2026h2_p005",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.8876 (262 predicted vs 236 labelled cells). Label note: Contents page, scanned. English table transcribed in full; Urdu table numbers only, Urdu descriptions left empty (see nbp_2026h2_p004).",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
-  },
-  {
-   "stage": "E1",
-   "owner": "Eman",
-   "status": "candidate (unverified)",
-   "item": "nbp_2026h2_p004",
-   "cause": "docling: low cell F1 vs draft label",
-   "detail": "cell F1 0.9016 (205 predicted vs 181 labelled cells). Label note: Contents page, scanned. English table transcribed in full. Urdu table: page numbers, serials and headers transcribed; Urdu description cells left empty (Urdu is extended feature X3",
-   "planned_fix": "scanned page \u2192 vision fallback (T3); merged/split rows \u2192 stitching and row rules; confirm once the label is checked"
   },
   {
    "stage": "E1",
