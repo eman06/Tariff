@@ -4,7 +4,7 @@
  "old_doc": "meezan_2025h2",
  "new_doc": "meezan_2026h1",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Umaima Zeeshan",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,8 +46,10 @@
      "text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: › Conducted by External Vendor | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p10:x0:r17"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -89,8 +91,10 @@
      "text": "B - Inland Letter of Credit › From To › 3,000,001 — 3,500,000 | per quarter or part thereof: 26,000 | subsequent quarter or part thereof: 13,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p9:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -132,8 +136,10 @@
      "text": "U - Communication Tariff › (v) Fax charges | charge: Rs. 200/- per page (foreign)"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r23"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -175,8 +181,10 @@
      "text": "N - Meezan Roshan Digital Account › (v) MasterCard Debit Card Fees › (xii) Legal Documentation Charges | charge: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p19:x0:r20"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -218,8 +226,10 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (iv) Collections › Min | charge: Rs.2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p9:x0:r9"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -261,11 +271,13 @@
      "text": "D - Exports › (c) Confirmation, Advising & Maximum - case to case basis › (iv) Collections › Min | charge: Rs.2,000/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p20:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "section path says Ijarah (extraction); text and position match Meezan Plus (vii) Out station verification"
   },
   {
    "side": "old",
@@ -304,11 +316,13 @@
      "text": "O - Ijarah › (i) Domestic Vehicle – Upfront Processing | charge: Rs. 3,800/- per Car Ijarah Case"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p15:x0:r0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "same item (xx), same position; value changed Rs.1,800 -> USD 5"
   },
   {
    "side": "old",
@@ -347,8 +361,10 @@
      "text": "Amount in PKR › 75,000,001 — 77,500,000 | 1st quarter or part thereof: 381,250 | subsequent quarters or part thereof: 190,625"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p4:t0:r41"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -390,8 +406,10 @@
      "text": "B - Inland Letter of Credit › From To › 92,500,001 — 95,000,000 | per quarter or part thereof: 750,000 | subsequent quarter or part thereof: 375,000"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2025h2:p9:t0:r57"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -433,8 +451,10 @@
      "text": "(v) Registration of contract for Import on consignment basis | charge: 0.18%, minimum Rs. 2,500/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "meezan_2026h1:p6:x0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""

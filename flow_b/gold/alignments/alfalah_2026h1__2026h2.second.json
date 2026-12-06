@@ -4,7 +4,7 @@
  "old_doc": "alfalah_2026h1",
  "new_doc": "alfalah_2026h2",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Umaima Zeeshan",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,8 +46,10 @@
      "text": "Digital Banking › 2. UnionPay Chip Card › xi) Receipt Printing Charges a) From Bank Alfalah's ATM b) From 1-Link member bank ATM | note fees will be applicable on all branchless banking carded wallet products#1: PKR 5/- Per transaction when receipt is printed PKR 4.67/- Per transaction when receipt is printed"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p56:t0:r12.1"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -89,11 +91,13 @@
      "text": "Consumer Banking › a) From Bank Alfalah's ATM | c1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p48:t0:r10"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "section path differs (extraction) but same row index at page offset -2; same a) Fixed Fees NIL"
   },
   {
    "side": "old",
@@ -132,8 +136,10 @@
      "text": "and Cheque Purchase › 3.d) Courier Service | c1: Rs. 2,000/- or actual, whichever is higher"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p16:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -175,8 +181,10 @@
      "text": "Advances/Finances › 6- Legal Documentation Charges | c1: At actual"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p26:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -218,11 +226,13 @@
      "text": "Bank Alfalah Premier › Premier Business | c1: Current Account : PKR 1.5 Million (Mandatory) with PKR 100 Million SME or Commercial or PKR 250 Million Trade or Business Account (other than above) PKR 100 Million"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p66:t0:r1"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "new p66 r1 glues the whole Premier grid into one row (extraction); treated as matched, not merged"
   },
   {
    "side": "new",
@@ -261,8 +271,10 @@
      "text": "Visa/MasterCard/AMEX Card › xviii) Balance Enquiry: a) From Bank Alfalah's ATM without receipt b) From Non Bank Alfalah ATM without receipt c) From International ATMs (Visa member banks) d) Paper Receipt Printing Fee xix) Foreign Transactions xx) Arbitration Charges xxi) CIP Lounge Visit xxii) ADC SMS Alerts xxiii) SMS Pull Banking Service xxiv) 1-Link Charges on declined dispute claims xxv) Adv. Withholding Tax on International Transactions xxvi) Credit Card Bill Payment through ATM xxvii) 1-Bill Credit Card Payment Charges xxviii) Shapes Fee xxix) Educational Institution Payment Fee a) LUMS "
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p67:t0:r5.0"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -304,8 +316,10 @@
      "text": "Imports › 1.j) FI Issuance | c1: Rs. 100/- per transaction"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p15:t0:r5.1"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -347,8 +361,10 @@
      "text": "C. Foreign Bills Purchased/Collection › D. Inland Letters of Credit › 1. Letter of Credit › ii) Amendment involving increase in — amendment plus amount and/or extension in period of dispatch/delivery/negotiation | c1: Rs. 1,400/- per commission as per item number 1.a) above"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p33:t0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -390,11 +406,11 @@
      "text": "Visa/MasterCard/AMEX Card › iii) Cancellation Fee | c1: Rs. 2,000/-"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
-   "bad_extraction": false,
-   "comment": ""
+   "bad_extraction": true,
+   "comment": "summary-of-revisions note on p3 (glued); the real credit-card rows are on p34; labelled added"
   },
   {
    "side": "old",
@@ -433,11 +449,13 @@
      "text": "Visa/MasterCard/AMEX Card › i) Processing Fee | c1: Rs. 2,500/-"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h2:p34:t0:r4"
+   ],
    "unsure": false,
-   "bad_extraction": false,
-   "comment": ""
+   "bad_extraction": true,
+   "comment": "glued multi-service row; Platinum lines became Classic but most of the row (Visa Ultra Cash Back, Optimus) is the same; same position p36->p34"
   }
  ],
  "subsample": "first 34 old-side and 16 new-side items of the seeded random sample (50 per pair, 300 over 6 test pairs)",

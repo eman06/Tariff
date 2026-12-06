@@ -1,30 +1,50 @@
 {
  "pair": "meezan_2025h2__2026h1",
  "split": "test",
- "labeller": null,
+ "labeller": "Umaima Zeeshan",
  "method": "blind second labelling",
  "items": [
   {
    "old": "meezan_2025h2:p18:t0:r4",
    "new": "meezan_2026h1:p17:t0:r5",
    "align_label": "matched",
-   "changes": null,
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "A",
+     "secondary": [],
+     "column": "c2",
+     "old": null,
+     "new": null
+    }
+   ],
    "old_text": "M – Meezan Plus Account › (ii) — Annual Fee of Debit Cards: Meezan PayPak Debit Card Meezan VISA Silver Debit Card Meezan Master Classic Debit Card Meezan VISA– Gold Debit Card Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c2: Free Free Free Free Free Free Free Free",
-   "new_text": "M – Meezan Plus Account › (ii) — Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c2: Free Free Free Free"
+   "new_text": "M – Meezan Plus Account › (ii) — Intercity Clearing through NIFT Stop Payment Request Balance Confirmation / Account Maintenance Certificate Pay Order / Return Cancellation | c2: Free Free Free Free",
+   "comment": "the four debit-card annual-fee lines are no longer in this row; labelled A (services no longer covered); could be an extraction move"
   },
   {
    "old": "meezan_2025h2:p20:t1:r0",
    "new": "meezan_2026h1:p19:x0:r22",
    "align_label": "matched",
-   "changes": null,
+   "changes": [
+    {
+     "operation": "cell_edit",
+     "impact": "V",
+     "secondary": [],
+     "column": "charge",
+     "old": null,
+     "new": null
+    }
+   ],
    "old_text": "P - Easy Home - Islamic Housing Finance › (i) — Upfront Processing Fee | c2: Rs. 8,000/-",
-   "new_text": "O - Ijarah › (i) Upfront Processing Fee | charge: Rs.10,000/-"
+   "new_text": "O - Ijarah › (i) Upfront Processing Fee | charge: Rs.10,000/-",
+   "comment": "Rs 8,000 -> Rs 10,000"
   },
   {
    "old": "meezan_2025h2:p5:t0:r41",
    "new": "meezan_2026h1:p4:t0:r41",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "Amount in PKR › 55,000,001 — 57,500,000 | 1st quarter or part thereof: 281,250 | subsequent quarters or part thereof: 140,625",
    "new_text": "Amount in PKR › 55,000,001 — 57,500,000 | 1st quarter or part thereof: 281,250 | subsequent quarters or part thereof: 140,625"
   },
@@ -32,7 +52,7 @@
    "old": "meezan_2025h2:p5:t0:r55",
    "new": "meezan_2026h1:p4:t0:r55",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "Amount in PKR › 90,000,001 — 92,500,000 | 1st quarter or part thereof: 456,250 | subsequent quarters or part thereof: 228,125",
    "new_text": "Amount in PKR › 90,000,001 — 92,500,000 | 1st quarter or part thereof: 456,250 | subsequent quarters or part thereof: 228,125"
   },
@@ -40,7 +60,7 @@
    "old": "meezan_2025h2:p11:x0:r17",
    "new": "meezan_2026h1:p10:x0:r17",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: › (ix) Registration with SECP & Lawyer's charges for both Private & Public Ltd. Cos. where charge on current/fixed assets is registered | charge: At actual (Inclusive of legal / vendor fees)",
    "new_text": "E - Finances › (v) Charges on Inspection of Stock, not Conducted by the bank's officer: › (ix) Registration with SECP & Lawyer's charges for both Private & Public Ltd. Cos. where charge on current/fixed assets is registered | charge: At actual (Inclusive of legal / vendor fees)"
   },
@@ -48,7 +68,7 @@
    "old": "meezan_2025h2:p12:t0:r4",
    "new": "meezan_2026h1:p11:t0:r4",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "For SME/Commercial Customers: › 50 | fee pkr actual: 25,000",
    "new_text": "For SME/Commercial Customers: › 50 | fee pkr actual: 25,000"
   },
@@ -56,7 +76,7 @@
    "old": "meezan_2025h2:p7:x0:r26",
    "new": "meezan_2026h1:p6:x0:r26",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "(xxvii) Correspondent / Payments through SWIFT charges Page | 4 | charge: Rs. 850/-",
    "new_text": "(xxvii) Correspondent / Payments through SWIFT charges Page | 4 | charge: Rs. 850/-"
   },
@@ -64,7 +84,7 @@
    "old": "meezan_2025h2:p11:x0:r29",
    "new": "meezan_2026h1:p10:x0:r29",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "E - Finances › (x) Registration of charge at Registrar's › (xiv) Commercial Property Finance under Processing Fee* Program Based Financing Other Charges (Documentation, Valuation, where applicable) | charge: Rs.6,000/- At actual",
    "new_text": "E - Finances › (x) Registration of charge at Registrar's › (xiv) Commercial Property Finance under Processing Fee* Program Based Financing Other Charges (Documentation, Valuation, where applicable) | charge: Rs.6,000/- At actual"
   },
@@ -72,7 +92,7 @@
    "old": "meezan_2025h2:p5:t0:r11",
    "new": "meezan_2026h1:p4:t0:r11",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "Amount in PKR › 4,000,001 — 4,500,000 | 1st quarter or part thereof: 21,250 | subsequent quarters or part thereof: 10,625",
    "new_text": "Amount in PKR › 4,000,001 — 4,500,000 | 1st quarter or part thereof: 21,250 | subsequent quarters or part thereof: 10,625"
   },
@@ -80,7 +100,7 @@
    "old": "meezan_2025h2:p19:x0:r20",
    "new": "meezan_2026h1:p18:x0:r24",
    "align_label": "matched",
-   "changes": null,
+   "changes": [],
    "old_text": "N - Meezan Roshan Digital Account › (v) MasterCard Debit Card Fees › (ix) International Courier Charges | charge: Rs. 6,000/-",
    "new_text": "N - Meezan Roshan Digital Account › (v) MasterCard Debit Card Fees › (ix) International Courier Charges | charge: Rs. 6,000/-"
   }

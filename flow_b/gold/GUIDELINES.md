@@ -103,3 +103,4 @@ At least 300 gold row pairs over the pairs, and at least 150 gold changes. Sprea
   `ai_only: true`. Used only for impact typing (E3 impact macro-F1, confusion matrix); excluded from E3 detection and
   from the census, because rows chosen for having changed would inflate recall and prevalence. NBP gave none: its
   candidates were OCR noise. The sample leans towards V changes.
+- 2026-12-06: completed blind second labelling for `alfalah_2025h2__2026h1`, `alfalah_2026h1__2026h2`, and `meezan_2025h2__2026h1` from the blind copies.

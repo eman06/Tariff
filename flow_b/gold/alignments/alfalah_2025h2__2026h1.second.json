@@ -4,7 +4,7 @@
  "old_doc": "alfalah_2025h2",
  "new_doc": "alfalah_2026h1",
  "parser": "pymupdf",
- "labeller": null,
+ "labeller": "Umaima Zeeshan",
  "guideline": "flow_b/gold/GUIDELINES.md",
  "seed": 7,
  "created": "2026-11-28",
@@ -46,11 +46,13 @@
      "text": "Exports › note | note: 1. Letter of Credit 1.a) i. Advising our customer Rs. 2,500/- (flat) 52316 ii. Advising other customer Rs. 3,500/- (flat) iii. Advising Inland Letter of Credit Rs. 2,000/- (flat) 1.b) Amendment Amendment Advising for customers 52316 Rs. 1,600/- non-customers Rs. 1,800/ 0.30% per quarter minimum Rs. 1,200/- 52315 or as per arrangement approved by the Credit and Business authorities. 1.d) Transfer of Export Letter of Credit Rs.1,500/- 52316 1.e) Export LC Cancellation Rs. 1,000/- plus SWIFT charges 52304 2. Export Bills 2.a) Documents sent to other banks for Rs. 1,500/- (f"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p20:t0:r0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "partner is a glued 'Exports › note' row that contains 1.d) Transfer of Export LC Rs.1,500/-"
   },
   {
    "side": "new",
@@ -89,11 +91,11 @@
      "text": "D. Miscellaneous Charges › 23. Freelancer Digital Account Cheque Book ATM/ Debit Card (Issuance and Annual Fee) Internet Banking ADC SMS Alerts Alfa Online Transactions E Statements | c1: Rs. 22.5/- per leaf Classic Debit Card - PKR 3,200/- Gold Debit Card - PKR 4,400/- Paypak Debit Card PKR 2,500/- Free Free Free Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged Half Yearly Free"
     }
    ],
-   "label": null,
+   "label": "added",
    "partners": [],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "no Alfa Pro row among candidates; PFM subscription is a different service; could not search the full old rows file"
   },
   {
    "side": "old",
@@ -132,11 +134,13 @@
      "text": "Digital Banking › x) Online Collection of Govt Taxes PKR 0 - 50,000** | note fees will be applicable on all branchless banking carded wallet products#1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p64:t0:r16"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "same item number ix) and single asterisk; page offset +3 and row index match"
   },
   {
    "side": "new",
@@ -175,8 +179,10 @@
      "text": "Digital Banking › ix) IBFT Sending | d branchless banking corporate card#1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p61:t0:r4"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -218,8 +224,10 @@
      "text": "Exports › 5.b) EOL/OTT | c1: Up to Rs. 19.999M - Up to 0.2% or a minimum of PKR 4,700 From Rs. 20M to Rs. 49.999M - Up to 0.2% or a minimum of PKR 7,500 Above Rs. 50M - Up to 0.2% or a minimum of PKR 10,000 Or as per arrangement approved by the Bank's Competent Authority."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p19:t0:r3"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -261,8 +269,10 @@
      "text": "Digital Banking › i) Mark up Rate | c1: NIL"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p63:t0:r22"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -304,8 +314,10 @@
      "text": "Advances/Finances › i) Processing Fee | c2: 1% of approved limit or Min. Rs. 10,000 whichever is higher - for fresh loans or as approved by Approving authority."
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p33:t0:r5"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -347,11 +359,13 @@
      "text": "Miscellaneous Charges › 17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee ADC SMS Alerts Internet Banking Safe Deposit Lockers Cheque Book Cash Withdrawal b) Above three withdrawals per month by cheque | c1: Rs. 50/- per withdrawal"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p59:t0:r0.0"
+   ],
    "unsure": false,
    "bad_extraction": false,
-   "comment": ""
+   "comment": "partner is a glued SnaPack block (r0.0); still the SnaPack card-issuance service"
   },
   {
    "side": "new",
@@ -390,8 +404,10 @@
      "text": "Advances/Finances › 3. Bank Alfalah Karobar Finance › ii) Documentation Charges — Actual cost of revenue and special adhesive stamps. | c3: Relevant Expense Code"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2025h2:p25:t0:r14"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
@@ -433,8 +449,10 @@
      "text": "Consumer Banking › i) Basic Card Issuance/Annual Fee | c1: Rs. 3500/- per Classic / AKK Debit Card Per Year Rs. 5,000/- per Gold / AKF Debit Card Per Year Rs. 2,800/- per Unioun Pay Co-badged Classic Debit Card per Year Rs. 3,500/- per Unioun pay Co-badged Gold Debit Card per Year Rs. 7,000/- per Unioun pay Co-badged Platinum Debit Card per Year Rs. 5,000/- per Pehchaan Debit Card Per Year Rs. 10,000/- per Platinum Debit Card Per Year Rs. 22,000/- per Signature Debit Card Per Year Rs. 1,000/- per Gold / digital bundle per year Rs. 2,800/- per PayPak Debit Card Per Year"
     }
    ],
-   "label": null,
-   "partners": [],
+   "label": "matched",
+   "partners": [
+    "alfalah_2026h1:p64:t0:r8"
+   ],
    "unsure": false,
    "bad_extraction": false,
    "comment": ""
