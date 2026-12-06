@@ -1,0 +1,443 @@
+{
+ "note": "Final labels for the 73 questions outside the kappa sample, checked by Umaima alone (protocol step 5). Applied with apply_checks.py.",
+ "items": {
+  "test:alfalah_2026h1__2026h2:005": {
+   "qtype": "structure_only",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:006": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "garbled row: Balance Enquiry labeled under Cash Withdrawal; ambiguous without 'Balance Enquiry'",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:007": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:008": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:010": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:011": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:012": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:013": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:014": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:015": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:016": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:017": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:018": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:019": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "garbled/truncated cell text and mismatched row path (Receipt Printing Fee)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:020": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:021": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:023": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:024": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:027": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "garbled row: Balance Enquiry labeled under Cash Withdrawal; ambiguous without 'Balance Enquiry'",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:028": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:029": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:030": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:031": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:032": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:035": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:036": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:038": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:039": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:040": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "garbled/truncated cell text and mismatched row path (Receipt Printing Fee)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:043": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:044": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:045": {
+   "qtype": "text_visible",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:046": {
+   "qtype": "text_visible",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:047": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:049": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:050": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:051": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:053": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:054": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "garbled column header from unrelated column and truncated cell text",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:056": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "truncated cell ('0.25% per' missing 'quarter or part thereof...')",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:057": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:058": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:059": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:060": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:061": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:062": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:064": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:065": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:066": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:068": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:069": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:070": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "truncated row label ('Amount Upto' without slab threshold)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:073": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "wrong column header ('Rs. 2,200/-' from adjacent column)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:074": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:075": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:076": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "glued row/cell ('Mortgage** Salary Credit' -> 'PKR 30 Million PKR 1 Million')",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:077": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:078": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:079": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:082": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "garbled column header and truncated cell ('Rs. 1,400/- per')",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:083": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:084": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h1__2026h2:085": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:086": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:087": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h1__add_feb:088": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "glued row in alfalah_2025h1 (all CDM slabs and wrong col header)",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:089": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:090": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "swapped/garbled row label in question ('Rs. 1,000/- per visit per site, As per actual')",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2025h2__2026h1:091": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:092": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:093": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:meezan_2026h2__2027h1:094": {
+   "qtype": "control",
+   "keep": false,
+   "reason": "garbled question using cell value as label ('Free (Duplicate Statement of Account)')",
+   "source": "single checker (protocol step 5)"
+  },
+  "test:alfalah_2026h1__2026h2:096": {
+   "qtype": "control",
+   "keep": true,
+   "reason": "checked against PDF, kept",
+   "source": "single checker (protocol step 5)"
+  }
+ }
+}
