@@ -1,11 +1,11 @@
 {
  "alignment": {
-  "n": 30,
-  "kappa": 1.0
+  "n": 57,
+  "kappa": 0.9463276836158192
  },
  "impact": {
-  "n": 30,
-  "kappa": 0.8841698841698842
+  "n": 59,
+  "kappa": 0.93716719914803
  },
  "updated": "2026-12-06",
  "pairs": [
@@ -18,14 +18,22 @@
    "labeller": "Umaima Zeeshan"
   },
   {
+   "pair": "nbp_2026h1__2026h2",
+   "labeller": "Eman"
+  },
+  {
+   "pair": "bop_2021h1__2021h2",
+   "labeller": "Eman"
+  },
+  {
    "pair": "meezan_2025h2__2026h1",
    "labeller": "Umaima Zeeshan"
+  },
+  {
+   "pair": "meezan_2026h2__2027h1",
+   "labeller": "Eman"
   }
  ],
- "pending_pairs": [
-  "nbp_2026h1__2026h2",
-  "bop_2021h1__2021h2",
-  "meezan_2026h2__2027h1"
- ],
+ "pending_pairs": [],
  "note": "Cohen's kappa between the main labels and the blind second labels, before disagreements were discussed"
 }
