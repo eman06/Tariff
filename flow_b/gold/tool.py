@@ -407,10 +407,28 @@ def kappa_report() -> dict:
             "impact": {"n": len(im_a), "kappa": cohen_kappa(im_a, im_b)}}
 
 
+def _second_coverage() -> tuple[list[dict], list[str]]:
+    """Test pairs whose blind second copies are labelled (with who labelled them), and those still pending."""
+    done, pending = [], []
+    for p in load_pairs():
+        if p["split"] != "test":
+            continue
+        f = _f(p["id"], "align", True)
+        g = _load(f) if f.exists() else None
+        if g and any(it["label"] or it["unsure"] for it in g["items"]):
+            done.append({"pair": p["id"], "labeller": g.get("labeller")})
+        else:
+            pending.append(p["id"])
+    return done, pending
+
+
 def cmd_kappa(a) -> None:
-    rep = {**kappa_report(), "updated": date.today().isoformat(),
+    done, pending = _second_coverage()
+    rep = {**kappa_report(), "updated": date.today().isoformat(), "pairs": done, "pending_pairs": pending,
            "note": "Cohen's kappa between the main labels and the blind second labels, before disagreements were discussed"}
     (GOLD / "kappa.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
+    dash = GOLD.parents[1] / "dashboard" / "data" / "kappa_b.json"
+    dash.write_text(json.dumps({"owner": "Ali Mazhar (23i-0796)", **rep}, indent=1), encoding="utf-8")
     print(json.dumps(rep, indent=1))
 
 
