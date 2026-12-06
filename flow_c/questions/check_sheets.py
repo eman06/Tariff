@@ -72,7 +72,7 @@ def _cells(ids: set[str]) -> dict:
     return cells
 
 
-def sheet(name: str, checker: str, force: bool) -> None:
+def sheet(name: str, checker: str, force: bool, rest: bool = False) -> None:
     out = HERE / f"check_{name}.json"
     if out.exists() and not force:
         cur = json.loads(out.read_text(encoding="utf-8"))
@@ -80,8 +80,10 @@ def sheet(name: str, checker: str, force: bool) -> None:
             sys.exit(f"{out.name} already has answers; refusing to overwrite")
     if not SAMPLE.exists():
         sys.exit(f"draw the sample first: python -m flow_c.questions.check_sheets sample")
-    qids = json.loads(SAMPLE.read_text(encoding="utf-8"))["qids"]
     qs = {q["qid"]: q for q in _load()}
+    sample = json.loads(SAMPLE.read_text(encoding="utf-8"))["qids"]
+    # --rest: protocol step 5, every test question outside the kappa sample that is still a draft (one checker)
+    qids = [q for q in qs if q not in sample and qs[q].get("draft", True)] if rest else sample
     cells = _cells({c for q in qids for c in qs[q]["gold_cells"]})
     items = []
     for qid in qids:
@@ -124,8 +126,9 @@ def main() -> None:
     h.add_argument("--name", required=True)
     h.add_argument("--checker", required=True)
     h.add_argument("--force", action="store_true")
+    h.add_argument("--rest", action="store_true", help="the questions outside the kappa sample (protocol step 5)")
     a = ap.parse_args()
-    sample(a.force) if a.cmd == "sample" else sheet(a.name, a.checker, a.force)
+    sample(a.force) if a.cmd == "sample" else sheet(a.name, a.checker, a.force, a.rest)
 
 
 if __name__ == "__main__":
