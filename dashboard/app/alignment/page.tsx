@@ -9,6 +9,7 @@ const METHOD_LABEL: Record<string, string> = {
   exact: "Exact match", hungarian: "Hungarian", "hungarian+llm": "Hungarian + LLM tie-break",
   rules: "Rules only", api_fewshot: "API few-shot", local_fewshot: "Local Qwen3 few-shot",
   text_diff: "Text diff (B2)", structural: "Structural differ (P)",
+  structural_gold_alignment: "Structural differ on gold alignment (diagnostic)",
 };
 const IMPACT = ["N", "V", "C", "A", "S"] as const;
 
@@ -30,7 +31,9 @@ export default function Alignment() {
   const e2 = load<E2Result>("e2"), e3 = load<E3Result>("e3"), census = load<CensusResult>("census");
   const goldRows = e2 ? e2.version_pairs.reduce((s, p) => s + p.gold_row_pairs, 0) : 0;
   const det = (m: string) => e3?.detection.find((d) => d.method === m);
-  const td = det("text_diff"), st = det("structural");
+  const hRow = e2?.methods.find((m) => m.name === "hungarian" && m.level === "row");
+  const lRow = e2?.methods.find((m) => m.name === "hungarian+llm" && m.level === "row");
+  const td = det("text_diff"), st = det("structural"), sg = det("structural_gold_alignment");
 
   return (
     <>
@@ -84,6 +87,12 @@ export default function Alignment() {
               <Stat label="Grey-zone pairs sent to the LLM" value={e2.grey_zone.pairs_sent_to_llm || "—"} sub={e2.grey_zone.pairs_sent_to_llm ? "test pairs, hungarian+llm run" : "tie-break run pending"} />
               <Stat label="LLM pick agrees with gold" value={fmt.pct(e2.grey_zone.llm_accuracy)} sub="grey-zone rows that are in the gold sample" />
             </div>
+            {hRow && lRow && (
+              <p>
+                Row F1 is {fmt.pct(lRow.f1)} with the tie-break and {fmt.pct(hRow.f1)} without it ({pts(lRow.f1, hRow.f1)}):
+                {lRow.f1 > hRow.f1 ? " the LLM helps on rows the scores cannot separate." : " on this data the local LLM does not improve on the Hungarian assignment, so the scores alone are the better choice."}
+              </p>
+            )}
           </Section>
         </>
       )}
@@ -104,6 +113,13 @@ export default function Alignment() {
                     The structural differ&rsquo;s F1 is {pts(st.f1, td.f1)} relative to the text diff (precision {pts(st.precision, td.precision)},
                     recall {pts(st.recall, td.recall)}) on the same {e3.gold_changes} gold changes.
                     {e3.operation_accuracy != null && <> Operation type is right for {fmt.pct(e3.operation_accuracy)} of the gold changes the structural differ found.</>}
+                  </p>
+                )}
+                {st && sg && (
+                  <p>
+                    Given the gold alignment, the same differ reaches F1 {fmt.pct(sg.f1)} (precision {fmt.pct(sg.precision)}, recall {fmt.pct(sg.recall)}),
+                    so most of the structural differ&rsquo;s detection error comes from alignment mistakes (E2), not from comparing aligned cells.
+                    This row is a diagnostic upper bound, not a system: the pipeline never sees gold links.
                   </p>
                 )}
               </>
@@ -153,8 +169,9 @@ export default function Alignment() {
         <ul className="small">
           <li>Only test pairs are reported. Thresholds (0.5 table, 0.55–0.80 grey zone), weights and the five few-shot examples were set on the dev pair.</li>
           <li>Rows come from PyMuPDF tables. Where the extractor misses a section (Meezan import/export pages) or finds no tables (both NBP files), those changes cannot be aligned at all; this is an E1 limit that shows up here as low recall and is listed on the errors page.</li>
-          <li>Gold is a random sample of rows per pair, not every row, so precision and recall are estimates over the sample; 20% is labelled twice and Cohen&rsquo;s kappa is reported.</li>
+          <li>Gold is a random sample of rows per pair, not every row, so precision and recall are estimates over the sample. Main labels are AI pre-labels checked by Ali against the PDFs; a blind 20% copy per pair is waiting for a second labeller, so Cohen&rsquo;s kappa is still pending. 99 extra changes (changed-rows sample) are AI-only and are used for impact typing only.</li>
           <li>The text diff sees each row as one line with its header repeated. It cannot tell a period change from a value change, and a reworded service shows up as one removed and one added line.</li>
+          <li>The API few-shot classifier (Gemini 2.5 Flash) was not run: the free key is refused (402 / model not available to new keys) and no paid credit was used, so E3 compares rules with local Qwen3-8B only and stays partial. Column-level alignment has no gold labels yet, so E2 is reported at table and row level.</li>
           <li>Meezan&rsquo;s own published old/new list for 2027 H1 is used only as a recall check, never as labels.</li>
         </ul>
       </Section>
