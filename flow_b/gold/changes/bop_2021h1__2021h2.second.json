@@ -8,61 +8,81 @@
    "old": "bop_2021h1:p18:t0:r30",
    "new": "bop_2021h2:p18:t0:r3",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › *For back to back guarantee minimum USD 175 plus FED/PST and stamps or as negotiated by FID on case to case basis. › Issuance of SBP/NBP cheques — Yes | c0: 4 | c3: Rs.500/- per cheque No charges if issued to Banks/DFIs & Corporate Customers",
+   "new_text": "II- › Issuance of SBP/NBP cheques — Yes | c0: 4 | c3: Rs.500/- per cheque No charges if issued to Banks/DFIs & Corporate Customers"
   },
   {
    "old": "bop_2021h1:p9:t0:r14",
    "new": "bop_2021h2:p8:t1:r9",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "EXPORT REFINANCE › c) At opening end (at the time of retirement) Rates of Mark-up: i) If retired within 3 days from the date of lodgment — No | c3: Ps. 54/1,000 per day or as per approval",
+   "new_text": "INLAND LETTER OF CREDIT › c) At opening end (at the time of retirement) Rates of Mark-up: i) If retired within 3 days from the date of lodgment — No | c3: Ps. 54/1,000 per day or as per approval"
   },
   {
    "old": "bop_2021h1:p4:t0:r6",
    "new": "bop_2021h2:p3:t0:r7",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "AC | women on wheels wow: MERA PAKISTAN MERA GHAR (LOW COST HOUSING)",
+   "new_text": "AD | women on wheels wow: MERA PAKISTAN MERA GHAR (LOW COST HOUSING)"
   },
   {
    "old": "bop_2021h1:p26:t1:r0",
    "new": "bop_2021h2:p28:t2:r6",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "BOP Life Current Account › Salary Plus Account apply | c0: 3",
+   "new_text": "Salary Plus Account › Account Maintaining Charges Exempted › Asaan Current Account | c0: 5"
   },
   {
    "old": "bop_2021h1:p17:t0:r28",
    "new": "bop_2021h2:p17:t0:r2",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › note | note: Late Payment Fee Rs. 250/- for Small, Rs. 300/-for Medium, Rs.350/-for Large, Rs.700/-for Extra Large per month with grace period of one Month. GL: 102060102 Yes",
+   "new_text": "II- › note | note: Late Payment Fee Rs. 250/- for Small, Rs. 300/-for Medium, Rs.350/-for Large, Rs.700/-for Extra Large per month with grace period of one Month. GL: 102060102 Yes"
   },
   {
    "old": "bop_2021h1:p21:x0:r1",
    "new": "bop_2021h2:p21:t0:r1",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "O- MOBILE BANKING CHARGES › O- MOBILE BANKING CHARGES › Initial Registration fee * (including 1st year subscription) | charge: PKR 400/-",
+   "new_text": "II- › Mobile Banking Service Charges | o mobile banking charges#3: Initial Registration fee Free (including 1st year subscription) Annual Subscription (subsequent renewal) Free"
   },
   {
    "old": "bop_2021h1:p12:t0:r15",
    "new": "bop_2021h2:p11:t0:r15",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › c) Issuance of Duplicate Univeral Cheque for Account Holder For Non account holders — Yes | c3: Rs.350/- (Flat) per UC Rs.650/- (Flat) per UC",
+   "new_text": "II- › c) Issuance of Duplicate Univeral Cheque for Account Holder For Non account holders — Yes | c3: Rs.350/- (Flat) per UC Rs.650/- (Flat) per UC"
   },
   {
    "old": "bop_2021h1:p15:t0:r2",
    "new": "bop_2021h2:p14:t0:r2",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › For Finance against pledge/ hypothecation the various charges may be levied as follows:- | c0: 5",
+   "new_text": "II- › Note: Misc. charges may be waived /negotiated with approval from relevant committee/authority. › For Finance against pledge/ hypothecation the various charges may be levied as follows:- | c0: 5"
   },
   {
    "old": "bop_2021h1:p18:t0:r20",
    "new": "bop_2021h2:p17:t0:r23",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › *For back to back guarantee minimum USD 175 plus FED/PST and stamps or as negotiated by FID on case to case basis. › Service Charges for handling claims lodged by beneficiary. a) Guarantee on customer request in Pakistan b) Guarantee issued by Banks abroad at our request c) For back to back guarantees — Yes | c0: IV) | c3: Rs.1800/- Flat To be negotiated by respective business and FID on case to case basis USD 175 PLUS FED/PST and stamps (at actual) or as negotiated by FID on case to case basis.",
+   "new_text": "II- › IV) — Service Charges for handling claims lodged by beneficiary. a) Guarantee on customer request in Pakistan b) Guarantee issued by Banks abroad at our request c) For back to back guarantees — Yes | c3: Rs.1800/- Flat To be negotiated by respective business and FID on case to case basis USD 175 PLUS FED/PST and stamps (at actual) or as negotiated by FID on case to case basis."
   },
   {
    "old": "bop_2021h1:p25:t0:r11",
    "new": "bop_2021h2:p26:t0:r19",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "II- › AI- PUNJAB ROZGAR SCHEME › Late Payment Charges (LPCs) Clean Business Secured Business Secured Logistics Clean Agri Secured Agri Payment is due on 1st of every month, Grace period of 5 days apply. | c3: Re. 1/- per thousand per day on the principal amount to be calculated from monthly installment due date till actual payment",
+   "new_text": "II- › AJ- PUNJAB ROZGAR SCHEME › Late Payment Charges (LPCs) Clean Business Secured Business Secured Logistics Clean Agri Secured Agri Payment is due on 1st of every month, Grace period of 5 days apply. | c3: Re. 1/- per thousand per day on the principal amount to be calculated from monthly installment due date till actual payment"
   }
  ]
 }

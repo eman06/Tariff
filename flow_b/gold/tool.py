@@ -167,12 +167,19 @@ def _gold_units(pid: str) -> list[dict]:
 def cmd_changes(a) -> None:
     p = _pair(a.pair)
     f = _f(p["id"], "change", a.second)
-    old, new = pair_rows(p)
+    try:
+        old, new = pair_rows(p)
+    except Exception:                      # PDFs not extracted on this machine: second copies carry the row text
+        if not a.second:
+            raise
+        old, new = {}, {}
     g = _load(f) if f.exists() else {"pair": p["id"], "split": p["split"], "labeller": a.who, "items": []}
-    have = {(i["old"], i["new"]) for i in g["items"]}
-    for u in _gold_units(p["id"]):
-        if (u["old"], u["new"]) not in have:
-            g["items"].append({**u, "changes": None})
+    g["labeller"] = g.get("labeller") or a.who
+    if not a.second:                       # the second copy keeps only its sampled units
+        have = {(i["old"], i["new"]) for i in g["items"]}
+        for u in _gold_units(p["id"]):
+            if (u["old"], u["new"]) not in have:
+                g["items"].append({**u, "changes": None})
     _save(f, g)
     todo = [i for i in g["items"] if i["changes"] is None]
     print(f"{len(todo)} of {len(g['items'])} units left. Enter changes one per line as\n"
@@ -181,8 +188,8 @@ def cmd_changes(a) -> None:
     for it in todo:
         o, n = old.get(it["old"]) if it["old"] else None, new.get(it["new"]) if it["new"] else None
         print("\n" + "=" * 100 + f"\n[{it['align_label']}]")
-        print(f"OLD {it['old']}\n  " + (o.text() if o else "(none)"))
-        print(f"NEW {it['new']}\n  " + (n.text() if n else "(none)"))
+        print(f"OLD {it['old']}\n  " + (o.text() if o else it.get("old_text") or "(none)"))
+        print(f"NEW {it['new']}\n  " + (n.text() if n else it.get("new_text") or "(none)"))
         changes = []
         while True:
             x = _ask("+ ")
@@ -359,7 +366,11 @@ def cmd_second(a) -> None:
     if _f(a.pair, "change").exists():
         ch = _load(_f(a.pair, "change"))
         # only the random sample: the changed-rows sample was labelled by the AI alone, so it has no first human label
-        units = [{"old": u["old"], "new": u["new"], "align_label": u["align_label"], "changes": None}
+        old_rows, new_rows = pair_rows(_pair(a.pair))
+        # row text is stored so the second labeller does not need the PDFs extracted
+        units = [{"old": u["old"], "new": u["new"], "align_label": u["align_label"], "changes": None,
+                  "old_text": old_rows[u["old"]].text() if u["old"] in old_rows else None,
+                  "new_text": new_rows[u["new"]].text() if u["new"] in new_rows else None}
                  for u in ch["items"] if u.get("sample") != "changed_rows"]
         _save(_f(a.pair, "change", True), {**ch, "labeller": None, "method": "blind second labelling", "items": rng.sample(units, max(1, round(0.2 * len(units))))})
     print("second-labeller copies written (labels blanked)")
@@ -397,7 +408,10 @@ def kappa_report() -> dict:
 
 
 def cmd_kappa(a) -> None:
-    print(json.dumps(kappa_report(), indent=1))
+    rep = {**kappa_report(), "updated": date.today().isoformat(),
+           "note": "Cohen's kappa between the main labels and the blind second labels, before disagreements were discussed"}
+    (GOLD / "kappa.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
+    print(json.dumps(rep, indent=1))
 
 
 def cmd_status(a) -> None:

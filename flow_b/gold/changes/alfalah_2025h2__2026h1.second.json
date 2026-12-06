@@ -8,61 +8,81 @@
    "old": "alfalah_2025h2:p66:t0:r3",
    "new": "alfalah_2026h1:p69:t0:r12",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Digital Banking › M - Over Draft › Verification Charges | c1: Free of Cost",
+   "new_text": "Digital Banking › v. Wallet to CNIC › M - Over Draft › Verification Charges | c2: Free of Cost"
   },
   {
    "old": "alfalah_2025h2:p37:t0:r26",
    "new": "alfalah_2026h1:p40:t0:r26",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Consumer Banking › A. Visa/MasterCard/AMEX Card › 4b. Payroll › viii) Acquiring Bank Charges | c1: 1% of cash advance amount",
+   "new_text": "Consumer Banking › A. Visa/MasterCard/AMEX Card › 4b. Payroll › viii) Acquiring Bank Charges | c1: 1% of cash advance amount"
   },
   {
    "old": "alfalah_2025h2:p56:t0:r1",
    "new": "alfalah_2026h1:p59:t0:r0.0",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "General Banking › Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance | c0: 17. | c2: Free",
+   "new_text": "Miscellaneous Charges › 17. Bank Alfalah SnaPack (Kids Account) ATM/Debit Card Issuance ATM/Debit Card Annual/Renewal Fee ADC SMS Alerts Internet Banking Safe Deposit Lockers Cheque Book Cash Withdrawal a) Three withdrawals per month by cheque | c1: PKR 500,000/- for one month (subject to availability) Free Nil"
   },
   {
    "old": "alfalah_2025h2:p59:t0:r15",
    "new": "alfalah_2026h1:p62:t0:r15",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Digital Banking › 2. UnionPay Chip Card › ii) Card Replacement Fee* | note fees will be applicable on all branchless banking carded wallet products#1: PKR 1,500/-",
+   "new_text": "Digital Banking › 2. UnionPay Chip Card › ii) Card Replacement Fee* | note fees will be applicable on all branchless banking carded wallet products#1: PKR 1,500/-"
   },
   {
    "old": "alfalah_2025h2:p17:t0:r5",
    "new": "alfalah_2026h1:p20:t0:r0",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Trade Services › B. Exports › 1.d) — Transfer of Export Letter of Credit | c3: Rs.1,500/-",
+   "new_text": "Exports › note | note: 1. Letter of Credit 1.a) i. Advising our customer Rs. 2,500/- (flat) 52316 ii. Advising other customer Rs. 3,500/- (flat) iii. Advising Inland Letter of Credit Rs. 2,000/- (flat) 1.b) Amendment Amendment Advising for customers 52316 Rs. 1,600/- non-customers Rs. 1,800/ 0.30% per quarter minimum Rs. 1,200/- 52315 or as per arrangement approved by the Credit and Business authorities. 1.d) Transfer of Export Letter of Credit Rs.1,500/- 52316 1.e) Export LC Cancellation Rs. 1,000/- plus SWIFT charges 52304 2. Export Bills 2.a) Documents sent to other banks for Rs. 1,500/- (flat) negotiation under restricted Letter 55517 of Credit 55517 2.b) Reimbursement payment to other Rs. 1,500/- (flat) local banks from Non-Resident 55517 Pak-Rupee Accounts/Asian Clearing Union Accounts 55517 2.c) Foreign bills sent for collection Rs. 1,500/- (flat) returned unpaid 3. Collections 3.a) Clean Financial Instruments Rs. 245/- per collection 65052 3.b) Documentary (on which bank does Rs. 1,200/- per collection not earn any exchange income) 4. Service Charges 55517 4.a) i) Service Charges against export Rs.0.18 Per Rs. 100/-. 55517 documents sent on collection basis Minimum Rs. 1,500/- where payment cover is already received in Bank's Foreign Currency Account/Advance Payment 55517 4.b) i) DLTL per Eform Min Rs. 1,800/- Per GD/FI ii) DLTL for full financial year 0.125% or Rs. 7,000/-, whichever is ‘Incremental Cases’ lower of the amount reimbursed by SBP or as per arrangement approved by the Credit and Business authorities. 55511 4.c) Discrepant Documents Charges Minimum Rs.2,500/- Maximum 0.1% subject to ceiling of Rs.6,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities. 52310 4.d) Clean Document Charges Minimum Rs. 2,000/- Maximum 0.05% subject to ceiling of Rs. 4,000/- plus courier charges or as per arrangement approved by the Credit and Business authorities. 52330"
   },
   {
    "old": "alfalah_2025h2:p20:t0:r2",
    "new": "alfalah_2026h1:p23:t0:r1",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Trade Services › 1.b) FCY Cheques/Drafts/TCs sent on collection equivalent FCY). | c foreign bills purchased collection#2: US$ 25 plus actual courier charges, (correspondent bank charges will be extra-if any, FCY Cheques drawn on foreign Banks should be ≥ US$ 1,000/- or",
+   "new_text": "C. Foreign Bills Purchased/Collection › 1.b) FCY Cheques/Drafts/TCs sent on collection equivalent FCY). | c1: US$ 25 plus actual courier charges, (correspondent bank charges will be extra-if any, FCY Cheques drawn on foreign Banks should be ≥ US$ 1,000/- or"
   },
   {
    "old": "alfalah_2025h2:p61:t0:r4",
    "new": "alfalah_2026h1:p64:t0:r4",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Digital Banking › ix) IBFT Sending | c1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged.",
+   "new_text": "Digital Banking › 2. UnionPay Chip Card › ix) IBFT Sending | note fees will be applicable on all branchless banking carded wallet products#1: Free up to minimum aggregate sending limit of PKR 25,000/- per month per account/wallet. After exhaustion of monthly limit or for amount exceeding aggregate of monthly PKR 25,000/-; 0.1 % of the transaction amount or PKR 200/- (whichever is lower) will be charged."
   },
   {
    "old": "alfalah_2025h2:p18:t0:r16",
    "new": "alfalah_2026h1:p21:t0:r16",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Exports › 4.u) B2C transaction per invoice | c1: Rs. 200/-",
+   "new_text": "Exports › 4.u) B2C transaction per invoice | c1: Rs. 250/-"
   },
   {
    "old": "alfalah_2025h2:p59:t0:r15",
    "new": "alfalah_2026h1:p65:t0:r16",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "Digital Banking › 2. UnionPay Chip Card › ii) Card Replacement Fee* | note fees will be applicable on all branchless banking carded wallet products#1: PKR 1,500/-",
+   "new_text": "Digital Banking › 2. UnionPay Chip Card › ii) Card Replacement Fee* | note fees will be applicable on all branchless banking carded wallet products#1: Up to Rs. 500/-"
   },
   {
    "old": "alfalah_2025h2:p46:t0:r5",
    "new": "alfalah_2026h1:p49:t0:r2",
    "align_label": "matched",
-   "changes": null
+   "changes": null,
+   "old_text": "General Banking › 1.c) — Cash Handling Charges on Outward Remittance Payment | c2: 0.5% will be applicable only on cash amount deposited in FCY account, if the differential that is to be remitted is not maintained with the Bank for minimum period of 15 days.",
+   "new_text": "and Cheque Purchase › 1 . c ) C Ra es mh iH tta an nd celin Pg C ymha er ng tes on Outward a | c1: 0.5% will be applicable only on cash amount deposited in FCY account, if the differential that is to be remitted is not maintained with the Bank for minimum period of 15 days."
   }
  ]
 }
