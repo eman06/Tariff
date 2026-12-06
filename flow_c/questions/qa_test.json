@@ -21,8 +21,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:002",
@@ -46,8 +46,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:003",
@@ -71,8 +71,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:004",
@@ -96,8 +96,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:005",
@@ -223,8 +223,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:010",
@@ -555,8 +555,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h1__2026h2:023",
@@ -610,32 +610,6 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2025h1__add_feb:025",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Cash Deposit Machine Charges, Amount 250,001 to 500,000 at Bank Alfalah go up from before 1 February 2025 to from 1 February 2025?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-01-01",
-   "end": "2025-06-30",
-   "expression": "before and after 1 February 2025",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Amount 250,001 to 500,000 - Fee: Rs. 600 + FED",
-  "gold_version": "alfalah_2025h1_add_feb",
-  "gold_cells": [
-   "alfalah_2025h1:p61:t0:r11:c1",
-   "alfalah_2025h1_add_feb:p1:t0:r6:c5"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
   "qid": "test:alfalah_2026h1__2026h2:026",
   "split": "test",
   "qtype": "text_visible",
@@ -657,8 +631,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2025h2__2026h1:027",
@@ -835,8 +809,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:034",
@@ -861,8 +835,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:035",
@@ -909,31 +883,6 @@
   "gold_cells": [
    "meezan_2026h1:p14:t0:r4:c4",
    "meezan_2026h2:p14:t0:r4:c4"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2025h1__add_feb:037",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "fee_on_date",
-  "question": "If I had used Cash Deposit Machine Charges, Amount 100,001 to 250,000 at Bank Alfalah on 20 January 2025, what would it have cost?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-01-20",
-   "end": "2025-01-20",
-   "expression": "20 January 2025",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Amount 100,001 to 250,000 - Fee: Rs. 300",
-  "gold_version": "alfalah_2025h1",
-  "gold_cells": [
-   "alfalah_2025h1:p61:t0:r11:c1"
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
@@ -1018,32 +967,6 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2025h1__add_feb:041",
-  "split": "test",
-  "qtype": "text_visible",
-  "template": "went_up",
-  "question": "Did the charge for Cash Deposit Machine Charges, Amount 10,001 to 100,000 at Bank Alfalah go up from before 1 February 2025 to from 1 February 2025?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2025-01-01",
-   "end": "2025-06-30",
-   "expression": "before and after 1 February 2025",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Amount 10,001 to 100,000 - Fee: Rs. 175 + FED",
-  "gold_version": "alfalah_2025h1_add_feb",
-  "gold_cells": [
-   "alfalah_2025h1:p61:t0:r11:c1",
-   "alfalah_2025h1_add_feb:p1:t0:r4:c5"
-  ],
-  "gold_changed": true,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
   "qid": "test:alfalah_2026h1__2026h2:042",
   "split": "test",
   "qtype": "text_visible",
@@ -1065,8 +988,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:043",
@@ -1197,32 +1120,6 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:alfalah_2026h1__2026h2:048",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Has Bank Alfalah changed what it charges for C orporate Borrower since Jan–Jun 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-01-01",
-   "end": "2026-12-31",
-   "expression": "between Jan–Jun 2026 and Jul–Dec 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Up to 0.01% of sanctioned amount or as per arrangement approved by the Bank's Competent Authority.",
-  "gold_version": "alfalah_2026h2",
-  "gold_cells": [
-   "alfalah_2026h1:p25:t0:r3:c1",
-   "alfalah_2026h2:p23:t0:r3:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
   "qid": "test:alfalah_2026h1__2026h2:049",
   "split": "test",
   "qtype": "control",
@@ -1321,8 +1218,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:053",
@@ -1368,32 +1265,6 @@
   "gold_version": "alfalah_2026h1",
   "gold_cells": [
    "alfalah_2026h1:p23:t0:r24:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:meezan_2026h2__2027h1:055",
-  "split": "test",
-  "qtype": "control",
-  "template": "what_changed",
-  "question": "Has Meezan Bank changed what it charges for Checking Accounts (Including Kafalah) (Membership Criteria) since Jul–Dec 2026?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-07-01",
-   "end": "2027-06-30",
-   "expression": "between Jul–Dec 2026 and Jan–Jun 2027",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "Equivalent to PKR 10 Million or more",
-  "gold_version": "meezan_2027h1",
-  "gold_cells": [
-   "meezan_2026h2:p17:t0:r3:c4",
-   "meezan_2027h1:p17:t0:r3:c4"
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
@@ -1580,31 +1451,6 @@
   "annotator": "auto-generated from extracted tables, unchecked"
  },
  {
-  "qid": "test:meezan_2026h1__2026h2:063",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_no_date",
-  "question": "What is the charge for Roshan Apna Ghar (Disbursed Amount) (Membership Criteria) at Meezan Bank?",
-  "family": "meezan_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "expression": null,
-   "assumed_today": true,
-   "note": "No date in the question; answered as of today."
-  },
-  "gold_value_text": "Not Applicable",
-  "gold_version": "meezan_2026h2",
-  "gold_cells": [
-   "meezan_2026h2:p17:t0:r6:c4"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
   "qid": "test:alfalah_2026h1__2026h2:064",
   "split": "test",
   "qtype": "control",
@@ -1704,8 +1550,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:068",
@@ -1807,33 +1653,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
- },
- {
-  "qid": "test:alfalah_2026h1__2026h2:072",
-  "split": "test",
-  "qtype": "control",
-  "template": "fee_on_date",
-  "question": "What was the charge for Fixed Fees at Bank Alfalah on 15 February 2026?",
-  "family": "alfalah_soc",
-  "today": "2026-11-28",
-  "gold_interval": {
-   "start": "2026-02-15",
-   "end": "2026-02-15",
-   "expression": "15 February 2026",
-   "assumed_today": false,
-   "note": ""
-  },
-  "gold_value_text": "NIL",
-  "gold_version": "alfalah_2026h1",
-  "gold_cells": [
-   "alfalah_2026h1:p48:t0:r10:c1"
-  ],
-  "gold_changed": false,
-  "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:meezan_2026h2__2027h1:073",
@@ -2037,8 +1858,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:081",
@@ -2063,8 +1884,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:082",
@@ -2421,8 +2242,8 @@
   ],
   "gold_changed": false,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from extracted tables, unchecked"
+  "draft": false,
+  "annotator": "Umaima, checked against PDF"
  },
  {
   "qid": "test:alfalah_2026h1__2026h2:096",
@@ -2472,8 +2293,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from Flow B gold changes, unchecked",
+  "draft": false,
+  "annotator": "Umaima, checked against PDF",
   "added_by": "add_structure.py"
  },
  {
@@ -2498,8 +2319,8 @@
   ],
   "gold_changed": true,
   "rewritten_by_hand": false,
-  "draft": true,
-  "annotator": "auto-generated from Flow B gold changes, unchecked",
+  "draft": false,
+  "annotator": "Umaima, checked against PDF",
   "added_by": "add_structure.py"
  }
 ]

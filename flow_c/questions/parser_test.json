@@ -15,8 +15,8 @@
    "start": "2026-01-01",
    "end": "2026-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt002",
@@ -34,8 +34,8 @@
    "start": "2025-01-01",
    "end": "2025-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt003",
@@ -53,8 +53,8 @@
    "start": "2026-07-01",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt004",
@@ -62,7 +62,7 @@
   "question": "What was the cheque book fee at Bank of Punjab last year?",
   "today": "2025-03-20",
   "gold": {
-   "service": "cheque book",
+   "service": "cheque book fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "last year",
@@ -72,8 +72,8 @@
    "start": "2024-01-01",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt005",
@@ -91,8 +91,8 @@
    "start": "2026-09-01",
    "end": "2026-09-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt006",
@@ -100,7 +100,7 @@
   "question": "What was the rent for a small locker at Alfalah 3 months ago?",
   "today": "2025-08-05",
   "gold": {
-   "service": "small locker rent",
+   "service": "rent for a small locker",
    "customer_type": null,
    "account_type": null,
    "time_expression": "3 months ago",
@@ -110,8 +110,8 @@
    "start": "2025-05-01",
    "end": "2025-05-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt007",
@@ -129,8 +129,8 @@
    "start": "2026-05-29",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt008",
@@ -138,7 +138,7 @@
   "question": "What was BOP's pay order charge before the 2021 change?",
   "today": "2026-11-28",
   "gold": {
-   "service": "pay order",
+   "service": "pay order charge",
    "customer_type": null,
    "account_type": null,
    "time_expression": "before the 2021 change",
@@ -148,8 +148,8 @@
    "start": "2020-12-31",
    "end": "2020-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt009",
@@ -167,8 +167,8 @@
    "start": "2027-01-01",
    "end": "2027-02-10"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt010",
@@ -186,8 +186,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt011",
@@ -205,8 +205,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt012",
@@ -214,7 +214,7 @@
   "question": "What were Meezan's cash withdrawal charges at other banks' ATMs in the first half of this year?",
   "today": "2026-11-28",
   "gold": {
-   "service": "atm cash withdrawal at other banks",
+   "service": "cash withdrawal charges at other banks' atms",
    "customer_type": null,
    "account_type": null,
    "time_expression": "first half of this year",
@@ -224,8 +224,8 @@
    "start": "2026-01-01",
    "end": "2026-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt013",
@@ -243,8 +243,8 @@
    "start": "2024-08-01",
    "end": "2024-09-15"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt014",
@@ -252,7 +252,7 @@
   "question": "What was the stop payment fee at Bank Alfalah last month?",
   "today": "2025-03-20",
   "gold": {
-   "service": "stop payment",
+   "service": "stop payment fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "last month",
@@ -262,8 +262,8 @@
    "start": "2025-02-01",
    "end": "2025-02-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt015",
@@ -281,8 +281,8 @@
    "start": "2026-07-01",
    "end": "2026-09-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt016",
@@ -290,7 +290,7 @@
   "question": "How much was the balance certificate fee at NBP four months ago?",
   "today": "2026-11-28",
   "gold": {
-   "service": "balance certificate",
+   "service": "balance certificate fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "four months ago",
@@ -300,8 +300,8 @@
    "start": "2026-07-01",
    "end": "2026-07-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt017",
@@ -319,8 +319,8 @@
    "start": "2026-08-29",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt018",
@@ -328,7 +328,7 @@
   "question": "For senior citizens, what was Alfalah's pay order fee earlier this year?",
   "today": "2025-09-10",
   "gold": {
-   "service": "pay order",
+   "service": "pay order fee",
    "customer_type": "senior citizen",
    "account_type": null,
    "time_expression": "earlier this year",
@@ -338,8 +338,8 @@
    "start": "2025-01-01",
    "end": "2025-09-10"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt019",
@@ -357,8 +357,8 @@
    "start": "2024-09-15",
    "end": "2024-09-15"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt020",
@@ -376,8 +376,8 @@
    "start": "2026-07-01",
    "end": "2026-09-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt021",
@@ -395,8 +395,8 @@
    "start": "2027-01-01",
    "end": "2027-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt022",
@@ -404,7 +404,7 @@
   "question": "What was Alfalah's cheque book charge for current accounts before the March 2025 change?",
   "today": "2026-11-28",
   "gold": {
-   "service": "cheque book",
+   "service": "cheque book charge",
    "customer_type": null,
    "account_type": "current",
    "time_expression": "before the March 2025 change",
@@ -414,8 +414,8 @@
    "start": "2025-02-28",
    "end": "2025-02-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt023",
@@ -433,8 +433,8 @@
    "start": "2024-01-01",
    "end": "2024-09-15"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt024",
@@ -442,7 +442,7 @@
   "question": "What was the debit card replacement fee at Meezan last March?",
   "today": "2026-11-28",
   "gold": {
-   "service": "debit card replacement",
+   "service": "debit card replacement fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "last March",
@@ -452,8 +452,8 @@
    "start": "2026-03-01",
    "end": "2026-03-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt025",
@@ -471,8 +471,8 @@
    "start": "2026-10-30",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt026",
@@ -490,8 +490,8 @@
    "start": "2024-07-01",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt027",
@@ -509,8 +509,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt028",
@@ -518,7 +518,7 @@
   "question": "What was the internet banking fee at BOP at the end of last year?",
   "today": "2025-03-20",
   "gold": {
-   "service": "internet banking",
+   "service": "internet banking fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "end of last year",
@@ -528,8 +528,8 @@
    "start": "2024-12-31",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt029",
@@ -537,7 +537,7 @@
   "question": "What did Meezan charge for pay orders this year so far?",
   "today": "2026-11-28",
   "gold": {
-   "service": "pay order",
+   "service": "pay orders",
    "customer_type": null,
    "account_type": null,
    "time_expression": "this year so far",
@@ -547,8 +547,8 @@
    "start": "2026-01-01",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt030",
@@ -566,8 +566,8 @@
    "start": "2024-09-11",
    "end": "2025-09-10"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt031",
@@ -585,8 +585,8 @@
    "start": "2026-05-01",
    "end": "2026-05-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt032",
@@ -604,8 +604,8 @@
    "start": "2024-07-01",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt033",
@@ -616,15 +616,15 @@
    "service": "atm card annual fee",
    "customer_type": null,
    "account_type": null,
-   "time_expression": "before the 2025 change",
+   "time_expression": "Before the 2025 change",
    "family": "meezan_soc"
   },
   "gold_interval": {
    "start": "2024-12-31",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt034",
@@ -632,18 +632,18 @@
   "question": "What is Alfalah's demand draft fee as of today?",
   "today": "2025-08-05",
   "gold": {
-   "service": "demand draft",
+   "service": "demand draft fee",
    "customer_type": null,
    "account_type": null,
-   "time_expression": "as of today",
+   "time_expression": "today",
    "family": "alfalah_soc"
   },
   "gold_interval": {
    "start": "2025-08-05",
    "end": "2025-08-05"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt035",
@@ -661,8 +661,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt036",
@@ -670,7 +670,7 @@
   "question": "What is Bank Alfalah's SMS alert fee for savings accounts?",
   "today": "2025-09-10",
   "gold": {
-   "service": "sms alert",
+   "service": "sms alert fee",
    "customer_type": null,
    "account_type": "savings",
    "time_expression": null,
@@ -680,8 +680,8 @@
    "start": "2025-09-10",
    "end": "2025-09-10"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt037",
@@ -699,8 +699,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt038",
@@ -718,8 +718,8 @@
    "start": "2024-09-15",
    "end": "2024-09-15"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt039",
@@ -727,7 +727,7 @@
   "question": "Locker rent for a large locker at Meezan?",
   "today": "2026-11-28",
   "gold": {
-   "service": "large locker rent",
+   "service": "locker rent for a large locker",
    "customer_type": null,
    "account_type": null,
    "time_expression": null,
@@ -737,8 +737,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt040",
@@ -746,7 +746,7 @@
   "question": "How much is the account maintenance fee if my balance falls below the minimum at Alfalah?",
   "today": "2025-08-05",
   "gold": {
-   "service": "account maintenance below minimum balance",
+   "service": "account maintenance fee if my balance falls below the minimum",
    "customer_type": null,
    "account_type": null,
    "time_expression": null,
@@ -756,8 +756,8 @@
    "start": "2025-08-05",
    "end": "2025-08-05"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt041",
@@ -765,7 +765,7 @@
   "question": "What's the IBFT charge for freelancers?",
   "today": "2026-11-28",
   "gold": {
-   "service": "ibft",
+   "service": "ibft charge",
    "customer_type": "freelancer",
    "account_type": null,
    "time_expression": null,
@@ -775,8 +775,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt042",
@@ -794,8 +794,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt043",
@@ -803,7 +803,7 @@
   "question": "Pay order cancellation charges at Bank of Punjab",
   "today": "2021-10-01",
   "gold": {
-   "service": "pay order cancellation",
+   "service": "pay order cancellation charges",
    "customer_type": null,
    "account_type": null,
    "time_expression": null,
@@ -813,8 +813,8 @@
    "start": "2021-10-01",
    "end": "2021-10-01"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt044",
@@ -822,7 +822,7 @@
   "question": "What is the LC amendment fee for corporate clients at Meezan?",
   "today": "2026-11-28",
   "gold": {
-   "service": "lc amendment",
+   "service": "lc amendment fee",
    "customer_type": "corporate",
    "account_type": null,
    "time_expression": null,
@@ -832,8 +832,8 @@
    "start": "2026-11-28",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt045",
@@ -841,7 +841,7 @@
   "question": "What was Meezan Bank's pay order fee on 1 September 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "pay order",
+   "service": "pay order fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "1 September 2025",
@@ -851,8 +851,8 @@
    "start": "2025-09-01",
    "end": "2025-09-01"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt046",
@@ -870,8 +870,8 @@
    "start": "2025-03-01",
    "end": "2025-03-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt047",
@@ -879,7 +879,7 @@
   "question": "What was BOP's cheque book charge in the first half of 2021?",
   "today": "2026-11-28",
   "gold": {
-   "service": "cheque book",
+   "service": "cheque book charge",
    "customer_type": null,
    "account_type": null,
    "time_expression": "first half of 2021",
@@ -889,8 +889,8 @@
    "start": "2021-01-01",
    "end": "2021-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt048",
@@ -908,8 +908,8 @@
    "start": "2026-07-01",
    "end": "2026-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt049",
@@ -927,8 +927,8 @@
    "start": "2025-02-15",
    "end": "2025-02-15"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt050",
@@ -946,8 +946,8 @@
    "start": "2024-07-01",
    "end": "2024-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt051",
@@ -955,7 +955,7 @@
   "question": "Alfalah LC opening charges for SMEs on 17.03.2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "lc opening",
+   "service": "lc opening charges",
    "customer_type": "sme",
    "account_type": null,
    "time_expression": "17.03.2025",
@@ -965,8 +965,8 @@
    "start": "2025-03-17",
    "end": "2025-03-17"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt052",
@@ -974,7 +974,7 @@
   "question": "What was Meezan's SMS alert fee in 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "sms alert",
+   "service": "sms alert fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "2025",
@@ -984,8 +984,8 @@
    "start": "2025-01-01",
    "end": "2025-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt053",
@@ -1003,8 +1003,8 @@
    "start": "2026-07-01",
    "end": "2026-09-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt054",
@@ -1012,7 +1012,7 @@
   "question": "What was the stop payment charge at BOP for January to June 2021?",
   "today": "2026-11-28",
   "gold": {
-   "service": "stop payment",
+   "service": "stop payment charge",
    "customer_type": null,
    "account_type": null,
    "time_expression": "January to June 2021",
@@ -1022,8 +1022,8 @@
    "start": "2021-01-01",
    "end": "2021-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt055",
@@ -1031,7 +1031,7 @@
   "question": "Meezan cheque return charges in December 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "cheque return",
+   "service": "cheque return charges",
    "customer_type": null,
    "account_type": null,
    "time_expression": "December 2025",
@@ -1041,8 +1041,8 @@
    "start": "2025-12-01",
    "end": "2025-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt056",
@@ -1050,7 +1050,7 @@
   "question": "What was Alfalah's pay order fee for individual customers on 1st Feb 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "pay order",
+   "service": "pay order fee",
    "customer_type": "individual",
    "account_type": null,
    "time_expression": "1st Feb 2025",
@@ -1060,8 +1060,8 @@
    "start": "2025-02-01",
    "end": "2025-02-01"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt057",
@@ -1079,8 +1079,8 @@
    "start": "2024-06-30",
    "end": "2024-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt058",
@@ -1088,7 +1088,7 @@
   "question": "What will Meezan charge for debit cards from January 2027?",
   "today": "2026-11-28",
   "gold": {
-   "service": "debit card",
+   "service": "debit cards",
    "customer_type": null,
    "account_type": null,
    "time_expression": "from January 2027",
@@ -1096,10 +1096,10 @@
   },
   "gold_interval": {
    "start": "2027-01-01",
-   "end": "2027-01-01"
+   "end": "2027-01-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt059",
@@ -1107,7 +1107,7 @@
   "question": "What was NBP's SMS alert charge between August and October 2026?",
   "today": "2026-11-28",
   "gold": {
-   "service": "sms alert",
+   "service": "sms alert charge",
    "customer_type": null,
    "account_type": null,
    "time_expression": "between August and October 2026",
@@ -1117,8 +1117,8 @@
    "start": "2026-08-01",
    "end": "2026-10-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt060",
@@ -1126,7 +1126,7 @@
   "question": "What was Alfalah's IBFT fee before 1 July 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "ibft",
+   "service": "ibft fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "before 1 July 2025",
@@ -1136,8 +1136,8 @@
    "start": "2025-06-30",
    "end": "2025-06-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt061",
@@ -1145,7 +1145,7 @@
   "question": "Was BOP's pay order fee higher after June 2021?",
   "today": "2026-11-28",
   "gold": {
-   "service": "pay order",
+   "service": "pay order fee",
    "customer_type": null,
    "account_type": null,
    "time_expression": "after June 2021",
@@ -1155,8 +1155,8 @@
    "start": "2021-07-01",
    "end": "2026-11-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt062",
@@ -1164,7 +1164,7 @@
   "question": "What was the cheque book fee for Roshan Digital accounts at Meezan in the second half of 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "cheque book",
+   "service": "cheque book fee",
    "customer_type": null,
    "account_type": "roshan digital",
    "time_expression": "second half of 2025",
@@ -1174,8 +1174,8 @@
    "start": "2025-07-01",
    "end": "2025-12-31"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt063",
@@ -1193,8 +1193,8 @@
    "start": "2026-03-05",
    "end": "2026-03-05"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt064",
@@ -1202,7 +1202,7 @@
   "question": "What was the Asaan account maintenance fee at Alfalah in Feb 2025?",
   "today": "2026-11-28",
   "gold": {
-   "service": "account maintenance",
+   "service": "account maintenance fee",
    "customer_type": null,
    "account_type": "asaan",
    "time_expression": "Feb 2025",
@@ -1212,8 +1212,8 @@
    "start": "2025-02-01",
    "end": "2025-02-28"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  },
  {
   "qid": "pt065",
@@ -1231,7 +1231,7 @@
    "start": "2025-07-01",
    "end": "2025-09-30"
   },
-  "draft": true,
-  "annotator": "AI draft, unchecked"
+  "draft": false,
+  "annotator": "Eman, labelled blind from the question text"
  }
 ]

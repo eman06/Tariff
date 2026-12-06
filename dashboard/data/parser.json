@@ -1,19 +1,19 @@
 {
  "owner": "Umaima (23i-0790)",
- "updated": "2026-11-28T16:04:59+00:00",
- "status": "partial",
+ "updated": "2026-12-06T16:44:27+00:00",
+ "status": "complete",
  "n": 65,
  "methods": [
   {
    "name": "regex",
    "slot_exact_match": 0.9969,
-   "date_interval_exact_match": 1.0,
+   "date_interval_exact_match": 0.9846,
    "schema_valid_rate": 1.0
   },
   {
    "name": "llm",
-   "slot_exact_match": 0.9908,
-   "date_interval_exact_match": 0.9692,
+   "slot_exact_match": 0.9754,
+   "date_interval_exact_match": 0.8923,
    "schema_valid_rate": 1.0
   }
  ]
