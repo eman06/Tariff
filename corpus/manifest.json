@@ -66,7 +66,9 @@
       "status": "superseded",
       "url": "https://www.bop.com.pk/Documents/Resource_Center/Half%20Year%20Schedule%20of%20Bank%20Charges%20effective%20from%20January%2001,%202021%20to%20June%2030,%202021-%20English%20Version.pdf",
       "manual_download": true,
-      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
+      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf",
+      "sha256": "859aa3194ecfaa9848559b25e29f7e7aeaab8842d63c0a3ba58eb0630ce56dc4",
+      "bytes": 503533
     },
     {
       "id": "bop_2021h2",
@@ -77,7 +79,9 @@
       "status": "superseded",
       "url": "https://bop.com.pk/Documents/Resource_Center/SOC%20-%20English%2001.07.2021%20to%2031.12.2021%20-%20Revised.pdf",
       "manual_download": true,
-      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf"
+      "why_manual": "bop.com.pk is behind a bot-protection challenge; open the URL in a browser and save the PDF as data/raw/<id>.pdf",
+      "sha256": "2636ec6c0b74db0e216c05c383c90be3bc80a430d8ee11cdb60f5c42e01caef9",
+      "bytes": 516331
     },
     {
       "id": "bop_2024h2",
